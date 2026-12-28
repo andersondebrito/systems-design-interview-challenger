@@ -9,6 +9,7 @@ unit_modules:
   - case-studies/distributed-rate-limiter
   - case-studies/appointment-reservations
   - case-studies/notification-platform
+  - case-studies/distributed-job-scheduler
 
 java25_modules: []
 
@@ -17,3 +18,4 @@ integration_modules:
   - case-studies/distributed-rate-limiter
   - case-studies/appointment-reservations
   - case-studies/notification-platform
+  - case-studies/distributed-job-scheduler

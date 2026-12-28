@@ -25,10 +25,11 @@ O livro explica o raciocínio de entrevista. Este repositório guarda exemplos e
 | Limitador de taxa distribuído | Unidade e integração locais PASS em 2026-12-28 | [case-studies/distributed-rate-limiter](case-studies/distributed-rate-limiter/README.pt-BR.md), [docs/evidence/2026-12-28-distributed-rate-limiter.md](docs/evidence/2026-12-28-distributed-rate-limiter.md) |
 | Reservas de horário | Unidade e integração locais PASS em 2026-12-28 | [case-studies/appointment-reservations](case-studies/appointment-reservations/README.pt-BR.md), [docs/evidence/2026-12-28-appointment-reservations.md](docs/evidence/2026-12-28-appointment-reservations.md) |
 | Plataforma de notificações | Unidade e integração locais PASS em 2026-12-28 | [case-studies/notification-platform](case-studies/notification-platform/README.pt-BR.md), [docs/evidence/2026-12-28-notification-platform.md](docs/evidence/2026-12-28-notification-platform.md) |
+| Agendador distribuído de jobs | Unidade e integração locais PASS em 2026-12-28 | [case-studies/distributed-job-scheduler](case-studies/distributed-job-scheduler/README.pt-BR.md), [docs/evidence/2026-12-28-distributed-job-scheduler.md](docs/evidence/2026-12-28-distributed-job-scheduler.md) |
 | Laboratórios legados L01–L14 | Script local aprovado em 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). O log histórico é separado. CI externo NOT RUN |
 | Receita Spring em quarentena | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
-| Testes unitários de módulos de aplicação | Encurtador de URL PASS; limitador de taxa PASS; reservas PASS; notificações PASS | Os demais módulos de aplicação não estão implementados |
-| Testes de integração (`-Pintegration`, Testcontainers) | Encurtador de URL PASS, 7 testes; limitador de taxa PASS, 6 testes; reservas PASS, 7 testes; notificações PASS, 7 testes | Demais módulos NOT RUN |
+| Testes unitários de módulos de aplicação | Encurtador de URL PASS; limitador de taxa PASS; reservas PASS; notificações PASS; agendador de jobs PASS | Os demais módulos de aplicação não estão implementados |
+| Testes de integração (`-Pintegration`, Testcontainers) | Encurtador de URL PASS, 7 testes; limitador de taxa PASS, 6 testes; reservas PASS, 7 testes; notificações PASS, 7 testes; agendador de jobs PASS, 7 testes | Demais módulos NOT RUN |
 | Compatibilidade Java 25 para módulos | NOT RUN | O agregador raiz aceita o perfil `java25-compat` localmente |
 | GitHub Actions externos | NOT RUN | Os workflows existem; este bootstrap não publicou nem disparou CI remoto |
 
@@ -41,10 +42,10 @@ Os intervalos abaixo são a correlação de estudo deste companheiro. Eles não 
 | Pasta | Intervalo | Status do código |
 | --- | --- | --- |
 | [fundamentals/](fundamentals/) | 1–7 | Somente índice. L01 legado existe. O estudo de caso de reservas está ligado |
-| [distributed-systems/](distributed-systems/) | 8–13 | Somente índice. L04, L05 e L08 legados existem. O estudo de caso do limitador está ligado |
+| [distributed-systems/](distributed-systems/) | 8–13 | Somente índice. L04, L05 e L08 legados existem. Os estudos de caso do limitador e do agendador estão ligados |
 | [design-patterns/](design-patterns/) | 56–62 | Somente índice |
-| [java/](java/) | 26–30 | Somente índice. L07 e L08 legados existem |
-| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Somente índice. Os estudos de caso de reservas e notificações estão ligados |
+| [java/](java/) | 26–30 | Somente índice. L07 e L08 legados existem. Os testes de concorrência do agendador estão ligados |
+| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Somente índice. Os estudos de caso de reservas, notificações e agendador estão ligados |
 | [databases/](databases/) | 14–19 | Somente índice. L09–L11 legados existem em SQLite |
 | [microservices/](microservices/) | 8–13, 31–36 | Somente índice |
 | [kafka/](kafka/) | 20–25 | Somente índice. L09, L10 e L12 legados existem como modelos locais. Reservas e notificações usam outbox Kafka |
@@ -55,7 +56,7 @@ Os intervalos abaixo são a correlação de estudo deste companheiro. Eles não 
 | [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 56–62 | Planejado |
 | [artificial-intelligence/rag/](artificial-intelligence/rag/) | 56–62 | Planejado |
 | [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 56–62 | Planejado |
-| [case-studies/](case-studies/) | 37–51 | Encurtador de URL, limitador de taxa, reservas de horário e plataforma de notificações implementados; demais casos planejados |
+| [case-studies/](case-studies/) | 37–51 | Encurtador de URL, limitador de taxa, reservas de horário, plataforma de notificações e agendador de jobs implementados; demais casos planejados |
 | [labs/](labs/) | 1–62, por laboratório | L01–L14 legados implementados |
 | [benchmarks/](benchmarks/) | — | Planejado; somente scripts, sem afirmações de throughput |
 
@@ -104,7 +105,7 @@ cp .env.example .env
 ./mvnw -B verify
 ```
 
-O projeto raiz é um agregador POM com gerenciamento de dependências. Os módulos filhos registrados são o encurtador de URL, o limitador de taxa distribuído, as reservas de horário e a plataforma de notificações. Cada aplicação constrói de forma independente:
+O projeto raiz é um agregador POM com gerenciamento de dependências. Os módulos filhos registrados são o encurtador de URL, o limitador de taxa distribuído, as reservas de horário, a plataforma de notificações e o agendador distribuído de jobs. Cada aplicação constrói de forma independente:
 
 ```bash
 ./mvnw -f <module>/pom.xml -B verify

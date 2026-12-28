@@ -8,6 +8,7 @@ Cada estudo de caso vive somente em sua pasta canônica sob `case-studies/`.
 | [distributed-rate-limiter](distributed-rate-limiter/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-28-distributed-rate-limiter.md](../docs/evidence/2026-12-28-distributed-rate-limiter.md) |
 | [appointment-reservations](appointment-reservations/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-28-appointment-reservations.md](../docs/evidence/2026-12-28-appointment-reservations.md) |
 | [notification-platform](notification-platform/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-28-notification-platform.md](../docs/evidence/2026-12-28-notification-platform.md) |
+| [distributed-job-scheduler](distributed-job-scheduler/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-28-distributed-job-scheduler.md](../docs/evidence/2026-12-28-distributed-job-scheduler.md) |
 
 Os demais módulos de estudo de caso continuam planejados. Os diretórios ainda não existem.
 

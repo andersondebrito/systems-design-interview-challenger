@@ -8,6 +8,7 @@ Each case study lives only in its canonical folder under `case-studies/`.
 | [distributed-rate-limiter](distributed-rate-limiter/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-distributed-rate-limiter.md](../docs/evidence/2026-12-28-distributed-rate-limiter.md) |
 | [appointment-reservations](appointment-reservations/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-appointment-reservations.md](../docs/evidence/2026-12-28-appointment-reservations.md) |
 | [notification-platform](notification-platform/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-notification-platform.md](../docs/evidence/2026-12-28-notification-platform.md) |
+| [distributed-job-scheduler](distributed-job-scheduler/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-distributed-job-scheduler.md](../docs/evidence/2026-12-28-distributed-job-scheduler.md) |
 
 Other case-study modules remain planned. Their directories do not exist yet.
 

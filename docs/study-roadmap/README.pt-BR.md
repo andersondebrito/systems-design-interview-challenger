@@ -77,7 +77,7 @@ Uma pasta ou um arquivo de teste não é um passe. Números de benchmark ficam e
 ### Semana 8 — Capítulos 37–43
 
 - Tema: estudos de caso
-- Prática: execute o [encurtador de URL](../../case-studies/url-shortener/README.pt-BR.md), o [limitador de taxa distribuído](../../case-studies/distributed-rate-limiter/README.pt-BR.md) e a [plataforma de notificações](../../case-studies/notification-platform/README.pt-BR.md). Escreva o dono do dado, a necessidade de consistência e o drill de falha de cada um. Os demais diretórios de caso ainda não existem.
+- Prática: execute o [encurtador de URL](../../case-studies/url-shortener/README.pt-BR.md), o [limitador de taxa distribuído](../../case-studies/distributed-rate-limiter/README.pt-BR.md), a [plataforma de notificações](../../case-studies/notification-platform/README.pt-BR.md) e o [agendador distribuído de jobs](../../case-studies/distributed-job-scheduler/README.pt-BR.md). Escreva o dono do dado, a necessidade de consistência e o drill de falha de cada um. Os demais diretórios de caso ainda não existem.
 - Revisão: o caso não começa pela receita Spring em quarentena.
 
 ### Semana 9 — Capítulos 44–51
