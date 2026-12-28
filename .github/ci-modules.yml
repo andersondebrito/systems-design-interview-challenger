@@ -11,6 +11,7 @@ unit_modules:
   - case-studies/notification-platform
   - case-studies/distributed-job-scheduler
   - case-studies/private-messaging
+  - case-studies/social-activity-feed
 
 java25_modules: []
 
@@ -21,3 +22,4 @@ integration_modules:
   - case-studies/notification-platform
   - case-studies/distributed-job-scheduler
   - case-studies/private-messaging
+  - case-studies/social-activity-feed

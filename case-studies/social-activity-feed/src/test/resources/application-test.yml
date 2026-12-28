@@ -1,0 +1,32 @@
+app:
+  workers:
+    enabled: false
+    batch-size: 20
+  fanout:
+    celebrity-threshold: 30
+    batch-size: 5
+  cache:
+    ttl-seconds: 15
+    max-page-size: 20
+  clients:
+    - username: client-a
+      password: test-client-a-password
+      role: CLIENT
+    - username: client-b
+      password: test-client-b-password
+      role: CLIENT
+    - username: client-c
+      password: test-client-c-password
+      role: CLIENT
+    - username: client-d
+      password: test-client-d-password
+      role: CLIENT
+    - username: celebrity
+      password: test-celebrity-password
+      role: CLIENT
+
+spring:
+  datasource:
+    password: unused-until-testcontainers
+  kafka:
+    bootstrap-servers: unused-until-testcontainers:9092

@@ -21,7 +21,7 @@ Bancos de dados.
 ## Laboratórios e projetos
 
 - Laboratórios: L02 cache versionado e L03 token bucket em [labs/legacy/Labs.java](../labs/legacy/Labs.java). O arquivo Lua da receita em quarentena é janela fixa e está NOT RUN.
-- Projetos: O encurtador de URL usa Redis como cache read-through com TTL e invalidação: [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md). O limitador de taxa distribuído guarda token buckets no Redis com um script Lua: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.pt-BR.md). L02 e L03 continuam modelos em memória, não esses serviços.
+- Projetos: O encurtador de URL usa Redis como cache read-through com TTL e invalidação: [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md). O limitador de taxa distribuído guarda token buckets no Redis com um script Lua: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.pt-BR.md). O feed de atividade social guarda só a primeira página e reautoriza no acerto: [case-studies/social-activity-feed](../case-studies/social-activity-feed/README.pt-BR.md). L02 e L03 continuam modelos em memória, não esses serviços.
 
 ## Exercício independente
 

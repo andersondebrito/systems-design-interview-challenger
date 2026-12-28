@@ -39,6 +39,7 @@
     <module>case-studies/notification-platform</module>
     <module>case-studies/distributed-job-scheduler</module>
     <module>case-studies/private-messaging</module>
+    <module>case-studies/social-activity-feed</module>
   </modules>
 
   <dependencyManagement>

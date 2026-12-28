@@ -1,0 +1,99 @@
+server:
+  address: ${APP_BIND_ADDRESS:127.0.0.1}
+  port: ${APP_PORT:8087}
+  tomcat:
+    threads:
+      max: 50
+      min-spare: 2
+    max-connections: 100
+    accept-count: 50
+    max-http-form-post-size: 8KB
+    max-swallow-size: 8KB
+
+spring:
+  application:
+    name: social-activity-feed
+  mvc:
+    problemdetails:
+      enabled: true
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:127.0.0.1}:${POSTGRES_PORT:5432}/${POSTGRES_DB:social_feed}
+    username: ${POSTGRES_USER:feed}
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 1
+      connection-timeout: 2000
+      validation-timeout: 1000
+  flyway:
+    enabled: true
+  data:
+    redis:
+      host: ${REDIS_HOST:127.0.0.1}
+      port: ${REDIS_PORT:6379}
+      timeout: 200ms
+      connect-timeout: 200ms
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:127.0.0.1:9092}
+    producer:
+      acks: all
+      retries: 3
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+    consumer:
+      group-id: ${app.kafka.group}
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+    listener:
+      ack-mode: record
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+      group:
+        readiness:
+          include: readinessState,db
+        liveness:
+          include: livenessState
+
+app:
+  kafka:
+    topic: feed.events
+    group: feed-fanout
+  workers:
+    enabled: true
+    batch-size: 20
+  fanout:
+    celebrity-threshold: 8
+    batch-size: 10
+  cache:
+    ttl-seconds: 15
+    max-page-size: 20
+  clients:
+    - username: client-a
+      password: ${FEED_CLIENT_A_PASSWORD:}
+      role: CLIENT
+    - username: client-b
+      password: ${FEED_CLIENT_B_PASSWORD:}
+      role: CLIENT
+    - username: client-c
+      password: ${FEED_CLIENT_C_PASSWORD:}
+      role: CLIENT
+    - username: client-d
+      password: ${FEED_CLIENT_D_PASSWORD:}
+      role: CLIENT
+    - username: celebrity
+      password: ${FEED_CELEBRITY_PASSWORD:}
+      role: CLIENT
+
+logging:
+  pattern:
+    level: "%5p [correlation=%X{correlationId}]"

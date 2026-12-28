@@ -21,7 +21,7 @@ Databases.
 ## Labs and projects
 
 - Labs: L02 versioned cache and L03 token bucket in [labs/legacy/Labs.java](../labs/legacy/Labs.java). The Lua file under the quarantined recipe is a fixed window and is NOT RUN.
-- Projects: The URL shortener uses Redis as a read-through cache with TTL and invalidation: [case-studies/url-shortener](../case-studies/url-shortener/README.md). The distributed rate limiter stores token buckets in Redis with one Lua script: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.md). L02 and L03 remain in-memory models, not those services.
+- Projects: The URL shortener uses Redis as a read-through cache with TTL and invalidation: [case-studies/url-shortener](../case-studies/url-shortener/README.md). The distributed rate limiter stores token buckets in Redis with one Lua script: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.md). The social activity feed caches only the first page and re-authorizes on a hit: [case-studies/social-activity-feed](../case-studies/social-activity-feed/README.md). L02 and L03 remain in-memory models, not those services.
 
 ## Independent exercise
 
