@@ -9,6 +9,7 @@ on:
       - ".mvn/**"
       - ".github/ci-modules.yml"
       - ".github/scripts/read-ci-modules.py"
+      - ".github/scripts/sanitize-artifact-name.py"
       - ".github/workflows/unit.yml"
       - "**/pom.xml"
       - "**/src/**"
@@ -20,6 +21,7 @@ on:
       - ".mvn/**"
       - ".github/ci-modules.yml"
       - ".github/scripts/read-ci-modules.py"
+      - ".github/scripts/sanitize-artifact-name.py"
       - ".github/workflows/unit.yml"
       - "**/pom.xml"
       - "**/src/**"
@@ -99,11 +101,17 @@ jobs:
           cache: maven
       - name: Verify module
         run: ./mvnw -f "${{ matrix.module }}/pom.xml" -B verify
+      - name: Sanitize artifact name
+        id: artifact
+        if: always()
+        env:
+          RAW_ARTIFACT_NAME: unit-${{ matrix.module }}-java21
+        run: python3 .github/scripts/sanitize-artifact-name.py "$RAW_ARTIFACT_NAME"
       - name: Upload module reports
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: unit-${{ matrix.module }}
+          name: ${{ steps.artifact.outputs.name }}
           path: |
             ${{ matrix.module }}/target/surefire-reports/**
             ${{ matrix.module }}/target/site/jacoco/**

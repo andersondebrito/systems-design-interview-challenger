@@ -5,6 +5,7 @@ on:
     paths:
       - "pom.xml"
       - ".github/ci-modules.yml"
+      - ".github/scripts/sanitize-artifact-name.py"
       - ".github/workflows/integration.yml"
       - "**/pom.xml"
       - "**/src/**"
@@ -14,6 +15,7 @@ on:
     paths:
       - "pom.xml"
       - ".github/ci-modules.yml"
+      - ".github/scripts/sanitize-artifact-name.py"
       - ".github/workflows/integration.yml"
       - "**/pom.xml"
       - "**/src/**"
@@ -77,11 +79,17 @@ jobs:
           docker info
       - name: Run Failsafe Testcontainers suite
         run: ./mvnw -f "${{ matrix.module }}/pom.xml" -B -Pintegration verify
+      - name: Sanitize artifact name
+        id: artifact
+        if: always()
+        env:
+          RAW_ARTIFACT_NAME: integration-${{ matrix.module }}-java21
+        run: python3 .github/scripts/sanitize-artifact-name.py "$RAW_ARTIFACT_NAME"
       - name: Upload integration reports
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: integration-${{ matrix.module }}
+          name: ${{ steps.artifact.outputs.name }}
           path: |
             ${{ matrix.module }}/target/failsafe-reports/**
             ${{ matrix.module }}/target/site/jacoco/**

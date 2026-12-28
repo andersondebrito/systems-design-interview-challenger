@@ -27,6 +27,10 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Added the social activity feed case study with a follow graph, hybrid fan-out, Redis first-page cache, OpenAPI, and Testcontainers integration tests.
 - Added the product search case study with a PostgreSQL catalog, Kafka outbox, OpenSearch projection, OpenAPI, and Testcontainers integration tests.
 
+### Fixed
+
+- GitHub Actions unit and integration artifact names now replace invalid characters such as `/` in module paths, so report uploads can succeed. External CI remains NOT RUN.
+
 ### Status
 
 - URL shortener: local unit PASS, 27 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
