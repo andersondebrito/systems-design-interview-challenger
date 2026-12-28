@@ -10,7 +10,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 
 - Repository folder contract and bilingual index READMEs.
 - Maven Wrapper 3.4.0 with Apache Maven 3.10.3.
-- Root POM with Spring Boot 4.2.1 dependency management. The URL shortener, the distributed rate limiter, appointment reservations, the notification platform, and the distributed job scheduler are registered child modules.
+- Root POM with Spring Boot 4.2.1 dependency management. The URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, and private messaging are registered child modules.
 - Engineering contract in `AGENTS.md`.
 - CI workflow definitions for root verification, optional Java 25 compatibility, and integration tests.
 - Evidence template and bootstrap evidence for 2026-12-28.
@@ -23,6 +23,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Added the appointment reservations case study with PostgreSQL, a Kafka outbox, OpenAPI, and Testcontainers integration tests.
 - Added the notification platform case study with PostgreSQL, a Kafka outbox, fake channel providers, OpenAPI, and Testcontainers integration tests.
 - Added the distributed job scheduler case study with PostgreSQL claims, leases, sink fencing, OpenAPI, and Testcontainers integration tests.
+- Added the private messaging case study with PostgreSQL sequences, keyset history, a Kafka delivery projection, OpenAPI, and Testcontainers integration tests.
 
 ### Status
 
@@ -31,6 +32,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Appointment reservations: local unit PASS, 10 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Notification platform: local unit PASS, 10 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Distributed job scheduler: local unit PASS, 11 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
+- Private messaging: local unit PASS, 9 tests; local integration PASS, 8 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Other application modules: planned, NOT RUN.
 - Legacy local models: local PASS on 2026-12-28, 17 Java / 8 SQLite / 6 Python. External CI NOT RUN.
 - Spring recipe: NOT RUN.

@@ -10,6 +10,7 @@ unit_modules:
   - case-studies/appointment-reservations
   - case-studies/notification-platform
   - case-studies/distributed-job-scheduler
+  - case-studies/private-messaging
 
 java25_modules: []
 
@@ -19,3 +20,4 @@ integration_modules:
   - case-studies/appointment-reservations
   - case-studies/notification-platform
   - case-studies/distributed-job-scheduler
+  - case-studies/private-messaging

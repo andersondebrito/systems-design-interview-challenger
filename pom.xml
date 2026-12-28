@@ -38,6 +38,7 @@
     <module>case-studies/appointment-reservations</module>
     <module>case-studies/notification-platform</module>
     <module>case-studies/distributed-job-scheduler</module>
+    <module>case-studies/private-messaging</module>
   </modules>
 
   <dependencyManagement>

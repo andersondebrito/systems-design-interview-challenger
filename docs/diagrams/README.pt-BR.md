@@ -1,6 +1,6 @@
 # Diagramas
 
-Diagramas compartilhados do roteiro de estudo. Diagramas de arquitetura e sequência ficam junto do módulo que os possui. Nenhum desses módulos existe ainda.
+Diagramas compartilhados do roteiro de estudo. Diagramas de arquitetura e sequência ficam junto do módulo que os possui. Os estudos de caso implementados incluem mensagens privadas em `case-studies/private-messaging/`.
 
 English: [README.md](README.md)
 
@@ -23,6 +23,6 @@ flowchart LR
 | Caminho de estudo | Este arquivo | Presente |
 | Arquitetura de módulo | Junto do módulo | Planejado até o módulo existir |
 | Sequência de módulo | Junto do módulo | Planejado até o módulo existir |
-| Estudo de caso | Pasta canônica em `case-studies/` | Planejado; nenhum diretório de caso existe ainda |
+| Estudo de caso | Pasta canônica em `case-studies/` | Os módulos implementados guardam os diagramas no README |
 
 Não cole figuras do livro aqui.

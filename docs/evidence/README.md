@@ -67,3 +67,4 @@ Exact Surefire/Failsafe totals:
 | 2026-12-28 | Appointment reservations | Unit PASS 10; integration PASS 7; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-appointment-reservations.md](2026-12-28-appointment-reservations.md) |
 | 2026-12-28 | Notification platform | Unit PASS 10; integration PASS 7; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-notification-platform.md](2026-12-28-notification-platform.md) |
 | 2026-12-28 | Distributed job scheduler | Unit PASS 11; integration PASS 7; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-distributed-job-scheduler.md](2026-12-28-distributed-job-scheduler.md) |
+| 2026-12-28 | Private messaging | Unit PASS 9; integration PASS 8; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-private-messaging.md](2026-12-28-private-messaging.md) |

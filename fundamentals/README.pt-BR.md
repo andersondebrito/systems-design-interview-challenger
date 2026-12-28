@@ -21,7 +21,7 @@ Nenhum. Comece aqui.
 ## Laboratórios e projetos
 
 - Laboratórios: L01 reserva e replay HTTP em [labs/legacy/Labs.java](../labs/legacy/Labs.java). Catálogo: [labs/README.md](../labs/README.md).
-- Projetos: As reservas de horário implementam reter, confirmar e cancelar: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.pt-BR.md). A receita em quarentena em `labs/legacy/examples/spring-recipe/` não é esse projeto. L01 continua um modelo educacional.
+- Projetos: As reservas de horário implementam reter, confirmar e cancelar: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.pt-BR.md). As mensagens privadas declaram uma API versionada, erros de participação e premissas hipotéticas de SLO: [case-studies/private-messaging](../case-studies/private-messaging/README.pt-BR.md). A receita em quarentena em `labs/legacy/examples/spring-recipe/` não é esse projeto. L01 continua um modelo educacional.
 
 ## Exercício independente
 

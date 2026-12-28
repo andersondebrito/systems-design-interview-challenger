@@ -1,6 +1,6 @@
 # Diagrams
 
-Shared diagrams for the study path. Module architecture and sequence diagrams stay next to the module that owns them. None of those modules exist yet.
+Shared diagrams for the study path. Module architecture and sequence diagrams stay next to the module that owns them. Implemented case studies include private messaging in `case-studies/private-messaging/`.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 
@@ -23,6 +23,6 @@ flowchart LR
 | Study path | This file | Present |
 | Module architecture | Next to the module | Planned until the module exists |
 | Module sequence | Next to the module | Planned until the module exists |
-| Case study | `case-studies/` canonical folder | Planned; no case directory exists yet |
+| Case study | `case-studies/` canonical folder | Implemented modules keep diagrams in their README |
 
 Do not paste book figures here.

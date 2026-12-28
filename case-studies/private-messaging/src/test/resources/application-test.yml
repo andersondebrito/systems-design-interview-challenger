@@ -1,0 +1,20 @@
+app:
+  workers:
+    enabled: false
+    batch-size: 20
+  clients:
+    - username: client-a
+      password: test-client-a-password
+      role: CLIENT
+    - username: client-b
+      password: test-client-b-password
+      role: CLIENT
+    - username: client-c
+      password: test-client-c-password
+      role: CLIENT
+
+spring:
+  datasource:
+    password: unused-until-testcontainers
+  kafka:
+    bootstrap-servers: unused-until-testcontainers:9092

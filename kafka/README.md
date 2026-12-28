@@ -4,7 +4,7 @@ Study index for chapters 20–25. Status: **planned** as a canonical module. Exi
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 
-Events, keys, ordering, retries, and consumer dedup. The pinned image is `apache/kafka:4.4.0`. Canonical Kafka usage lives in the reservations and notification case studies linked below. This folder stays an index.
+Events, keys, ordering, retries, and consumer dedup. The pinned image is `apache/kafka:4.4.0`. Canonical Kafka usage lives in the reservations, notification, and private messaging case studies linked below. This folder stays an index.
 
 ## Prerequisite
 
@@ -21,7 +21,7 @@ Databases and distributed systems.
 ## Labs and projects
 
 - Labs: L09 and L10 in [labs/legacy/sql_labs.py](../labs/legacy/sql_labs.py). L12 event-time windows in [labs/legacy/Labs.java](../labs/legacy/Labs.java). These are local models, not a Kafka cluster.
-- Projects: Appointment reservations publish a transactional outbox to Kafka and deduplicate in a consumer inbox: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.md). The notification platform publishes accepted commands and deduplicates delivery events: [case-studies/notification-platform](../case-studies/notification-platform/README.md). L09 and L10 remain SQLite models, not those services.
+- Projects: Appointment reservations publish a transactional outbox to Kafka and deduplicate in a consumer inbox: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.md). The notification platform publishes accepted commands and deduplicates delivery events: [case-studies/notification-platform](../case-studies/notification-platform/README.md). Private messaging publishes `message.persisted` keyed by conversation and deduplicates the delivery projection: [case-studies/private-messaging](../case-studies/private-messaging/README.md). L09 and L10 remain SQLite models, not those services.
 
 ## Independent exercise
 
