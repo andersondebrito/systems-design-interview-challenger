@@ -1,6 +1,6 @@
 # Diagramas
 
-Diagramas compartilhados do roteiro de estudo. Diagramas de arquitetura e sequência ficam junto do módulo que os possui. Os estudos de caso implementados incluem mensagens privadas em `case-studies/private-messaging/` e o feed de atividade social em `case-studies/social-activity-feed/`.
+Diagramas compartilhados do roteiro de estudo. Diagramas de arquitetura e sequência ficam junto do módulo que os possui. Os estudos de caso implementados incluem mensagens privadas em `case-studies/private-messaging/`, o feed de atividade social em `case-studies/social-activity-feed/` e a busca de produtos em `case-studies/product-search/`.
 
 English: [README.md](README.md)
 

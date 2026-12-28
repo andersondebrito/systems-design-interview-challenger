@@ -1,0 +1,100 @@
+server:
+  address: ${APP_BIND_ADDRESS:127.0.0.1}
+  port: ${APP_PORT:8088}
+  tomcat:
+    threads:
+      max: 50
+      min-spare: 2
+    max-connections: 100
+    accept-count: 50
+    max-http-form-post-size: 8KB
+    max-swallow-size: 8KB
+
+spring:
+  application:
+    name: product-search
+  mvc:
+    problemdetails:
+      enabled: true
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:127.0.0.1}:${POSTGRES_PORT:5432}/${POSTGRES_DB:product_search}
+    username: ${POSTGRES_USER:search}
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 1
+      connection-timeout: 2000
+      validation-timeout: 1000
+  flyway:
+    enabled: true
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:127.0.0.1:9092}
+    producer:
+      acks: all
+      retries: 3
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+    consumer:
+      group-id: ${app.kafka.group}
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+    listener:
+      ack-mode: record
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+      group:
+        readiness:
+          include: readinessState,db
+        liveness:
+          include: livenessState
+
+app:
+  kafka:
+    topic: product.events
+    group: product-indexer
+  workers:
+    enabled: true
+    batch-size: 20
+  search:
+    pit-keep-alive: 1m
+    max-attempts: 3
+  opensearch:
+    host: ${OPENSEARCH_HOST:127.0.0.1}
+    port: ${OPENSEARCH_PORT:9200}
+    scheme: http
+    alias: products
+  clients:
+    - username: editor-a
+      password: ${SEARCH_EDITOR_A_PASSWORD:}
+      role: EDITOR
+      tenant: tenant-a
+    - username: reader-a
+      password: ${SEARCH_READER_A_PASSWORD:}
+      role: READER
+      tenant: tenant-a
+    - username: editor-b
+      password: ${SEARCH_EDITOR_B_PASSWORD:}
+      role: EDITOR
+      tenant: tenant-b
+    - username: reader-b
+      password: ${SEARCH_READER_B_PASSWORD:}
+      role: READER
+      tenant: tenant-b
+    - username: operator
+      password: ${SEARCH_OPERATOR_PASSWORD:}
+      role: OPERATOR
+      tenant: tenant-a
+
+logging:
+  pattern:
+    level: "%5p [correlation=%X{correlationId}]"

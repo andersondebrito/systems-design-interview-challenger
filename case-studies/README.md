@@ -11,6 +11,7 @@ Each case study lives only in its canonical folder under `case-studies/`.
 | [distributed-job-scheduler](distributed-job-scheduler/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-distributed-job-scheduler.md](../docs/evidence/2026-12-28-distributed-job-scheduler.md) |
 | [private-messaging](private-messaging/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-private-messaging.md](../docs/evidence/2026-12-28-private-messaging.md) |
 | [social-activity-feed](social-activity-feed/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-social-activity-feed.md](../docs/evidence/2026-12-28-social-activity-feed.md) |
+| [product-search](product-search/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-product-search.md](../docs/evidence/2026-12-28-product-search.md) |
 
 Other case-study modules remain planned. Their directories do not exist yet.
 

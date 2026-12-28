@@ -77,7 +77,7 @@ A folder or test file is not a pass. Benchmark numbers stay blank until a real r
 ### Week 8 — Chapters 37–43
 
 - Theme: case studies
-- Practice: run the [URL shortener](../../case-studies/url-shortener/README.md), the [distributed rate limiter](../../case-studies/distributed-rate-limiter/README.md), the [notification platform](../../case-studies/notification-platform/README.md), the [distributed job scheduler](../../case-studies/distributed-job-scheduler/README.md), [private messaging](../../case-studies/private-messaging/README.md), and the [social activity feed](../../case-studies/social-activity-feed/README.md). Write each data owner, consistency need, and failure drill. Other case directories do not exist yet.
+- Practice: run the [URL shortener](../../case-studies/url-shortener/README.md), the [distributed rate limiter](../../case-studies/distributed-rate-limiter/README.md), the [notification platform](../../case-studies/notification-platform/README.md), the [distributed job scheduler](../../case-studies/distributed-job-scheduler/README.md), [private messaging](../../case-studies/private-messaging/README.md), the [social activity feed](../../case-studies/social-activity-feed/README.md), and [product search](../../case-studies/product-search/README.md). Write each data owner, consistency need, and failure drill. Other case directories do not exist yet.
 - Review: the case is not started from the quarantined Spring recipe.
 
 ### Week 9 — Chapters 44–51

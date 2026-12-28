@@ -1,10 +1,10 @@
 # OpenSearch
 
-Índice de estudo dos capítulos 14–19, 56–62. Status: **planejado** como módulo canônico. O código executável existente é ligado abaixo e não é copiado para esta pasta.
+Índice de estudo dos capítulos 14–19, 56–62. Status: **somente índice**. O código executável existente é ligado abaixo e não é copiado para esta pasta.
 
 English: [README.md](README.md)
 
-Indexação, busca e filtros de autorização. A imagem pinada para trabalho futuro é `opensearchproject/opensearch:3.10.1`. Nenhum módulo de busca está implementado aqui.
+Indexação, busca e filtros de autorização. A imagem pinada é `opensearchproject/opensearch:3.10.1`. O uso canônico de OpenSearch vive no estudo de caso de busca de produtos ligado abaixo. Esta pasta continua um índice.
 
 ## Pré-requisito
 
@@ -21,7 +21,7 @@ Bancos de dados e fundamentos de autorização.
 ## Laboratórios e projetos
 
 - Laboratórios: L13 cosseno exato e ACL em [labs/legacy/ai_labs.py](../labs/legacy/ai_labs.py). Esse laboratório é um modelo em processo, não OpenSearch.
-- Projetos: Módulo de busca planejado em `opensearch/`. Trabalho de vetores e RAG fica em [artificial-intelligence/](../artificial-intelligence/README.md). Nenhum subdiretório de busca existe ainda.
+- Projetos: A busca de produtos guarda o catálogo no PostgreSQL e o projeta no OpenSearch por um outbox Kafka: [case-studies/product-search](../case-studies/product-search/README.pt-BR.md). Trabalho de vetores e RAG fica em [artificial-intelligence/](../artificial-intelligence/README.md). L13 continua um modelo em processo, não esse serviço.
 
 ## Exercício independente
 
@@ -33,6 +33,6 @@ Filtrar depois da recuperação é mais simples e pode esconder resultados autor
 
 ## Fontes
 
-- [Documentação do OpenSearch](https://docs.opensearch.org/latest/) — verificado em 2026-12-28. Esta é a página atual da documentação, não um pin do comportamento 3.10.1. Afirmações de mapping específicas de versão ficam não verificadas até um módulo piná-las.
+- [Documentação do OpenSearch](https://docs.opensearch.org/latest/) — verificado em 2026-12-28. A busca de produtos pina `opensearchproject/opensearch:3.10.1` e `org.opensearch.client:opensearch-java:3.10.0`. A evidência local de integração está em [docs/evidence/2026-12-28-product-search.md](../docs/evidence/2026-12-28-product-search.md).
 
 Roteiro: [docs/study-roadmap/](../docs/study-roadmap/README.pt-BR.md)

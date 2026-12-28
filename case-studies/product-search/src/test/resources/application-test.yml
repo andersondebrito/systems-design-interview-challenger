@@ -1,0 +1,34 @@
+app:
+  workers:
+    enabled: false
+    batch-size: 20
+  search:
+    pit-keep-alive: 1m
+    max-attempts: 3
+  clients:
+    - username: editor-a
+      password: test-editor-a-password
+      role: EDITOR
+      tenant: tenant-a
+    - username: reader-a
+      password: test-reader-a-password
+      role: READER
+      tenant: tenant-a
+    - username: editor-b
+      password: test-editor-b-password
+      role: EDITOR
+      tenant: tenant-b
+    - username: reader-b
+      password: test-reader-b-password
+      role: READER
+      tenant: tenant-b
+    - username: operator
+      password: test-operator-password
+      role: OPERATOR
+      tenant: tenant-a
+
+spring:
+  datasource:
+    password: unused-until-testcontainers
+  kafka:
+    bootstrap-servers: unused-until-testcontainers:9092

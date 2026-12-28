@@ -12,6 +12,7 @@ unit_modules:
   - case-studies/distributed-job-scheduler
   - case-studies/private-messaging
   - case-studies/social-activity-feed
+  - case-studies/product-search
 
 java25_modules: []
 
@@ -23,3 +24,4 @@ integration_modules:
   - case-studies/distributed-job-scheduler
   - case-studies/private-messaging
   - case-studies/social-activity-feed
+  - case-studies/product-search

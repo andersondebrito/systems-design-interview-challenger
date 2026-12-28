@@ -1,10 +1,10 @@
 # OpenSearch
 
-Study index for chapters 14–19, 56–62. Status: **planned** as a canonical module. Existing runnable code is linked below and is not copied into this folder.
+Study index for chapters 14–19, 56–62. Status: **index only**. Existing runnable code is linked below and is not copied into this folder.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 
-Indexing, search, and authorization filters. The pinned image for later work is `opensearchproject/opensearch:3.10.1`. No search module is implemented here.
+Indexing, search, and authorization filters. The pinned image is `opensearchproject/opensearch:3.10.1`. Canonical OpenSearch usage lives in the product search case study linked below. This folder stays an index.
 
 ## Prerequisite
 
@@ -21,7 +21,7 @@ Databases and fundamentals of authorization.
 ## Labs and projects
 
 - Labs: L13 exact cosine and ACL in [labs/legacy/ai_labs.py](../labs/legacy/ai_labs.py). That lab is an in-process model, not OpenSearch.
-- Projects: Planned search module under `opensearch/`. Vector and RAG work stays in [artificial-intelligence/](../artificial-intelligence/README.md). No search subdirectory exists yet.
+- Projects: Product search stores the catalog in PostgreSQL and projects it into OpenSearch through a Kafka outbox: [case-studies/product-search](../case-studies/product-search/README.md). Vector and RAG work stays in [artificial-intelligence/](../artificial-intelligence/README.md). L13 remains an in-process model, not that service.
 
 ## Independent exercise
 
@@ -33,6 +33,6 @@ Filtering after retrieval is simpler and can hide authorized results. Filtering 
 
 ## Sources
 
-- [OpenSearch documentation](https://docs.opensearch.org/latest/) — verified 2026-12-28. This is the current docs landing page, not a pin of 3.10.1 behavior. Version-specific mapping claims stay unverified until a module pins them.
+- [OpenSearch documentation](https://docs.opensearch.org/latest/) — verified 2026-12-28. Product search pins `opensearchproject/opensearch:3.10.1` and `org.opensearch.client:opensearch-java:3.10.0`. Local integration evidence is in [docs/evidence/2026-12-28-product-search.md](../docs/evidence/2026-12-28-product-search.md).
 
 Roadmap: [docs/study-roadmap/](../docs/study-roadmap/README.md)

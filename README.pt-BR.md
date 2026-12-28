@@ -28,10 +28,11 @@ O livro explica o raciocínio de entrevista. Este repositório guarda exemplos e
 | Agendador distribuído de jobs | Unidade e integração locais PASS em 2026-12-28 | [case-studies/distributed-job-scheduler](case-studies/distributed-job-scheduler/README.pt-BR.md), [docs/evidence/2026-12-28-distributed-job-scheduler.md](docs/evidence/2026-12-28-distributed-job-scheduler.md) |
 | Mensagens privadas | Unidade e integração locais PASS em 2026-12-28 | [case-studies/private-messaging](case-studies/private-messaging/README.pt-BR.md), [docs/evidence/2026-12-28-private-messaging.md](docs/evidence/2026-12-28-private-messaging.md) |
 | Feed de atividade social | Unidade e integração locais PASS em 2026-12-28 | [case-studies/social-activity-feed](case-studies/social-activity-feed/README.pt-BR.md), [docs/evidence/2026-12-28-social-activity-feed.md](docs/evidence/2026-12-28-social-activity-feed.md) |
+| Busca de produtos | Unidade e integração locais PASS em 2026-12-28 | [case-studies/product-search](case-studies/product-search/README.pt-BR.md), [docs/evidence/2026-12-28-product-search.md](docs/evidence/2026-12-28-product-search.md) |
 | Laboratórios legados L01–L14 | Script local aprovado em 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). O log histórico é separado. CI externo NOT RUN |
 | Receita Spring em quarentena | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
-| Testes unitários de módulos de aplicação | Encurtador de URL PASS; limitador de taxa PASS; reservas PASS; notificações PASS; agendador de jobs PASS; mensagens privadas PASS; feed de atividade social PASS | Os demais módulos de aplicação não estão implementados |
-| Testes de integração (`-Pintegration`, Testcontainers) | Encurtador de URL PASS, 7 testes; limitador de taxa PASS, 6 testes; reservas PASS, 7 testes; notificações PASS, 7 testes; agendador de jobs PASS, 7 testes; mensagens privadas PASS, 8 testes; feed de atividade social PASS, 10 testes | Demais módulos NOT RUN |
+| Testes unitários de módulos de aplicação | Encurtador de URL PASS; limitador de taxa PASS; reservas PASS; notificações PASS; agendador de jobs PASS; mensagens privadas PASS; feed de atividade social PASS; busca de produtos PASS | Os demais módulos de aplicação não estão implementados |
+| Testes de integração (`-Pintegration`, Testcontainers) | Encurtador de URL PASS, 7 testes; limitador de taxa PASS, 6 testes; reservas PASS, 7 testes; notificações PASS, 7 testes; agendador de jobs PASS, 7 testes; mensagens privadas PASS, 8 testes; feed de atividade social PASS, 10 testes; busca de produtos PASS, 7 testes | Demais módulos NOT RUN |
 | Compatibilidade Java 25 para módulos | NOT RUN | O agregador raiz aceita o perfil `java25-compat` localmente |
 | GitHub Actions externos | NOT RUN | Os workflows existem; este bootstrap não publicou nem disparou CI remoto |
 
@@ -46,19 +47,19 @@ Os intervalos abaixo são a correlação de estudo deste companheiro. Eles não 
 | [fundamentals/](fundamentals/) | 1–7 | Somente índice. L01 legado existe. Os estudos de caso de reservas e mensagens privadas estão ligados |
 | [distributed-systems/](distributed-systems/) | 8–13 | Somente índice. L04, L05 e L08 legados existem. Os estudos de caso do limitador, do agendador e do feed social estão ligados |
 | [design-patterns/](design-patterns/) | 56–62 | Somente índice |
-| [java/](java/) | 26–30 | Somente índice. L07 e L08 legados existem. Os testes de concorrência do agendador, de mensagens privadas e do feed social estão ligados |
-| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Somente índice. Os estudos de caso de reservas, notificações, agendador, mensagens privadas e feed social estão ligados |
-| [databases/](databases/) | 14–19 | Somente índice. L09–L11 legados existem em SQLite. As leituras keyset de mensagens privadas e do feed social estão ligadas |
+| [java/](java/) | 26–30 | Somente índice. L07 e L08 legados existem. Os testes de concorrência do agendador, de mensagens privadas, do feed social e da busca de produtos estão ligados |
+| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Somente índice. Os estudos de caso de reservas, notificações, agendador, mensagens privadas, feed social e busca de produtos estão ligados |
+| [databases/](databases/) | 14–19 | Somente índice. L09–L11 legados existem em SQLite. As leituras keyset de mensagens privadas e do feed social estão ligadas. As restrições do catálogo da busca de produtos estão ligadas |
 | [microservices/](microservices/) | 8–13, 31–36 | Somente índice |
-| [kafka/](kafka/) | 20–25 | Somente índice. L09, L10 e L12 legados existem como modelos locais. Reservas, notificações, mensagens privadas e o feed social usam outbox Kafka |
+| [kafka/](kafka/) | 20–25 | Somente índice. L09, L10 e L12 legados existem como modelos locais. Reservas, notificações, mensagens privadas, o feed social e a busca de produtos usam outbox Kafka |
 | [redis/](redis/) | 14–19 | Somente índice. L02 e L03 legados existem em memória. O limitador usa Redis como armazenamento do bucket. O feed social usa Redis na primeira página |
-| [opensearch/](opensearch/) | 14–19, 56–62 | Somente índice. L13 legado é em processo |
+| [opensearch/](opensearch/) | 14–19, 56–62 | Somente índice. L13 legado é em processo. A busca de produtos usa uma projeção OpenSearch real |
 | [docker/](docker/) | 31–36 | Somente índice. NOT RUN |
 | [kubernetes/](kubernetes/) | 31–36 | Somente índice. NOT RUN |
 | [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 56–62 | Planejado |
 | [artificial-intelligence/rag/](artificial-intelligence/rag/) | 56–62 | Planejado |
 | [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 56–62 | Planejado |
-| [case-studies/](case-studies/) | 37–51 | Encurtador de URL, limitador de taxa, reservas de horário, plataforma de notificações, agendador de jobs, mensagens privadas e feed de atividade social implementados; demais casos planejados |
+| [case-studies/](case-studies/) | 37–51 | Encurtador de URL, limitador de taxa, reservas de horário, plataforma de notificações, agendador de jobs, mensagens privadas, feed de atividade social e busca de produtos implementados; demais casos planejados |
 | [labs/](labs/) | 1–62, por laboratório | L01–L14 legados implementados |
 | [benchmarks/](benchmarks/) | — | Planejado; somente scripts, sem afirmações de throughput |
 
@@ -107,7 +108,7 @@ cp .env.example .env
 ./mvnw -B verify
 ```
 
-O projeto raiz é um agregador POM com gerenciamento de dependências. Os módulos filhos registrados são o encurtador de URL, o limitador de taxa distribuído, as reservas de horário, a plataforma de notificações, o agendador distribuído de jobs, as mensagens privadas e o feed de atividade social. Cada aplicação constrói de forma independente:
+O projeto raiz é um agregador POM com gerenciamento de dependências. Os módulos filhos registrados são o encurtador de URL, o limitador de taxa distribuído, as reservas de horário, a plataforma de notificações, o agendador distribuído de jobs, as mensagens privadas, o feed de atividade social e a busca de produtos. Cada aplicação constrói de forma independente:
 
 ```bash
 ./mvnw -f <module>/pom.xml -B verify

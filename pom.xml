@@ -40,6 +40,7 @@
     <module>case-studies/distributed-job-scheduler</module>
     <module>case-studies/private-messaging</module>
     <module>case-studies/social-activity-feed</module>
+    <module>case-studies/product-search</module>
   </modules>
 
   <dependencyManagement>

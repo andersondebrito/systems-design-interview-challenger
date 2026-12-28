@@ -11,6 +11,7 @@ Cada estudo de caso vive somente em sua pasta canônica sob `case-studies/`.
 | [distributed-job-scheduler](distributed-job-scheduler/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-28-distributed-job-scheduler.md](../docs/evidence/2026-12-28-distributed-job-scheduler.md) |
 | [private-messaging](private-messaging/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-28-private-messaging.md](../docs/evidence/2026-12-28-private-messaging.md) |
 | [social-activity-feed](social-activity-feed/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-28-social-activity-feed.md](../docs/evidence/2026-12-28-social-activity-feed.md) |
+| [product-search](product-search/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-28-product-search.md](../docs/evidence/2026-12-28-product-search.md) |
 
 Os demais módulos de estudo de caso continuam planejados. Os diretórios ainda não existem.
 

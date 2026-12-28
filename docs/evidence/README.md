@@ -69,3 +69,4 @@ Exact Surefire/Failsafe totals:
 | 2026-12-28 | Distributed job scheduler | Unit PASS 11; integration PASS 7; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-distributed-job-scheduler.md](2026-12-28-distributed-job-scheduler.md) |
 | 2026-12-28 | Private messaging | Unit PASS 9; integration PASS 8; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-private-messaging.md](2026-12-28-private-messaging.md) |
 | 2026-12-28 | Social activity feed | Unit PASS 9; integration PASS 10; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-social-activity-feed.md](2026-12-28-social-activity-feed.md) |
+| 2026-12-28 | Product search | Unit PASS 9; integration PASS 7; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-product-search.md](2026-12-28-product-search.md) |
