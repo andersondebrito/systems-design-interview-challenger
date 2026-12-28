@@ -60,3 +60,4 @@ Exact Surefire/Failsafe totals:
 | Date | Scope | Status | File |
 | --- | --- | --- | --- |
 | 2026-12-28 | Repository bootstrap | Root Maven PASS; application tests NOT RUN; external CI NOT RUN | [2026-12-28-bootstrap.md](2026-12-28-bootstrap.md) |
+| 2026-12-28 | Legacy labs L01–L14 | Local script PASS, 17 Java / 8 SQLite / 6 Python; Spring recipe NOT RUN; external CI NOT RUN | [2026-12-28-legacy-labs.md](2026-12-28-legacy-labs.md) |

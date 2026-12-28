@@ -1,9 +1,54 @@
 # Labs
 
-Status: **planned**. No runnable module is registered here yet.
-
-Hands-on labs. Optional Python 3.12 is reserved for legacy labs.
-
-See the root [README.md](../README.md) for setup, status, and the book-versus-code split.
+Legacy companion models live in [legacy/](legacy/). Canonical projects are still **planned**. Book chapter numbers are `UNRESOLVED`.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
+
+## Run the executed labs
+
+Requirements: JDK 21 (the `java` launcher must include the compiler and `jdk.httpserver`), Python 3.12 or newer with the standard-library `sqlite3` module, and Bash. The script calls `python3` and `java`. No third-party packages are installed.
+
+```bash
+export JAVA_HOME="/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home"
+shim="$(mktemp -d)"
+ln -s "$(command -v python3.12)" "$shim/python3"
+export PATH="$JAVA_HOME/bin:$shim:$PATH"
+java -version
+python3 --version
+python3 -c 'import sqlite3; print("SQLite", sqlite3.sqlite_version)'
+bash labs/legacy/run-tests.sh
+rm -rf "$shim"
+```
+
+On GitHub Actions, `actions/setup-java` and `actions/setup-python` put Java 21 and Python 3.12 on `PATH`, so the workflow runs `bash run-tests.sh` with working directory `labs/legacy`.
+
+The historical log is [legacy/test-results.txt](legacy/test-results.txt). It is not a current CI result. The current local run is [../docs/evidence/2026-12-28-legacy-labs.md](../docs/evidence/2026-12-28-legacy-labs.md).
+
+## Local-model limits
+
+These tests check in-process or local-SQLite behavior. They do not measure production throughput, distributed consensus, a real payment network, embedding quality, approximate nearest neighbor search, or MCP interoperability. No external service is contacted.
+
+## Catalog
+
+| Lab | What the local model checks | Source | Book chapter | Canonical project | Status |
+| --- | --- | --- | --- | --- | --- |
+| L01 | One booking winner, caller-scoped replay, loopback HTTP conflict | `legacy/Labs.java` | `UNRESOLVED` | `spring-boot/` booking service | Planned. Legacy model implemented |
+| L02 | Versioned cache rejects stale fills | `legacy/Labs.java` | `UNRESOLVED` | `redis/` | Planned. Legacy model implemented |
+| L03 | In-memory token bucket with an injected clock | `legacy/Labs.java` | `UNRESOLVED` | `redis/` | Planned. Legacy model implemented. The quarantined Redis script is a fixed window, not this bucket |
+| L04 | Allocated regional quota | `legacy/Labs.java` | `UNRESOLVED` | `distributed-systems/` | Planned. Legacy model implemented |
+| L05 | Fenced lease rejects an expired owner | `legacy/Labs.java` | `UNRESOLVED` | `distributed-systems/` | Planned. Legacy model implemented |
+| L06 | Ambiguous payment result against a fake provider | `legacy/Labs.java` | `UNRESOLVED` | `case-studies/` | Planned. Legacy fake only |
+| L07 | Atomic in-memory transfer and overflow | `legacy/Labs.java` | `UNRESOLVED` | `java/` | Planned. Legacy model implemented |
+| L08 | Bulkhead saturation and release | `legacy/Labs.java` | `UNRESOLVED` | `microservices/` | Planned. Legacy model implemented |
+| L09 | Reservation plus transactional outbox on SQLite | `legacy/sql_labs.py` | `UNRESOLVED` | `databases/` and `kafka/` | Planned. SQLite model only |
+| L10 | Consumer dedup and crash-before-commit | `legacy/sql_labs.py` | `UNRESOLVED` | `kafka/` | Planned. SQLite model only |
+| L11 | Keyset pagination with equal timestamps | `legacy/sql_labs.py` | `UNRESOLVED` | `databases/` | Planned. SQLite model only |
+| L12 | Event-time windows, duplicates, and lateness | `legacy/Labs.java` | `UNRESOLVED` | `kafka/` | Planned. Legacy model implemented |
+| L13 | Exact cosine order plus tenant and deletion filters | `legacy/ai_labs.py` | `UNRESOLVED` | `artificial-intelligence/vector-databases/` and `artificial-intelligence/rag/` | Planned. Exact local vectors only |
+| L14 | Approval gate for amount, expiry, tenant, and replay | `legacy/ai_labs.py` | `UNRESOLVED` | `artificial-intelligence/mcp/` | Planned. No MCP server |
+
+## Quarantine
+
+[legacy/examples/spring-recipe/](legacy/examples/spring-recipe/) is an unexecuted Spring Boot 3.5 sketch. It is not registered in the root POM. Its demo password is not imported into deployment configuration. Do not start its Compose file, image, or Kubernetes manifest.
+
+The original GitHub workflow is kept at [legacy/examples/original-workflow/test.yml](legacy/examples/original-workflow/test.yml). The active workflow is [.github/workflows/legacy-labs.yml](../.github/workflows/legacy-labs.yml).

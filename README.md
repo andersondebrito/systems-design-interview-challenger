@@ -20,7 +20,9 @@ The book explains interview reasoning. This repository holds runnable examples t
 | Area | Status | Evidence |
 | --- | --- | --- |
 | Repository bootstrap, Maven Wrapper, root POM | Locally verified on 2026-12-28 | [docs/evidence/2026-12-28-bootstrap.md](docs/evidence/2026-12-28-bootstrap.md) |
-| Topic folders | Planned | Index READMEs only; no runnable modules yet |
+| Topic folders | Planned | Index READMEs only; no canonical application module yet |
+| Legacy labs L01–L14 | Local script passed on 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). Historical log is separate. External CI NOT RUN |
+| Quarantined Spring recipe | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
 | Unit tests for application modules | NOT RUN | No module is registered in the Maven reactor or CI allowlist |
 | Integration tests (`-Pintegration`, Testcontainers) | NOT RUN | No module has requested real infrastructure yet |
 | Java 25 compatibility for modules | NOT RUN | Root aggregator accepts the `java25-compat` profile locally |

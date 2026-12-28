@@ -14,9 +14,13 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Engineering contract in `AGENTS.md`.
 - CI workflow definitions for root verification, optional Java 25 compatibility, and integration tests.
 - Evidence template and bootstrap evidence for 2026-12-28.
+- Imported the existing L01–L14 companion labs into `labs/legacy/` without changing their source.
+- Quarantined the unexecuted Spring recipe and preserved its original workflow as an illustrative file.
+- Added a separate legacy-labs workflow that runs `bash run-tests.sh` from `labs/legacy`.
 
 ### Status
 
 - Application modules: planned, NOT RUN.
-- External CI: NOT RUN.
+- Legacy local models: local PASS on 2026-12-28, 17 Java / 8 SQLite / 6 Python. External CI NOT RUN.
+- Spring recipe: NOT RUN.
 - Source-code license: pending owner confirmation.

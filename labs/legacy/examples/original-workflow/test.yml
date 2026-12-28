@@ -1,0 +1,29 @@
+name: Reproducible tests
+on: [push, pull_request]
+jobs:
+  local:
+    strategy:
+      matrix:
+        java: ['21', '25']
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: bash run-tests.sh
+  proposed-postgres-integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+          cache-dependency-path: spring-recipe/pom.xml
+      - run: mvn -B -f spring-recipe/pom.xml verify

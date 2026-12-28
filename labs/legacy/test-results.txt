@@ -1,0 +1,47 @@
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)
+PASS booking: one winner under concurrent contention
+PASS booking: repeat, different payload, caller scope
+PASS booking: concurrent same operation returns same result
+PASS booking: real loopback HTTP replay and conflict
+PASS cache: stale fill rejected after invalidation
+PASS cache: reordered invalidations and stale events
+PASS bucket: refill and cap using fake monotonic clock
+PASS bucket: concurrent burst is bounded
+PASS quota: limited allocation across regions
+PASS fencing: old owner rejected after expiry and takeover
+PASS payment: lost response after remote commitment
+PASS payment: mismatched payload and unresolved intent
+PASS ledger: duplicate operation, mismatch and insufficient funds
+PASS ledger: concurrent transfers conserve balance
+PASS ledger: overflow leaves both accounts unchanged
+PASS windows: duplicate, permitted lateness, closed window
+PASS bulkhead: reject saturated and release after failure
+Java tests passed: 17
+Python 3.12.16
+SQLite 3.55.0
+test_concurrent_distinct_transactions (__main__.SQLTests.test_concurrent_distinct_transactions) ... ok
+test_consumer_crash_before_commit_redelivery (__main__.SQLTests.test_consumer_crash_before_commit_redelivery) ... ok
+test_consumer_duplicates (__main__.SQLTests.test_consumer_duplicates) ... ok
+test_cursor_insertion_before_boundary (__main__.SQLTests.test_cursor_insertion_before_boundary) ... ok
+test_cursor_pagination_with_equal_timestamps (__main__.SQLTests.test_cursor_pagination_with_equal_timestamps) ... ok
+test_outbox_committed_and_visible_after_reopen (__main__.SQLTests.test_outbox_committed_and_visible_after_reopen) ... ok
+test_replay_and_conflict (__main__.SQLTests.test_replay_and_conflict) ... ok
+test_rollback_reservation_and_outbox (__main__.SQLTests.test_rollback_reservation_and_outbox) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.040s
+
+OK
+test_authorization_and_deleted_docs (__main__.Tests.test_authorization_and_deleted_docs) ... ok
+test_changed_amount_requires_approval (__main__.Tests.test_changed_amount_requires_approval) ... ok
+test_exact_approval_and_replay (__main__.Tests.test_exact_approval_and_replay) ... ok
+test_exact_cosine_order (__main__.Tests.test_exact_cosine_order) ... ok
+test_invalid_dimension_and_zero_vector (__main__.Tests.test_invalid_dimension_and_zero_vector) ... ok
+test_revocation_expiry_cross_tenant (__main__.Tests.test_revocation_expiry_cross_tenant) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

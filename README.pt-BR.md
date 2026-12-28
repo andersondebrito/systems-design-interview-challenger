@@ -20,7 +20,9 @@ O livro explica o raciocínio de entrevista. Este repositório guarda exemplos e
 | Área | Status | Evidência |
 | --- | --- | --- |
 | Bootstrap do repositório, Maven Wrapper, POM raiz | Verificado localmente em 2026-12-28 | [docs/evidence/2026-12-28-bootstrap.md](docs/evidence/2026-12-28-bootstrap.md) |
-| Pastas de tópico | Planejado | Apenas READMEs de índice; ainda não há módulos executáveis |
+| Pastas de tópico | Planejado | Apenas READMEs de índice; ainda não há módulo de aplicação canônico |
+| Laboratórios legados L01–L14 | Script local aprovado em 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). O log histórico é separado. CI externo NOT RUN |
+| Receita Spring em quarentena | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
 | Testes unitários de módulos de aplicação | NOT RUN | Nenhum módulo está registrado no reator Maven ou na allowlist de CI |
 | Testes de integração (`-Pintegration`, Testcontainers) | NOT RUN | Nenhum módulo solicitou infraestrutura real ainda |
 | Compatibilidade Java 25 para módulos | NOT RUN | O agregador raiz aceita o perfil `java25-compat` localmente |
