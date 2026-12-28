@@ -76,8 +76,8 @@ Uma pasta ou um arquivo de teste não é um passe. Números de benchmark ficam e
 
 ### Semana 8 — Capítulos 37–43
 
-- Tema: estudos de caso, planejado
-- Prática: escolha uma ideia de caso e liste o dono do dado, a necessidade de consistência e um drill de falha. Pasta canônica: [case-studies](../../case-studies/README.md). Nenhum diretório de módulo de caso existe ainda.
+- Tema: estudos de caso
+- Prática: execute o [encurtador de URL](../../case-studies/url-shortener/README.pt-BR.md) e escreva o dono do dado, a necessidade de consistência e o drill de falha. Os demais diretórios de caso ainda não existem.
 - Revisão: o caso não começa pela receita Spring em quarentena.
 
 ### Semana 9 — Capítulos 44–51

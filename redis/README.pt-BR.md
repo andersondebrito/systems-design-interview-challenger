@@ -21,7 +21,7 @@ Bancos de dados.
 ## Laboratórios e projetos
 
 - Laboratórios: L02 cache versionado e L03 token bucket em [labs/legacy/Labs.java](../labs/legacy/Labs.java). O arquivo Lua da receita em quarentena é janela fixa e está NOT RUN.
-- Projetos: Módulo Redis planejado em `redis/`. Nenhum subdiretório existe ainda.
+- Projetos: O encurtador de URL usa Redis como cache read-through com TTL e invalidação: [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md). L02 continua um modelo em memória, não esse serviço.
 
 ## Exercício independente
 

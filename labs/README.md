@@ -1,6 +1,6 @@
 # Labs
 
-Legacy companion models live in [legacy/](legacy/). Canonical projects are still **planned**. Chapter ranges follow the [study roadmap](../docs/study-roadmap/README.md).
+Legacy companion models live in [legacy/](legacy/). Chapter ranges follow the [study roadmap](../docs/study-roadmap/README.md). The URL shortener is implemented at [case-studies/url-shortener](../case-studies/url-shortener/README.md). L02 and L11 remain educational models and do not prove that service.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 

@@ -32,10 +32,9 @@
     <enforce.java.version>[21,22)</enforce.java.version>
   </properties>
 
-  <!--
-    No child modules are declared yet. A module is registered here only after
-    `./mvnw -f module-path/pom.xml -B verify` succeeds. See .github/ci-modules.yml.
-  -->
+  <modules>
+    <module>case-studies/url-shortener</module>
+  </modules>
 
   <dependencyManagement>
     <dependencies>

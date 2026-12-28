@@ -20,11 +20,12 @@ The book explains interview reasoning. This repository holds runnable examples t
 | Area | Status | Evidence |
 | --- | --- | --- |
 | Repository bootstrap, Maven Wrapper, root POM | Locally verified on 2026-12-28 | [docs/evidence/2026-12-28-bootstrap.md](docs/evidence/2026-12-28-bootstrap.md) |
-| Topic folders | Planned | Index READMEs only; no canonical application module yet |
+| Topic folders | Study indexes | Theme READMEs point at labs and at the implemented case study |
+| URL shortener | Local unit and integration PASS on 2026-12-28 | [case-studies/url-shortener](case-studies/url-shortener/README.md), [docs/evidence/2026-12-28-url-shortener.md](docs/evidence/2026-12-28-url-shortener.md) |
 | Legacy labs L01–L14 | Local script passed on 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). Historical log is separate. External CI NOT RUN |
 | Quarantined Spring recipe | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
-| Unit tests for application modules | NOT RUN | No module is registered in the Maven reactor or CI allowlist |
-| Integration tests (`-Pintegration`, Testcontainers) | NOT RUN | No module has requested real infrastructure yet |
+| Unit tests for application modules | URL shortener PASS | Other application modules are not implemented |
+| Integration tests (`-Pintegration`, Testcontainers) | URL shortener PASS, 7 tests | Other modules NOT RUN |
 | Java 25 compatibility for modules | NOT RUN | Root aggregator accepts the `java25-compat` profile locally |
 | External GitHub Actions | NOT RUN | Workflows are present; this bootstrap did not publish or trigger remote CI |
 
@@ -51,7 +52,7 @@ The ranges below are the study correlation used by this companion. They are not 
 | [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 56–62 | Planned |
 | [artificial-intelligence/rag/](artificial-intelligence/rag/) | 56–62 | Planned |
 | [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 56–62 | Planned |
-| [case-studies/](case-studies/) | 37–51 | Planned; each case study lives only in its canonical folder here |
+| [case-studies/](case-studies/) | 37–51 | URL shortener implemented; other cases planned |
 | [labs/](labs/) | 1–62, by lab | Legacy L01–L14 implemented |
 | [benchmarks/](benchmarks/) | — | Planned; scripts only, no throughput claims |
 

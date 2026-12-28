@@ -76,8 +76,8 @@ A folder or test file is not a pass. Benchmark numbers stay blank until a real r
 
 ### Week 8 — Chapters 37–43
 
-- Theme: case studies, planned
-- Practice: pick one case idea and list data owner, consistency need, and failure drill. Canonical folder: [case-studies](../../case-studies/README.md). No case module directory exists yet.
+- Theme: case studies
+- Practice: run the [URL shortener](../../case-studies/url-shortener/README.md) and write its data owner, consistency need, and failure drill. Other case directories do not exist yet.
 - Review: the case is not started from the quarantined Spring recipe.
 
 ### Week 9 — Chapters 44–51

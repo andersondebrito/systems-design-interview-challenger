@@ -21,7 +21,7 @@ Fundamentos.
 ## Laboratórios e projetos
 
 - Laboratórios: L09 outbox, L10 dedup e L11 paginação keyset em [labs/legacy/sql_labs.py](../labs/legacy/sql_labs.py). Esses testes usam SQLite, não PostgreSQL.
-- Projetos: Módulo SQL planejado em `databases/`. Nenhum subdiretório existe ainda.
+- Projetos: O encurtador de URL grava links no PostgreSQL com Flyway, restrições e paginação keyset: [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md). Não há uma segunda cópia desse código em `databases/`.
 
 ## Exercício independente
 

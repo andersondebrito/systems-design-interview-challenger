@@ -8,7 +8,7 @@ Do not redistribute proprietary assets. Book text, cover art, and unpublished ma
 | --- | --- | --- | --- |
 | Apache Maven | 3.10.3 | Apache License 2.0 | Downloaded by the Maven Wrapper |
 | Apache Maven Wrapper | 3.4.0 | Apache License 2.0 | `mvnw`, `mvnw.cmd`, `.mvn/wrapper/` |
-| Spring Boot BOM | 4.2.1 | Apache License 2.0 | Imported dependency management; no application module consumes it yet |
+| Spring Boot BOM | 4.2.1 | Apache License 2.0 | Imported dependency management; consumed by `case-studies/url-shortener` |
 | JUnit Jupiter | 6.1.3 | Eclipse Public License 2.0 | Managed by Spring Boot 4.2.1; resolved locally to confirm the artifact exists |
 | Mockito | 5.24.0 | MIT | Managed by Spring Boot 4.2.1 |
 | Testcontainers | 2.0.5 | MIT | Managed by Spring Boot 4.2.1; used later by `-Pintegration` |

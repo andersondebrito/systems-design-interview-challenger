@@ -21,7 +21,7 @@ Fundamentals and Java.
 ## Labs and projects
 
 - Labs: L01 HTTP replay in [labs/legacy/Labs.java](../labs/legacy/Labs.java). The Spring recipe is quarantined and NOT RUN: [labs/legacy/examples/spring-recipe/QUARANTINE.md](../labs/legacy/examples/spring-recipe/QUARANTINE.md).
-- Projects: Planned module: a booking service under `spring-boot/`. That module does not exist yet, so it is not linked as a directory.
+- Projects: The first Spring Boot application is the URL shortener: [case-studies/url-shortener](../case-studies/url-shortener/README.md). A booking service under `spring-boot/` is still planned and is not linked.
 
 ## Independent exercise
 

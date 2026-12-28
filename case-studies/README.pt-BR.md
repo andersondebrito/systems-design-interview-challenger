@@ -1,9 +1,11 @@
 # Estudos de caso
 
-Status: **planejado**. Nenhum módulo executável está registrado aqui ainda.
+Cada estudo de caso vive somente em sua pasta canônica sob `case-studies/`.
 
-Cada estudo de caso vive somente em sua pasta canônica sob case-studies/.
+| Módulo | Status |
+| --- | --- |
+| [url-shortener](url-shortener/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-28-url-shortener.md](../docs/evidence/2026-12-28-url-shortener.md) |
 
-Veja o [README.pt-BR.md](../README.pt-BR.md) da raiz para setup, status e a separação entre livro e código.
+Os demais módulos de estudo de caso continuam planejados. Os diretórios ainda não existem.
 
 English: [README.md](README.md)

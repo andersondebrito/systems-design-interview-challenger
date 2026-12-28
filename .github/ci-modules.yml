@@ -2,10 +2,12 @@
 # Add a module only after its unit verification has actually passed:
 #   ./mvnw -f <module>/pom.xml -B verify
 # Integration entries stay empty until -Pintegration has actually run.
-# Empty lists mean no application module is registered as green.
+# Java 25 entries stay empty until that compatibility command has actually run.
 
-unit_modules: []
+unit_modules:
+  - case-studies/url-shortener
 
 java25_modules: []
 
-integration_modules: []
+integration_modules:
+  - case-studies/url-shortener

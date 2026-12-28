@@ -20,11 +20,12 @@ O livro explica o raciocínio de entrevista. Este repositório guarda exemplos e
 | Área | Status | Evidência |
 | --- | --- | --- |
 | Bootstrap do repositório, Maven Wrapper, POM raiz | Verificado localmente em 2026-12-28 | [docs/evidence/2026-12-28-bootstrap.md](docs/evidence/2026-12-28-bootstrap.md) |
-| Pastas de tópico | Planejado | Apenas READMEs de índice; ainda não há módulo de aplicação canônico |
+| Pastas de tópico | Índices de estudo | Os READMEs de tema apontam para os laboratórios e para o estudo de caso implementado |
+| Encurtador de URL | Unidade e integração locais PASS em 2026-12-28 | [case-studies/url-shortener](case-studies/url-shortener/README.pt-BR.md), [docs/evidence/2026-12-28-url-shortener.md](docs/evidence/2026-12-28-url-shortener.md) |
 | Laboratórios legados L01–L14 | Script local aprovado em 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). O log histórico é separado. CI externo NOT RUN |
 | Receita Spring em quarentena | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
-| Testes unitários de módulos de aplicação | NOT RUN | Nenhum módulo está registrado no reator Maven ou na allowlist de CI |
-| Testes de integração (`-Pintegration`, Testcontainers) | NOT RUN | Nenhum módulo solicitou infraestrutura real ainda |
+| Testes unitários de módulos de aplicação | Encurtador de URL PASS | Os demais módulos de aplicação não estão implementados |
+| Testes de integração (`-Pintegration`, Testcontainers) | Encurtador de URL PASS, 7 testes | Demais módulos NOT RUN |
 | Compatibilidade Java 25 para módulos | NOT RUN | O agregador raiz aceita o perfil `java25-compat` localmente |
 | GitHub Actions externos | NOT RUN | Os workflows existem; este bootstrap não publicou nem disparou CI remoto |
 
@@ -51,7 +52,7 @@ Os intervalos abaixo são a correlação de estudo deste companheiro. Eles não 
 | [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 56–62 | Planejado |
 | [artificial-intelligence/rag/](artificial-intelligence/rag/) | 56–62 | Planejado |
 | [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 56–62 | Planejado |
-| [case-studies/](case-studies/) | 37–51 | Planejado; cada estudo de caso vive somente em sua pasta canônica aqui |
+| [case-studies/](case-studies/) | 37–51 | Encurtador de URL implementado; demais casos planejados |
 | [labs/](labs/) | 1–62, por laboratório | L01–L14 legados implementados |
 | [benchmarks/](benchmarks/) | — | Planejado; somente scripts, sem afirmações de throughput |
 

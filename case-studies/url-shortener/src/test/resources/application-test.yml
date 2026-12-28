@@ -1,0 +1,14 @@
+app:
+  owners:
+    - username: owner-a
+      password: test-owner-a-password
+    - username: owner-b
+      password: test-owner-b-password
+  rate-limit:
+    capacity: 20
+    refill-per-second: 2
+    max-owners: 100
+
+spring:
+  datasource:
+    password: unused-until-testcontainers

@@ -1,6 +1,6 @@
 # Laboratórios
 
-Os modelos locais herdados ficam em [legacy/](legacy/). Os projetos canônicos continuam **planejados**. Os intervalos de capítulo seguem o [roteiro de estudo](../docs/study-roadmap/README.pt-BR.md).
+Os modelos locais herdados ficam em [legacy/](legacy/). Os intervalos de capítulo seguem o [roteiro de estudo](../docs/study-roadmap/README.pt-BR.md). O encurtador de URL está implementado em [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md). L02 e L11 continuam modelos educacionais e não provam esse serviço.
 
 English: [README.md](README.md)
 
