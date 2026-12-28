@@ -4,7 +4,7 @@
 
 English: [README.md](README.md)
 
-Eventos, chaves, ordenação, retries e dedup do consumidor. A imagem pinada para trabalho futuro é `apache/kafka:4.4.0`. Nenhum módulo Kafka está implementado aqui.
+Eventos, chaves, ordenação, retries e dedup do consumidor. A imagem pinada é `apache/kafka:4.4.0`. O uso canônico de Kafka fica no estudo de caso de reservas ligado abaixo. Esta pasta continua um índice.
 
 ## Pré-requisito
 
@@ -21,7 +21,7 @@ Bancos de dados e sistemas distribuídos.
 ## Laboratórios e projetos
 
 - Laboratórios: L09 e L10 em [labs/legacy/sql_labs.py](../labs/legacy/sql_labs.py). L12 janelas por tempo de evento em [labs/legacy/Labs.java](../labs/legacy/Labs.java). São modelos locais, não um cluster Kafka.
-- Projetos: Módulo Kafka planejado em `kafka/`. Nenhum subdiretório existe ainda.
+- Projetos: As reservas de horário publicam um outbox transacional no Kafka e fazem dedup em uma inbox do consumidor: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.pt-BR.md). L09 e L10 continuam modelos SQLite, não esse serviço.
 
 ## Exercício independente
 

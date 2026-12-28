@@ -35,6 +35,7 @@
   <modules>
     <module>case-studies/url-shortener</module>
     <module>case-studies/distributed-rate-limiter</module>
+    <module>case-studies/appointment-reservations</module>
   </modules>
 
   <dependencyManagement>

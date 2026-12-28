@@ -21,7 +21,7 @@ Fundamentals.
 ## Labs and projects
 
 - Labs: L07 atomic transfer and L08 bulkhead in [labs/legacy/Labs.java](../labs/legacy/Labs.java). Run with [labs/README.md](../labs/README.md).
-- Projects: Planned Java module directory: `java/` currently holds only this index. The rate limiter concurrency test lives in [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.md). L08 remains an educational bulkhead model.
+- Projects: Planned Java module directory: `java/` currently holds only this index. The rate limiter concurrency test lives in [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.md). The reservations parallel-hold test lives in [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.md). L08 remains an educational bulkhead model.
 
 ## Independent exercise
 

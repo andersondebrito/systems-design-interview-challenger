@@ -1,0 +1,9 @@
+INSERT INTO slots (id, resource_name, starts_at, ends_at) VALUES
+  ('11111111-1111-1111-1111-111111111111', 'clinic-a', '2026-12-29T10:00:00Z', '2026-12-29T10:30:00Z'),
+  ('22222222-2222-2222-2222-222222222222', 'clinic-a', '2026-12-29T11:00:00Z', '2026-12-29T11:30:00Z'),
+  ('33333333-3333-3333-3333-333333333333', 'clinic-b', '2026-12-29T10:00:00Z', '2026-12-29T10:30:00Z'),
+  ('44444444-4444-4444-4444-444444444444', 'clinic-b', '2026-12-29T14:00:00Z', '2026-12-29T14:30:00Z');
+
+INSERT INTO slot_projections (slot_id, reservation_id, status, last_event_id, updated_at)
+SELECT id, NULL, 'AVAILABLE', '00000000-0000-0000-0000-000000000000', starts_at
+FROM slots;

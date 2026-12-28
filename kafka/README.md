@@ -4,7 +4,7 @@ Study index for chapters 20–25. Status: **planned** as a canonical module. Exi
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 
-Events, keys, ordering, retries, and consumer dedup. The pinned image for later work is `apache/kafka:4.4.0`. No Kafka module is implemented here.
+Events, keys, ordering, retries, and consumer dedup. The pinned image is `apache/kafka:4.4.0`. Canonical Kafka usage lives in the reservations case study linked below. This folder stays an index.
 
 ## Prerequisite
 
@@ -21,7 +21,7 @@ Databases and distributed systems.
 ## Labs and projects
 
 - Labs: L09 and L10 in [labs/legacy/sql_labs.py](../labs/legacy/sql_labs.py). L12 event-time windows in [labs/legacy/Labs.java](../labs/legacy/Labs.java). These are local models, not a Kafka cluster.
-- Projects: Planned Kafka module under `kafka/`. No subdirectory exists yet.
+- Projects: Appointment reservations publish a transactional outbox to Kafka and deduplicate in a consumer inbox: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.md). L09 and L10 remain SQLite models, not that service.
 
 ## Independent exercise
 

@@ -82,8 +82,8 @@ Uma pasta ou um arquivo de teste não é um passe. Números de benchmark ficam e
 
 ### Semana 9 — Capítulos 44–51
 
-- Tema: estudos de caso, planejado
-- Prática: acrescente um modelo de ameaça com as quatro perguntas da [página de threat modeling da OWASP](https://owasp.org/www-community/Threat_Modeling) (verificado em 2026-12-28).
+- Tema: estudos de caso
+- Prática: execute as [reservas de horário](../../case-studies/appointment-reservations/README.pt-BR.md) e acrescente um modelo de ameaça com as quatro perguntas da [página de threat modeling da OWASP](https://owasp.org/www-community/Threat_Modeling) (verificado em 2026-12-28).
 - Revisão: as ameaças nomeiam uma mitigação ou uma aceitação explícita. Nenhum segredo fica nas notas.
 
 ### Semana 10 — Capítulos 52–55

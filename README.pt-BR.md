@@ -23,10 +23,11 @@ O livro explica o raciocínio de entrevista. Este repositório guarda exemplos e
 | Pastas de tópico | Índices de estudo | Os READMEs de tema apontam para os laboratórios e para os estudos de caso implementados |
 | Encurtador de URL | Unidade e integração locais PASS em 2026-12-28 | [case-studies/url-shortener](case-studies/url-shortener/README.pt-BR.md), [docs/evidence/2026-12-28-url-shortener.md](docs/evidence/2026-12-28-url-shortener.md) |
 | Limitador de taxa distribuído | Unidade e integração locais PASS em 2026-12-28 | [case-studies/distributed-rate-limiter](case-studies/distributed-rate-limiter/README.pt-BR.md), [docs/evidence/2026-12-28-distributed-rate-limiter.md](docs/evidence/2026-12-28-distributed-rate-limiter.md) |
+| Reservas de horário | Unidade e integração locais PASS em 2026-12-28 | [case-studies/appointment-reservations](case-studies/appointment-reservations/README.pt-BR.md), [docs/evidence/2026-12-28-appointment-reservations.md](docs/evidence/2026-12-28-appointment-reservations.md) |
 | Laboratórios legados L01–L14 | Script local aprovado em 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). O log histórico é separado. CI externo NOT RUN |
 | Receita Spring em quarentena | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
-| Testes unitários de módulos de aplicação | Encurtador de URL PASS; limitador de taxa PASS | Os demais módulos de aplicação não estão implementados |
-| Testes de integração (`-Pintegration`, Testcontainers) | Encurtador de URL PASS, 7 testes; limitador de taxa PASS, 6 testes | Demais módulos NOT RUN |
+| Testes unitários de módulos de aplicação | Encurtador de URL PASS; limitador de taxa PASS; reservas PASS | Os demais módulos de aplicação não estão implementados |
+| Testes de integração (`-Pintegration`, Testcontainers) | Encurtador de URL PASS, 7 testes; limitador de taxa PASS, 6 testes; reservas PASS, 7 testes | Demais módulos NOT RUN |
 | Compatibilidade Java 25 para módulos | NOT RUN | O agregador raiz aceita o perfil `java25-compat` localmente |
 | GitHub Actions externos | NOT RUN | Os workflows existem; este bootstrap não publicou nem disparou CI remoto |
 
@@ -38,14 +39,14 @@ Os intervalos abaixo são a correlação de estudo deste companheiro. Eles não 
 
 | Pasta | Intervalo | Status do código |
 | --- | --- | --- |
-| [fundamentals/](fundamentals/) | 1–7 | Somente índice. L01 legado existe |
+| [fundamentals/](fundamentals/) | 1–7 | Somente índice. L01 legado existe. O estudo de caso de reservas está ligado |
 | [distributed-systems/](distributed-systems/) | 8–13 | Somente índice. L04, L05 e L08 legados existem. O estudo de caso do limitador está ligado |
 | [design-patterns/](design-patterns/) | 56–62 | Somente índice |
 | [java/](java/) | 26–30 | Somente índice. L07 e L08 legados existem |
-| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Somente índice. Módulo de reserva planejado |
+| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Somente índice. O estudo de caso de reservas está ligado |
 | [databases/](databases/) | 14–19 | Somente índice. L09–L11 legados existem em SQLite |
 | [microservices/](microservices/) | 8–13, 31–36 | Somente índice |
-| [kafka/](kafka/) | 20–25 | Somente índice. L09, L10 e L12 legados existem como modelos locais |
+| [kafka/](kafka/) | 20–25 | Somente índice. L09, L10 e L12 legados existem como modelos locais. As reservas usam outbox Kafka |
 | [redis/](redis/) | 14–19 | Somente índice. L02 e L03 legados existem em memória. O limitador usa Redis como armazenamento do bucket |
 | [opensearch/](opensearch/) | 14–19, 56–62 | Somente índice. L13 legado é em processo |
 | [docker/](docker/) | 31–36 | Somente índice. NOT RUN |
@@ -53,7 +54,7 @@ Os intervalos abaixo são a correlação de estudo deste companheiro. Eles não 
 | [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 56–62 | Planejado |
 | [artificial-intelligence/rag/](artificial-intelligence/rag/) | 56–62 | Planejado |
 | [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 56–62 | Planejado |
-| [case-studies/](case-studies/) | 37–51 | Encurtador de URL e limitador de taxa distribuído implementados; demais casos planejados |
+| [case-studies/](case-studies/) | 37–51 | Encurtador de URL, limitador de taxa e reservas de horário implementados; demais casos planejados |
 | [labs/](labs/) | 1–62, por laboratório | L01–L14 legados implementados |
 | [benchmarks/](benchmarks/) | — | Planejado; somente scripts, sem afirmações de throughput |
 
@@ -102,7 +103,7 @@ cp .env.example .env
 ./mvnw -B verify
 ```
 
-O projeto raiz é um agregador POM com gerenciamento de dependências. Os módulos filhos registrados são o encurtador de URL e o limitador de taxa distribuído. Cada aplicação constrói de forma independente:
+O projeto raiz é um agregador POM com gerenciamento de dependências. Os módulos filhos registrados são o encurtador de URL, o limitador de taxa distribuído e as reservas de horário. Cada aplicação constrói de forma independente:
 
 ```bash
 ./mvnw -f <module>/pom.xml -B verify

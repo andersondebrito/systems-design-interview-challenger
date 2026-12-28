@@ -21,7 +21,7 @@ None. Start here.
 ## Labs and projects
 
 - Labs: L01 booking and HTTP replay in [labs/legacy/Labs.java](../labs/legacy/Labs.java). Catalog: [labs/README.md](../labs/README.md).
-- Projects: Planned booking service. The `spring-boot/` folder is only this study index. No Maven module directory exists yet, so it is not linked. The quarantined recipe under `labs/legacy/examples/spring-recipe/` is not this project.
+- Projects: Appointment reservations implement hold, confirm, and cancel: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.md). The quarantined recipe under `labs/legacy/examples/spring-recipe/` is not this project. L01 remains an educational model.
 
 ## Independent exercise
 

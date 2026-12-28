@@ -21,7 +21,7 @@ Fundamentos.
 ## Laboratórios e projetos
 
 - Laboratórios: L07 transferência atômica e L08 bulkhead em [labs/legacy/Labs.java](../labs/legacy/Labs.java). Execute com [labs/README.md](../labs/README.md).
-- Projetos: Diretório planejado do módulo Java: `java/` hoje contém apenas este índice. O teste de concorrência do limitador vive em [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.pt-BR.md). L08 continua um modelo educacional de bulkhead.
+- Projetos: Diretório planejado do módulo Java: `java/` hoje contém apenas este índice. O teste de concorrência do limitador vive em [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.pt-BR.md). O teste de retenção paralela das reservas vive em [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.pt-BR.md). L08 continua um modelo educacional de bulkhead.
 
 ## Exercício independente
 

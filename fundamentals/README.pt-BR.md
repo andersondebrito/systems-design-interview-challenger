@@ -21,7 +21,7 @@ Nenhum. Comece aqui.
 ## Laboratórios e projetos
 
 - Laboratórios: L01 reserva e replay HTTP em [labs/legacy/Labs.java](../labs/legacy/Labs.java). Catálogo: [labs/README.md](../labs/README.md).
-- Projetos: Serviço de reserva planejado. A pasta `spring-boot/` é somente este índice de estudo. Nenhum módulo Maven existe ainda, então ele não é um link. A receita em quarentena em `labs/legacy/examples/spring-recipe/` não é esse projeto.
+- Projetos: As reservas de horário implementam reter, confirmar e cancelar: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.pt-BR.md). A receita em quarentena em `labs/legacy/examples/spring-recipe/` não é esse projeto. L01 continua um modelo educacional.
 
 ## Exercício independente
 

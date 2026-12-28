@@ -20,8 +20,8 @@ Fundamentals, chapters 1–7.
 
 ## Labs and projects
 
-- Labs: L04 quota, L05 fenced lease, and L08 bulkhead in [labs/legacy/Labs.java](../labs/legacy/Labs.java).
-- Projects: The distributed rate limiter is the canonical case for a shared admission decision: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.md). L04 remains an educational quota model, not that service.
+- Labs: L04 quota, L05 fenced lease, and L08 bulkhead in [labs/legacy/Labs.java](../labs/legacy/Labs.java). L05 remains an educational lease model and does not prove hold expiry in the reservations service.
+- Projects: The distributed rate limiter is the canonical case for a shared admission decision: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.md). Appointment reservations expire holds from an injected clock: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.md). L04 remains an educational quota model, not that service.
 
 ## Independent exercise
 

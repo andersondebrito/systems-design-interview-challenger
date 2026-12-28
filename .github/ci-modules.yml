@@ -7,9 +7,11 @@
 unit_modules:
   - case-studies/url-shortener
   - case-studies/distributed-rate-limiter
+  - case-studies/appointment-reservations
 
 java25_modules: []
 
 integration_modules:
   - case-studies/url-shortener
   - case-studies/distributed-rate-limiter
+  - case-studies/appointment-reservations

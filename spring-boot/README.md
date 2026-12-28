@@ -21,7 +21,7 @@ Fundamentals and Java.
 ## Labs and projects
 
 - Labs: L01 HTTP replay in [labs/legacy/Labs.java](../labs/legacy/Labs.java). The Spring recipe is quarantined and NOT RUN: [labs/legacy/examples/spring-recipe/QUARANTINE.md](../labs/legacy/examples/spring-recipe/QUARANTINE.md).
-- Projects: Spring Boot applications include the URL shortener: [case-studies/url-shortener](../case-studies/url-shortener/README.md) and the distributed rate limiter: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.md). A booking service under `spring-boot/` is still planned and is not linked.
+- Projects: Spring Boot applications include the URL shortener: [case-studies/url-shortener](../case-studies/url-shortener/README.md), the distributed rate limiter: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.md), and appointment reservations: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.md).
 
 ## Independent exercise
 

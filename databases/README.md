@@ -21,7 +21,7 @@ Fundamentals.
 ## Labs and projects
 
 - Labs: L09 outbox, L10 dedup, and L11 keyset pagination in [labs/legacy/sql_labs.py](../labs/legacy/sql_labs.py). Those tests use SQLite, not PostgreSQL.
-- Projects: The URL shortener stores links in PostgreSQL with Flyway, constraints, and keyset pagination: [case-studies/url-shortener](../case-studies/url-shortener/README.md). A separate module under `databases/` is not planned as a second copy of that code.
+- Projects: The URL shortener stores links in PostgreSQL with Flyway, constraints, and keyset pagination: [case-studies/url-shortener](../case-studies/url-shortener/README.md). Appointment reservations store slots, holds, idempotency, outbox, and inbox in PostgreSQL: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.md). A separate module under `databases/` is not planned as a second copy of that code.
 
 ## Independent exercise
 

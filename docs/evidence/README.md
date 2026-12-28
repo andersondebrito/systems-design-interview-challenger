@@ -64,3 +64,4 @@ Exact Surefire/Failsafe totals:
 | 2026-12-28 | Study roadmap and theme indexes | Documentation only. No new tests. Link checks recorded in the evidence file | [2026-12-28-study-roadmap.md](2026-12-28-study-roadmap.md) |
 | 2026-12-28 | URL shortener | Unit PASS 27; integration PASS 7; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-url-shortener.md](2026-12-28-url-shortener.md) |
 | 2026-12-28 | Distributed rate limiter | Unit PASS 12; integration PASS 6; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-distributed-rate-limiter.md](2026-12-28-distributed-rate-limiter.md) |
+| 2026-12-28 | Appointment reservations | Unit PASS 10; integration PASS 7; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-appointment-reservations.md](2026-12-28-appointment-reservations.md) |

@@ -21,7 +21,7 @@ Fundamentos e Java.
 ## Laboratórios e projetos
 
 - Laboratórios: Replay HTTP de L01 em [labs/legacy/Labs.java](../labs/legacy/Labs.java). A receita Spring está em quarentena e NOT RUN: [labs/legacy/examples/spring-recipe/QUARANTINE.md](../labs/legacy/examples/spring-recipe/QUARANTINE.md).
-- Projetos: As aplicações Spring Boot incluem o encurtador de URL: [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md) e o limitador de taxa distribuído: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.pt-BR.md). Um serviço de reserva em `spring-boot/` continua planejado e não é um link.
+- Projetos: As aplicações Spring Boot incluem o encurtador de URL: [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md), o limitador de taxa distribuído: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.pt-BR.md) e as reservas de horário: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.pt-BR.md).
 
 ## Exercício independente
 

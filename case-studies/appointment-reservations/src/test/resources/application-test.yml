@@ -1,0 +1,16 @@
+app:
+  hold-ttl: 120s
+  workers:
+    enabled: false
+    batch-size: 20
+  clients:
+    - username: client-a
+      password: test-client-a-password
+    - username: client-b
+      password: test-client-b-password
+
+spring:
+  datasource:
+    password: unused-until-testcontainers
+  kafka:
+    bootstrap-servers: unused-until-testcontainers:9092

@@ -82,8 +82,8 @@ A folder or test file is not a pass. Benchmark numbers stay blank until a real r
 
 ### Week 9 — Chapters 44–51
 
-- Theme: case studies, planned
-- Practice: add a threat model using the four questions in the [OWASP threat modeling page](https://owasp.org/www-community/Threat_Modeling) (verified 2026-12-28).
+- Theme: case studies
+- Practice: run [appointment reservations](../../case-studies/appointment-reservations/README.md) and add a threat model using the four questions in the [OWASP threat modeling page](https://owasp.org/www-community/Threat_Modeling) (verified 2026-12-28).
 - Review: threats name a mitigation or an explicit acceptance. No secrets are stored in the notes.
 
 ### Week 10 — Chapters 52–55

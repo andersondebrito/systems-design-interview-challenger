@@ -20,8 +20,8 @@ Fundamentos, capítulos 1–7.
 
 ## Laboratórios e projetos
 
-- Laboratórios: L04 quota, L05 lease com fencing e L08 bulkhead em [labs/legacy/Labs.java](../labs/legacy/Labs.java).
-- Projetos: O limitador de taxa distribuído é o caso canônico de uma decisão de admissão compartilhada: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.pt-BR.md). L04 continua um modelo educacional de quota, não esse serviço.
+- Laboratórios: L04 quota, L05 lease com fencing e L08 bulkhead em [labs/legacy/Labs.java](../labs/legacy/Labs.java). L05 continua um modelo educacional de lease e não prova a expiração de retenção no serviço de reservas.
+- Projetos: O limitador de taxa distribuído é o caso canônico de uma decisão de admissão compartilhada: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.pt-BR.md). As reservas de horário expiram retenções a partir de um relógio injetado: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.pt-BR.md). L04 continua um modelo educacional de quota, não esse serviço.
 
 ## Exercício independente
 
