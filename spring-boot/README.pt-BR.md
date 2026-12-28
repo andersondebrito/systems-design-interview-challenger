@@ -1,9 +1,40 @@
 # Spring Boot
 
-Status: **planejado**. Nenhum módulo executável está registrado aqui ainda.
-
-Serviços Spring Boot 4.2 que executam de forma independente em loopback.
-
-Veja o [README.pt-BR.md](../README.pt-BR.md) da raiz para setup, status e a separação entre livro e código.
+Índice de estudo dos capítulos 1–7, 31–36, 56–62. Status: **planejado** como módulo canônico. O código executável existente é ligado abaixo e não é copiado para esta pasta.
 
 English: [README.md](README.md)
+
+APIs HTTP no baseline do repositório: Spring Boot 4.2.1, Java 21, bind em loopback, Problem Details e probes de saúde. Nenhum módulo de aplicação está registrado ainda.
+
+## Pré-requisito
+
+Fundamentos e Java.
+
+## Checklist de conceitos
+
+- Versione rotas sob `/api/v1` e valide a entrada.
+- Devolva Problem Details consistente e um correlation ID.
+- Faça bind em loopback. Mantenha usuários sintéticos explícitos.
+- Exponha health e readiness. Não publique endpoints de debug.
+- Mantenha a especificação OpenAPI alinhada aos testes.
+
+## Laboratórios e projetos
+
+- Laboratórios: Replay HTTP de L01 em [labs/legacy/Labs.java](../labs/legacy/Labs.java). A receita Spring está em quarentena e NOT RUN: [labs/legacy/examples/spring-recipe/QUARANTINE.md](../labs/legacy/examples/spring-recipe/QUARANTINE.md).
+- Projetos: Módulo planejado: um serviço de reserva em `spring-boot/`. Esse módulo ainda não existe, então não é ligado como diretório.
+
+## Exercício independente
+
+Desenhe `POST /api/v1/reservations` com `Idempotency-Key`. Liste os status de criação, replay, conflito de payload e falha de validação. Declare o timeout da dependência de saída e o orçamento de retry.
+
+## Trade-off ou cenário de erro
+
+Um timeout generoso no cliente espera um sucesso lento. Um timeout curto com retry precisa de idempotência, senão a segunda tentativa pode criar uma segunda reserva.
+
+## Fontes
+
+- [Requisitos de sistema do Spring Boot 4.2.1](https://docs.spring.io/spring-boot/4.2.1/system-requirements.html) — verificado em 2026-12-28. Java 17 a 27.
+- [Endpoints do Actuator do Spring Boot](https://docs.spring.io/spring-boot/reference/actuator/endpoints.html) — verificado em 2026-12-28. O caminho versionado `/4.2.1/reference/actuator/endpoints.html` redirecionou para cá.
+- [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457.html) — verificado em 2026-12-28.
+
+Roteiro: [docs/study-roadmap/](../docs/study-roadmap/README.pt-BR.md)

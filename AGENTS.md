@@ -97,4 +97,4 @@ A case study lives only in its canonical folder under `case-studies/`. AI projec
 
 ## Current repository state
 
-The bootstrap created the folder contract, root POM, Maven Wrapper, and documentation. Legacy labs L01–L14 live in `labs/legacy/` and have a local `run-tests.sh` result recorded in `docs/evidence/`. The Spring recipe under `labs/legacy/examples/spring-recipe/` is quarantined and is not a registered module. No canonical application module is implemented. Application Maven unit and integration tests are **NOT RUN**. External CI is **NOT RUN**.
+The bootstrap created the folder contract, root POM, Maven Wrapper, and documentation. Legacy labs L01–L14 live in `labs/legacy/` and have a local `run-tests.sh` result recorded in `docs/evidence/`. Theme folders and `docs/study-roadmap/` are study indexes, not application modules. The Spring recipe under `labs/legacy/examples/spring-recipe/` is quarantined and is not a registered module. No canonical application module is implemented. Application Maven unit and integration tests are **NOT RUN**. External CI is **NOT RUN**.

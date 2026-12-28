@@ -1,9 +1,39 @@
 # Fundamentos
 
-Status: **planejado**. Nenhum módulo executável está registrado aqui ainda.
-
-Estimativa de capacidade, latência, disponibilidade e outros fundamentos de entrevista.
-
-Veja o [README.pt-BR.md](../README.pt-BR.md) da raiz para setup, status e a separação entre livro e código.
+Índice de estudo dos capítulos 1–7. Status: **planejado** como módulo canônico. O código executável existente é ligado abaixo e não é copiado para esta pasta.
 
 English: [README.md](README.md)
+
+Requisitos, forma da API e estimativas de capacidade. Esta pasta é um índice de estudo. O código executável fica nos laboratórios e, depois, em um módulo canônico.
+
+## Pré-requisito
+
+Nenhum. Comece aqui.
+
+## Checklist de conceitos
+
+- Separe requisitos funcionais de metas de latência, disponibilidade e consistência.
+- Escreva o contrato da API com versionamento, validação e formato de erro antes de escolher o armazenamento.
+- Estime capacidade com unidades: requisições por segundo, bytes do payload, dias de retenção e fator de pico.
+- Aplique a lei de Little como L = λW, com λ em requisições/segundo e W em segundos, para L ser a quantidade de requisições em voo.
+- Declare SLO e custo hipotéticos como hipotéticos. Não invente vazão medida.
+
+## Laboratórios e projetos
+
+- Laboratórios: L01 reserva e replay HTTP em [labs/legacy/Labs.java](../labs/legacy/Labs.java). Catálogo: [labs/README.md](../labs/README.md).
+- Projetos: Serviço de reserva planejado. A pasta `spring-boot/` é somente este índice de estudo. Nenhum módulo Maven existe ainda, então ele não é um link. A receita em quarentena em `labs/legacy/examples/spring-recipe/` não é esse projeto.
+
+## Exercício independente
+
+Um help desk recebe 40 criações de chamado por segundo no pico. O tempo médio no serviço é 250 ms. Calcule as requisições em voo com a lei de Little, mostre o cancelamento de unidades e recalcule se a média sobe para 2 segundos porque uma dependência fica lenta. Escreva a decisão de controle de admissão antes que a fila cresça sem limite.
+
+## Trade-off ou cenário de erro
+
+Um timeout curto protege o chamador e pode gerar trabalho duplicado se o cliente repetir uma requisição que já teve sucesso. Combine o timeout com uma chave de idempotência no escopo do chamador, como L01 faz em processo.
+
+## Fontes
+
+- [RFC 9457 Problem Details](https://www.rfc-editor.org/rfc/rfc9457.html) — verificado em 2026-12-28.
+- A página ACM da lei de Little `https://dl.acm.org/doi/10.1145/1435417.1435432` devolveu HTTP 403 em 2026-12-28. A fórmula acima é o enunciado usual L = λW; a página ACM fica marcada como não verificada.
+
+Roteiro: [docs/study-roadmap/](../docs/study-roadmap/README.pt-BR.md)

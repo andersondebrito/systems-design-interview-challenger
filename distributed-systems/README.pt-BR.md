@@ -1,9 +1,40 @@
 # Sistemas distribuídos
 
-Status: **planejado**. Nenhum módulo executável está registrado aqui ainda.
-
-Consistência, replicação, particionamento, consenso e modos de falha.
-
-Veja o [README.pt-BR.md](../README.pt-BR.md) da raiz para setup, status e a separação entre livro e código.
+Índice de estudo dos capítulos 8–13. Status: **planejado** como módulo canônico. O código executável existente é ligado abaixo e não é copiado para esta pasta.
 
 English: [README.md](README.md)
+
+Replicação, partições, leases e falha. Os modelos locais ficam nos laboratórios legados. Nenhum cluster distribuído está implementado nesta pasta.
+
+## Pré-requisito
+
+Fundamentos, capítulos 1–7.
+
+## Checklist de conceitos
+
+- Declare o modelo de falha: queda, timeout ou partição.
+- Distinga CAP durante uma partição de PACELC, latência versus consistência, quando o sistema está saudável.
+- Escreva as premissas de quorum: número de réplicas, quorum de leitura, quorum de escrita e o que acontece com a minoria.
+- Use um token de fencing para que um dono expirado não escreva depois da tomada.
+- Limite retries com orçamento, backoff e falha terminal. Um timeout não prova que o lado remoto não fez nada.
+
+## Laboratórios e projetos
+
+- Laboratórios: L04 quota, L05 lease com fencing e L08 bulkhead em [labs/legacy/Labs.java](../labs/legacy/Labs.java).
+- Projetos: Notas canônicas e módulos futuros ficam nesta pasta somente depois de existirem. Nenhum subdiretório é ligado ainda.
+
+## Exercício independente
+
+Três réplicas guardam um mapa de assentos. Você exige W=2 e R=2. Uma partição deixa uma réplica sozinha. Diga qual lado pode aceitar escrita, qual lado deve recusar e por que um timeout do cliente no lado majoritário ainda precisa de retry idempotente.
+
+## Trade-off ou cenário de erro
+
+CAP pergunta o que se abre mão quando ocorre uma partição. PACELC acrescenta a escolha no caminho saudável: menor latência ou consistência mais forte. Um sistema pode ser disponível e consistente dentro de um datacenter e ainda escolher latência em vez de consistência entre regiões.
+
+## Fontes
+
+- [Gilbert e Lynch, Perspectives on the CAP Theorem](https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf) — verificado em 2026-12-28.
+- [Brewer, keynote PODC 2000](https://www.cs.berkeley.edu/~brewer/cs262b-2004/PODC-keynote.pdf) — verificado em 2026-12-28 após redirecionamento.
+- [Abadi, nota PACELC](https://dbmsmusings.blogspot.com/2010/04/problems-with-cap-and-yahoos-little.html) — verificado em 2026-12-28.
+
+Roteiro: [docs/study-roadmap/](../docs/study-roadmap/README.pt-BR.md)

@@ -1,6 +1,6 @@
 # Test evidence
 
-Record actual runs here or in module docs. A test file existing is not a passed test.
+Record actual runs here or in module docs. A test file existing is not a passed test. Status words are defined in [STATUS.md](STATUS.md).
 
 Copy the template below. Fill every field from a real command. Use `PASS`, `FAIL`, or `NOT RUN`. If a command was not executed, write `NOT RUN` and the blocker.
 
@@ -61,3 +61,4 @@ Exact Surefire/Failsafe totals:
 | --- | --- | --- | --- |
 | 2026-12-28 | Repository bootstrap | Root Maven PASS; application tests NOT RUN; external CI NOT RUN | [2026-12-28-bootstrap.md](2026-12-28-bootstrap.md) |
 | 2026-12-28 | Legacy labs L01–L14 | Local script PASS, 17 Java / 8 SQLite / 6 Python; Spring recipe NOT RUN; external CI NOT RUN | [2026-12-28-legacy-labs.md](2026-12-28-legacy-labs.md) |
+| 2026-12-28 | Study roadmap and theme indexes | Documentation only. No new tests. Link checks recorded in the evidence file | [2026-12-28-study-roadmap.md](2026-12-28-study-roadmap.md) |

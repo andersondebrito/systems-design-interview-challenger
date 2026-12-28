@@ -32,28 +32,28 @@ A test file, workflow, or folder existing is not a passed test. Modules enter th
 
 ## Chapter mapping
 
-Chapter numbers remain `UNRESOLVED` until the published outline is confirmed. Topic folders below are the code map, not a claim that a chapter already has runnable samples.
+The ranges below are the study correlation used by this companion. They are not a copy of chapter text. The week-by-week plan is [docs/study-roadmap/](docs/study-roadmap/).
 
-| Topic folder | Book mapping | Code status |
+| Topic folder | Chapter range | Code status |
 | --- | --- | --- |
-| [fundamentals/](fundamentals/) | `UNRESOLVED` | Planned |
-| [distributed-systems/](distributed-systems/) | `UNRESOLVED` | Planned |
-| [design-patterns/](design-patterns/) | `UNRESOLVED` | Planned |
-| [java/](java/) | `UNRESOLVED` | Planned |
-| [spring-boot/](spring-boot/) | `UNRESOLVED` | Planned |
-| [databases/](databases/) | `UNRESOLVED` | Planned |
-| [microservices/](microservices/) | `UNRESOLVED` | Planned |
-| [kafka/](kafka/) | `UNRESOLVED` | Planned |
-| [redis/](redis/) | `UNRESOLVED` | Planned |
-| [opensearch/](opensearch/) | `UNRESOLVED` | Planned |
-| [docker/](docker/) | `UNRESOLVED` | Planned |
-| [kubernetes/](kubernetes/) | `UNRESOLVED` | Planned |
-| [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | `UNRESOLVED` | Planned |
-| [artificial-intelligence/rag/](artificial-intelligence/rag/) | `UNRESOLVED` | Planned |
-| [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | `UNRESOLVED` | Planned |
-| [case-studies/](case-studies/) | `UNRESOLVED` | Planned; each case study lives only in its canonical folder here |
-| [labs/](labs/) | `UNRESOLVED` | Planned |
-| [benchmarks/](benchmarks/) | `UNRESOLVED` | Planned; scripts only, no throughput claims |
+| [fundamentals/](fundamentals/) | 1–7 | Index only. Legacy L01 exists |
+| [distributed-systems/](distributed-systems/) | 8–13 | Index only. Legacy L04, L05, L08 exist |
+| [design-patterns/](design-patterns/) | 56–62 | Index only |
+| [java/](java/) | 26–30 | Index only. Legacy L07, L08 exist |
+| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Index only. Booking module planned |
+| [databases/](databases/) | 14–19 | Index only. Legacy L09–L11 exist as SQLite |
+| [microservices/](microservices/) | 8–13, 31–36 | Index only |
+| [kafka/](kafka/) | 20–25 | Index only. Legacy L09, L10, L12 exist as local models |
+| [redis/](redis/) | 14–19 | Index only. Legacy L02, L03 exist in memory |
+| [opensearch/](opensearch/) | 14–19, 56–62 | Index only. Legacy L13 is in-process |
+| [docker/](docker/) | 31–36 | Index only. NOT RUN |
+| [kubernetes/](kubernetes/) | 31–36 | Index only. NOT RUN |
+| [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 56–62 | Planned |
+| [artificial-intelligence/rag/](artificial-intelligence/rag/) | 56–62 | Planned |
+| [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 56–62 | Planned |
+| [case-studies/](case-studies/) | 37–51 | Planned; each case study lives only in its canonical folder here |
+| [labs/](labs/) | 1–62, by lab | Legacy L01–L14 implemented |
+| [benchmarks/](benchmarks/) | — | Planned; scripts only, no throughput claims |
 
 See [docs/study-roadmap/](docs/study-roadmap/).
 

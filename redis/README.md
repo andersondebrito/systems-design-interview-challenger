@@ -1,9 +1,39 @@
 # Redis
 
-Status: **planned**. No runnable module is registered here yet.
-
-Caching, data structures, and consistency trade-offs.
-
-See the root [README.md](../README.md) for setup, status, and the book-versus-code split.
+Study index for chapters 14–19. Status: **planned** as a canonical module. Existing runnable code is linked below and is not copied into this folder.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
+
+Cache, counters, and stampede control. The pinned image for later work is `redis:8.10.5`. No Redis module is implemented here.
+
+## Prerequisite
+
+Databases.
+
+## Concept checklist
+
+- Decide whether Redis is a cache or a source of truth.
+- Version cache entries so a stale fill cannot overwrite a newer invalidation.
+- Protect a hot key from a stampede with a single filler or a short lock plus TTL.
+- Set TTLs and memory bounds.
+- Do not treat the quarantined fixed-window script as a token bucket.
+
+## Labs and projects
+
+- Labs: L02 versioned cache and L03 token bucket in [labs/legacy/Labs.java](../labs/legacy/Labs.java). The Lua file under the quarantined recipe is a fixed window and is NOT RUN.
+- Projects: Planned Redis module under `redis/`. No subdirectory exists yet.
+
+## Independent exercise
+
+A product page key expires and 200 requests miss at once. Each miss queries the database. Design a single-flight fill: who loads, what the others wait for, and what happens if the filler crashes before writing the cache.
+
+## Trade-off or error scenario
+
+A long TTL cuts database load and serves stale data. A short TTL keeps data fresher and raises stampede risk unless fills are coalesced.
+
+## Sources
+
+- [Redis develop documentation](https://redis.io/docs/latest/develop/) — verified 2026-12-28.
+- [Redis licenses](https://redis.io/legal/licenses/) — Redis Open Source 8 is tri-licensed. See [docs/THIRD-PARTY.md](../docs/THIRD-PARTY.md).
+
+Roadmap: [docs/study-roadmap/](../docs/study-roadmap/README.md)

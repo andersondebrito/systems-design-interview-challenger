@@ -17,6 +17,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Imported the existing L01–L14 companion labs into `labs/legacy/` without changing their source.
 - Quarantined the unexecuted Spring recipe and preserved its original workflow as an illustrative file.
 - Added a separate legacy-labs workflow that runs `bash run-tests.sh` from `labs/legacy`.
+- Added bilingual theme indexes, a 12-week study roadmap, and templates for ADRs, failure drills, and load-test reports.
 
 ### Status
 

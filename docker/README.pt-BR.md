@@ -1,9 +1,39 @@
 # Docker
 
-Status: **planejado**. Nenhum módulo executável está registrado aqui ainda.
-
-Imagens pinadas, runtimes non-root e arquivos Compose restritos a localhost.
-
-Veja o [README.pt-BR.md](../README.pt-BR.md) da raiz para setup, status e a separação entre livro e código.
+Índice de estudo dos capítulos 31–36. Status: **planejado** como módulo canônico. O código executável existente é ligado abaixo e não é copiado para esta pasta.
 
 English: [README.md](README.md)
+
+Imagens locais e arquivos Compose ligados a localhost. Não existe um Compose global que suba todas as aplicações.
+
+## Pré-requisito
+
+Setup de Java e Spring Boot do README raiz.
+
+## Checklist de conceitos
+
+- Pine tags de imagem. Não use `latest`.
+- Execute a imagem da aplicação como usuário non-root.
+- Publique portas somente em `127.0.0.1`.
+- Mantenha credenciais em variáveis de ambiente, não na imagem.
+- Dê a cada app o próprio arquivo Compose quando esse app existir.
+
+## Laboratórios e projetos
+
+- Laboratórios: Nenhum laboratório Docker foi executado ainda. O Compose da receita em quarentena está documentado em [labs/legacy/examples/spring-recipe/QUARANTINE.md](../labs/legacy/examples/spring-recipe/QUARANTINE.md) e não deve ser iniciado como setup do repositório.
+- Projetos: Os nomes de imagem pinados estão em [docs/adrs/0001-toolchain.md](../docs/adrs/0001-toolchain.md). Nenhum Dockerfile de aplicação existe ainda.
+
+## Exercício independente
+
+Escreva um serviço Compose para PostgreSQL que publique somente `127.0.0.1:5432`, use senha por ambiente e pine `postgres:18.7`. Liste o que você não colocará na imagem.
+
+## Trade-off ou cenário de erro
+
+Uma tag flutuante é conveniente e pode mudar sem aviso. Um patch pinado é reproduzível e precisa ser atualizado de propósito.
+
+## Fontes
+
+- [Documentação do Docker Compose](https://docs.docker.com/compose/) — verificado em 2026-12-28.
+- [Primeiros passos com Docker](https://docs.docker.com/get-started/) — verificado em 2026-12-28.
+
+Roteiro: [docs/study-roadmap/](../docs/study-roadmap/README.pt-BR.md)

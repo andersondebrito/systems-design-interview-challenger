@@ -1,6 +1,6 @@
 # Labs
 
-Legacy companion models live in [legacy/](legacy/). Canonical projects are still **planned**. Book chapter numbers are `UNRESOLVED`.
+Legacy companion models live in [legacy/](legacy/). Canonical projects are still **planned**. Chapter ranges follow the [study roadmap](../docs/study-roadmap/README.md).
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 
@@ -32,20 +32,20 @@ These tests check in-process or local-SQLite behavior. They do not measure produ
 
 | Lab | What the local model checks | Source | Book chapter | Canonical project | Status |
 | --- | --- | --- | --- | --- | --- |
-| L01 | One booking winner, caller-scoped replay, loopback HTTP conflict | `legacy/Labs.java` | `UNRESOLVED` | `spring-boot/` booking service | Planned. Legacy model implemented |
-| L02 | Versioned cache rejects stale fills | `legacy/Labs.java` | `UNRESOLVED` | `redis/` | Planned. Legacy model implemented |
-| L03 | In-memory token bucket with an injected clock | `legacy/Labs.java` | `UNRESOLVED` | `redis/` | Planned. Legacy model implemented. The quarantined Redis script is a fixed window, not this bucket |
-| L04 | Allocated regional quota | `legacy/Labs.java` | `UNRESOLVED` | `distributed-systems/` | Planned. Legacy model implemented |
-| L05 | Fenced lease rejects an expired owner | `legacy/Labs.java` | `UNRESOLVED` | `distributed-systems/` | Planned. Legacy model implemented |
-| L06 | Ambiguous payment result against a fake provider | `legacy/Labs.java` | `UNRESOLVED` | `case-studies/` | Planned. Legacy fake only |
-| L07 | Atomic in-memory transfer and overflow | `legacy/Labs.java` | `UNRESOLVED` | `java/` | Planned. Legacy model implemented |
-| L08 | Bulkhead saturation and release | `legacy/Labs.java` | `UNRESOLVED` | `microservices/` | Planned. Legacy model implemented |
-| L09 | Reservation plus transactional outbox on SQLite | `legacy/sql_labs.py` | `UNRESOLVED` | `databases/` and `kafka/` | Planned. SQLite model only |
-| L10 | Consumer dedup and crash-before-commit | `legacy/sql_labs.py` | `UNRESOLVED` | `kafka/` | Planned. SQLite model only |
-| L11 | Keyset pagination with equal timestamps | `legacy/sql_labs.py` | `UNRESOLVED` | `databases/` | Planned. SQLite model only |
-| L12 | Event-time windows, duplicates, and lateness | `legacy/Labs.java` | `UNRESOLVED` | `kafka/` | Planned. Legacy model implemented |
-| L13 | Exact cosine order plus tenant and deletion filters | `legacy/ai_labs.py` | `UNRESOLVED` | `artificial-intelligence/vector-databases/` and `artificial-intelligence/rag/` | Planned. Exact local vectors only |
-| L14 | Approval gate for amount, expiry, tenant, and replay | `legacy/ai_labs.py` | `UNRESOLVED` | `artificial-intelligence/mcp/` | Planned. No MCP server |
+| L01 | One booking winner, caller-scoped replay, loopback HTTP conflict | `legacy/Labs.java` | 1–7 | `spring-boot/` booking service | Planned. Legacy model implemented |
+| L02 | Versioned cache rejects stale fills | `legacy/Labs.java` | 14–19 | `redis/` | Planned. Legacy model implemented |
+| L03 | In-memory token bucket with an injected clock | `legacy/Labs.java` | 1–7, 14–19 | `redis/` | Planned. Legacy model implemented. The quarantined Redis script is a fixed window, not this bucket |
+| L04 | Allocated regional quota | `legacy/Labs.java` | 8–13 | `distributed-systems/` | Planned. Legacy model implemented |
+| L05 | Fenced lease rejects an expired owner | `legacy/Labs.java` | 8–13 | `distributed-systems/` | Planned. Legacy model implemented |
+| L06 | Ambiguous payment result against a fake provider | `legacy/Labs.java` | 8–13, 37–51 | `case-studies/` | Planned. Legacy fake only |
+| L07 | Atomic in-memory transfer and overflow | `legacy/Labs.java` | 26–30 | `java/` | Planned. Legacy model implemented |
+| L08 | Bulkhead saturation and release | `legacy/Labs.java` | 8–13 | `microservices/` | Planned. Legacy model implemented |
+| L09 | Reservation plus transactional outbox on SQLite | `legacy/sql_labs.py` | 14–19, 20–25 | `databases/` and `kafka/` | Planned. SQLite model only |
+| L10 | Consumer dedup and crash-before-commit | `legacy/sql_labs.py` | 20–25 | `kafka/` | Planned. SQLite model only |
+| L11 | Keyset pagination with equal timestamps | `legacy/sql_labs.py` | 14–19 | `databases/` | Planned. SQLite model only |
+| L12 | Event-time windows, duplicates, and lateness | `legacy/Labs.java` | 20–25 | `kafka/` | Planned. Legacy model implemented |
+| L13 | Exact cosine order plus tenant and deletion filters | `legacy/ai_labs.py` | 56–62 | `artificial-intelligence/vector-databases/` and `artificial-intelligence/rag/` | Planned. Exact local vectors only |
+| L14 | Approval gate for amount, expiry, tenant, and replay | `legacy/ai_labs.py` | 31–36, 56–62 | `artificial-intelligence/mcp/` | Planned. No MCP server |
 
 ## Quarantine
 

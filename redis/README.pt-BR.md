@@ -1,9 +1,39 @@
 # Redis
 
-Status: **planejado**. Nenhum módulo executável está registrado aqui ainda.
-
-Cache, estruturas de dados e trade-offs de consistência.
-
-Veja o [README.pt-BR.md](../README.pt-BR.md) da raiz para setup, status e a separação entre livro e código.
+Índice de estudo dos capítulos 14–19. Status: **planejado** como módulo canônico. O código executável existente é ligado abaixo e não é copiado para esta pasta.
 
 English: [README.md](README.md)
+
+Cache, contadores e controle de stampede. A imagem pinada para trabalho futuro é `redis:8.10.5`. Nenhum módulo Redis está implementado aqui.
+
+## Pré-requisito
+
+Bancos de dados.
+
+## Checklist de conceitos
+
+- Decida se o Redis é cache ou fonte da verdade.
+- Versione entradas de cache para que um preenchimento obsoleto não sobrescreva uma invalidação mais nova.
+- Proteja uma chave quente de stampede com um único preenchedor ou um lock curto com TTL.
+- Defina TTLs e limites de memória.
+- Não trate o script de janela fixa em quarentena como token bucket.
+
+## Laboratórios e projetos
+
+- Laboratórios: L02 cache versionado e L03 token bucket em [labs/legacy/Labs.java](../labs/legacy/Labs.java). O arquivo Lua da receita em quarentena é janela fixa e está NOT RUN.
+- Projetos: Módulo Redis planejado em `redis/`. Nenhum subdiretório existe ainda.
+
+## Exercício independente
+
+A chave de uma página de produto expira e 200 requisições erram ao mesmo tempo. Cada miss consulta o banco. Desenhe um preenchimento single-flight: quem carrega, o que os outros esperam e o que acontece se o preenchedor cair antes de gravar o cache.
+
+## Trade-off ou cenário de erro
+
+Um TTL longo reduz carga no banco e serve dado obsoleto. Um TTL curto mantém o dado mais fresco e aumenta o risco de stampede se os preenchimentos não forem agrupados.
+
+## Fontes
+
+- [Documentação de desenvolvimento do Redis](https://redis.io/docs/latest/develop/) — verificado em 2026-12-28.
+- [Licenças do Redis](https://redis.io/legal/licenses/) — Redis Open Source 8 tem tri-licença. Veja [docs/THIRD-PARTY.md](../docs/THIRD-PARTY.md).
+
+Roteiro: [docs/study-roadmap/](../docs/study-roadmap/README.pt-BR.md)

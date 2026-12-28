@@ -1,9 +1,38 @@
 # Kafka
 
-Status: **planned**. No runnable module is registered here yet.
-
-Event schemas, keys, retries, and at-least-once handling.
-
-See the root [README.md](../README.md) for setup, status, and the book-versus-code split.
+Study index for chapters 20–25. Status: **planned** as a canonical module. Existing runnable code is linked below and is not copied into this folder.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
+
+Events, keys, ordering, retries, and consumer dedup. The pinned image for later work is `apache/kafka:4.4.0`. No Kafka module is implemented here.
+
+## Prerequisite
+
+Databases and distributed systems.
+
+## Concept checklist
+
+- Define event schema, version, event ID, and partition key.
+- Assume at-least-once delivery across the broker boundary.
+- Deduplicate durably in the consumer.
+- Document retry, backoff, and the terminal failure path.
+- Do not claim exactly-once from the broker alone.
+
+## Labs and projects
+
+- Labs: L09 and L10 in [labs/legacy/sql_labs.py](../labs/legacy/sql_labs.py). L12 event-time windows in [labs/legacy/Labs.java](../labs/legacy/Labs.java). These are local models, not a Kafka cluster.
+- Projects: Planned Kafka module under `kafka/`. No subdirectory exists yet.
+
+## Independent exercise
+
+A reservation commits and the process dies before the outbox row is marked sent. The relay restarts and publishes again. Write the consumer rule that makes the second delivery a no-op, and the field that must be unique.
+
+## Trade-off or error scenario
+
+Ordering per key is enough for one seat or one account. Global ordering across a topic costs throughput and is rarely the invariant.
+
+## Sources
+
+- [Apache Kafka documentation](https://kafka.apache.org/documentation/) — verified 2026-12-28. The page footer records the 4.4 documentation line. Partition order is guaranteed for one partition, not across partitions.
+
+Roadmap: [docs/study-roadmap/](../docs/study-roadmap/README.md)

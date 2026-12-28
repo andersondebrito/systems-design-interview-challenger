@@ -32,28 +32,28 @@ A existência de um arquivo de teste, workflow ou pasta não significa teste apr
 
 ## Mapeamento de capítulos
 
-Os números de capítulo permanecem `UNRESOLVED` até o sumário publicado ser confirmado. As pastas abaixo são o mapa do código, não a afirmação de que um capítulo já tem amostras executáveis.
+Os intervalos abaixo são a correlação de estudo deste companheiro. Eles não copiam o texto dos capítulos. O plano semanal está em [docs/study-roadmap/](docs/study-roadmap/).
 
-| Pasta | Mapeamento do livro | Status do código |
+| Pasta | Intervalo | Status do código |
 | --- | --- | --- |
-| [fundamentals/](fundamentals/) | `UNRESOLVED` | Planejado |
-| [distributed-systems/](distributed-systems/) | `UNRESOLVED` | Planejado |
-| [design-patterns/](design-patterns/) | `UNRESOLVED` | Planejado |
-| [java/](java/) | `UNRESOLVED` | Planejado |
-| [spring-boot/](spring-boot/) | `UNRESOLVED` | Planejado |
-| [databases/](databases/) | `UNRESOLVED` | Planejado |
-| [microservices/](microservices/) | `UNRESOLVED` | Planejado |
-| [kafka/](kafka/) | `UNRESOLVED` | Planejado |
-| [redis/](redis/) | `UNRESOLVED` | Planejado |
-| [opensearch/](opensearch/) | `UNRESOLVED` | Planejado |
-| [docker/](docker/) | `UNRESOLVED` | Planejado |
-| [kubernetes/](kubernetes/) | `UNRESOLVED` | Planejado |
-| [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | `UNRESOLVED` | Planejado |
-| [artificial-intelligence/rag/](artificial-intelligence/rag/) | `UNRESOLVED` | Planejado |
-| [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | `UNRESOLVED` | Planejado |
-| [case-studies/](case-studies/) | `UNRESOLVED` | Planejado; cada estudo de caso vive somente em sua pasta canônica aqui |
-| [labs/](labs/) | `UNRESOLVED` | Planejado |
-| [benchmarks/](benchmarks/) | `UNRESOLVED` | Planejado; somente scripts, sem afirmações de throughput |
+| [fundamentals/](fundamentals/) | 1–7 | Somente índice. L01 legado existe |
+| [distributed-systems/](distributed-systems/) | 8–13 | Somente índice. L04, L05 e L08 legados existem |
+| [design-patterns/](design-patterns/) | 56–62 | Somente índice |
+| [java/](java/) | 26–30 | Somente índice. L07 e L08 legados existem |
+| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Somente índice. Módulo de reserva planejado |
+| [databases/](databases/) | 14–19 | Somente índice. L09–L11 legados existem em SQLite |
+| [microservices/](microservices/) | 8–13, 31–36 | Somente índice |
+| [kafka/](kafka/) | 20–25 | Somente índice. L09, L10 e L12 legados existem como modelos locais |
+| [redis/](redis/) | 14–19 | Somente índice. L02 e L03 legados existem em memória |
+| [opensearch/](opensearch/) | 14–19, 56–62 | Somente índice. L13 legado é em processo |
+| [docker/](docker/) | 31–36 | Somente índice. NOT RUN |
+| [kubernetes/](kubernetes/) | 31–36 | Somente índice. NOT RUN |
+| [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 56–62 | Planejado |
+| [artificial-intelligence/rag/](artificial-intelligence/rag/) | 56–62 | Planejado |
+| [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 56–62 | Planejado |
+| [case-studies/](case-studies/) | 37–51 | Planejado; cada estudo de caso vive somente em sua pasta canônica aqui |
+| [labs/](labs/) | 1–62, por laboratório | L01–L14 legados implementados |
+| [benchmarks/](benchmarks/) | — | Planejado; somente scripts, sem afirmações de throughput |
 
 Veja [docs/study-roadmap/](docs/study-roadmap/).
 

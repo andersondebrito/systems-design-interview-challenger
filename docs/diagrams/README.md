@@ -1,9 +1,28 @@
 # Diagrams
 
-Status: **planned**. No runnable module is registered here yet.
-
-Shared Mermaid diagrams. Module diagrams also live next to each module.
-
-See the root [README.md](../../README.md) for setup, status, and the book-versus-code split.
+Shared diagrams for the study path. Module architecture and sequence diagrams stay next to the module that owns them. None of those modules exist yet.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
+
+## Study path
+
+```mermaid
+flowchart LR
+  W1[Weeks 1-2 fundamentals and reliability]
+  W2[Weeks 3-5 data and events]
+  W3[Weeks 6-7 Java and operations]
+  W4[Weeks 8-10 cases and drills]
+  W5[Weeks 11-12 advanced and capstone]
+  W1 --> W2 --> W3 --> W4 --> W5
+```
+
+## Where diagrams go
+
+| Kind | Location | Status |
+| --- | --- | --- |
+| Study path | This file | Present |
+| Module architecture | Next to the module | Planned until the module exists |
+| Module sequence | Next to the module | Planned until the module exists |
+| Case study | `case-studies/` canonical folder | Planned; no case directory exists yet |
+
+Do not paste book figures here.

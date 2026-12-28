@@ -1,9 +1,39 @@
 # Java
 
-Status: **planned**. No runnable module is registered here yet.
-
-Java 21 language, concurrency, and platform labs.
-
-See the root [README.md](../README.md) for setup, status, and the book-versus-code split.
+Study index for chapters 26–30. Status: **planned** as a canonical module. Existing runnable code is linked below and is not copied into this folder.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
+
+Java 21 concurrency, resource bounds, and tests. The baseline JDK is 21. Java 25 is compatibility only.
+
+## Prerequisite
+
+Fundamentals.
+
+## Concept checklist
+
+- Bound thread pools, queues, request bodies, and timeouts.
+- Inject a Clock. Do not sleep in tests.
+- Use latches or barriers and a bounded await for concurrency tests.
+- Keep domain invariants in the domain package once a module exists.
+- Treat virtual threads as a scheduling tool, not as permission to create unbounded work.
+
+## Labs and projects
+
+- Labs: L07 atomic transfer and L08 bulkhead in [labs/legacy/Labs.java](../labs/legacy/Labs.java). Run with [labs/README.md](../labs/README.md).
+- Projects: Planned Java module directory: `java/` currently holds only this index. No Maven module is registered.
+
+## Independent exercise
+
+A handler accepts at most 32 concurrent reservations and rejects the rest immediately. Write the semaphore bound, the rejection status you would return, and the test that proves a failed task still releases its permit. Do not use Thread.sleep.
+
+## Trade-off or error scenario
+
+An unbounded queue hides overload until memory fails. A bounded queue fails fast and forces the caller to retry or shed load.
+
+## Sources
+
+- [JDK 21 documentation](https://docs.oracle.com/en/java/javase/21/) — verified 2026-12-28.
+- Toolchain pins: [docs/adrs/0001-toolchain.md](../docs/adrs/0001-toolchain.md).
+
+Roadmap: [docs/study-roadmap/](../docs/study-roadmap/README.md)

@@ -1,9 +1,39 @@
 # Java
 
-Status: **planejado**. Nenhum módulo executável está registrado aqui ainda.
-
-Linguagem Java 21, concorrência e laboratórios da plataforma.
-
-Veja o [README.pt-BR.md](../README.pt-BR.md) da raiz para setup, status e a separação entre livro e código.
+Índice de estudo dos capítulos 26–30. Status: **planejado** como módulo canônico. O código executável existente é ligado abaixo e não é copiado para esta pasta.
 
 English: [README.md](README.md)
+
+Concorrência em Java 21, limites de recursos e testes. O JDK baseline é 21. Java 25 é somente compatibilidade.
+
+## Pré-requisito
+
+Fundamentos.
+
+## Checklist de conceitos
+
+- Limite pools de threads, filas, corpos de requisição e timeouts.
+- Injete um Clock. Não use sleep nos testes.
+- Use latches ou barreiras e uma espera limitada nos testes de concorrência.
+- Mantenha invariantes de domínio no pacote de domínio quando um módulo existir.
+- Trate virtual threads como ferramenta de escalonamento, não como permissão para criar trabalho sem limite.
+
+## Laboratórios e projetos
+
+- Laboratórios: L07 transferência atômica e L08 bulkhead em [labs/legacy/Labs.java](../labs/legacy/Labs.java). Execute com [labs/README.md](../labs/README.md).
+- Projetos: Diretório planejado do módulo Java: `java/` hoje contém apenas este índice. Nenhum módulo Maven está registrado.
+
+## Exercício independente
+
+Um handler aceita no máximo 32 reservas concorrentes e rejeita o restante na hora. Escreva o limite do semáforo, o status de rejeição e o teste que prova que uma tarefa com falha ainda libera a permissão. Não use Thread.sleep.
+
+## Trade-off ou cenário de erro
+
+Uma fila sem limite esconde a sobrecarga até a memória falhar. Uma fila limitada falha rápido e obriga o chamador a repetir ou descartar carga.
+
+## Fontes
+
+- [Documentação do JDK 21](https://docs.oracle.com/en/java/javase/21/) — verificado em 2026-12-28.
+- Pins da toolchain: [docs/adrs/0001-toolchain.md](../docs/adrs/0001-toolchain.md).
+
+Roteiro: [docs/study-roadmap/](../docs/study-roadmap/README.pt-BR.md)

@@ -1,9 +1,28 @@
 # Diagramas
 
-Status: **planejado**. Nenhum módulo executável está registrado aqui ainda.
-
-Diagramas Mermaid compartilhados. Diagramas de módulo também ficam junto de cada módulo.
-
-Veja o [README.pt-BR.md](../../README.pt-BR.md) da raiz para setup, status e a separação entre livro e código.
+Diagramas compartilhados do roteiro de estudo. Diagramas de arquitetura e sequência ficam junto do módulo que os possui. Nenhum desses módulos existe ainda.
 
 English: [README.md](README.md)
+
+## Caminho de estudo
+
+```mermaid
+flowchart LR
+  W1[Semanas 1-2 fundamentos e confiabilidade]
+  W2[Semanas 3-5 dados e eventos]
+  W3[Semanas 6-7 Java e operação]
+  W4[Semanas 8-10 casos e drills]
+  W5[Semanas 11-12 avançado e capstone]
+  W1 --> W2 --> W3 --> W4 --> W5
+```
+
+## Onde os diagramas ficam
+
+| Tipo | Local | Status |
+| --- | --- | --- |
+| Caminho de estudo | Este arquivo | Presente |
+| Arquitetura de módulo | Junto do módulo | Planejado até o módulo existir |
+| Sequência de módulo | Junto do módulo | Planejado até o módulo existir |
+| Estudo de caso | Pasta canônica em `case-studies/` | Planejado; nenhum diretório de caso existe ainda |
+
+Não cole figuras do livro aqui.

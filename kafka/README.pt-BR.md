@@ -1,9 +1,38 @@
 # Kafka
 
-Status: **planejado**. Nenhum módulo executável está registrado aqui ainda.
-
-Esquemas de eventos, chaves, retries e tratamento at-least-once.
-
-Veja o [README.pt-BR.md](../README.pt-BR.md) da raiz para setup, status e a separação entre livro e código.
+Índice de estudo dos capítulos 20–25. Status: **planejado** como módulo canônico. O código executável existente é ligado abaixo e não é copiado para esta pasta.
 
 English: [README.md](README.md)
+
+Eventos, chaves, ordenação, retries e dedup do consumidor. A imagem pinada para trabalho futuro é `apache/kafka:4.4.0`. Nenhum módulo Kafka está implementado aqui.
+
+## Pré-requisito
+
+Bancos de dados e sistemas distribuídos.
+
+## Checklist de conceitos
+
+- Defina schema, versão, ID do evento e chave de partição.
+- Assuma entrega at-least-once na fronteira do broker.
+- Faça dedup durável no consumidor.
+- Documente retry, backoff e o caminho de falha terminal.
+- Não afirme exactly-once só com base no broker.
+
+## Laboratórios e projetos
+
+- Laboratórios: L09 e L10 em [labs/legacy/sql_labs.py](../labs/legacy/sql_labs.py). L12 janelas por tempo de evento em [labs/legacy/Labs.java](../labs/legacy/Labs.java). São modelos locais, não um cluster Kafka.
+- Projetos: Módulo Kafka planejado em `kafka/`. Nenhum subdiretório existe ainda.
+
+## Exercício independente
+
+Uma reserva confirma e o processo cai antes de a linha do outbox ser marcada como enviada. O relay reinicia e publica de novo. Escreva a regra do consumidor que torna a segunda entrega um no-op, e o campo que precisa ser único.
+
+## Trade-off ou cenário de erro
+
+Ordenação por chave basta para um assento ou uma conta. Ordenação global no tópico custa vazão e raramente é o invariante.
+
+## Fontes
+
+- [Documentação do Apache Kafka](https://kafka.apache.org/documentation/) — verificado em 2026-12-28. O rodapé registra a linha de documentação 4.4. A ordem é garantida em uma partição, não entre partições.
+
+Roteiro: [docs/study-roadmap/](../docs/study-roadmap/README.pt-BR.md)

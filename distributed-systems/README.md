@@ -1,9 +1,40 @@
 # Distributed systems
 
-Status: **planned**. No runnable module is registered here yet.
-
-Consistency, replication, partitioning, consensus, and failure modes.
-
-See the root [README.md](../README.md) for setup, status, and the book-versus-code split.
+Study index for chapters 8–13. Status: **planned** as a canonical module. Existing runnable code is linked below and is not copied into this folder.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
+
+Replication, partitions, leases, and failure. Local models live in the legacy labs. No distributed cluster is implemented in this folder.
+
+## Prerequisite
+
+Fundamentals, chapters 1–7.
+
+## Concept checklist
+
+- State the failure model: crash, timeout, or partition.
+- Distinguish CAP during a partition from PACELC latency versus consistency when the system is healthy.
+- Write quorum assumptions: replica count, read quorum, write quorum, and what happens to a minority.
+- Use a fencing token so an expired owner cannot write after takeover.
+- Bound retries with a budget, backoff, and a terminal failure. A timeout is not proof that the remote side did nothing.
+
+## Labs and projects
+
+- Labs: L04 quota, L05 fenced lease, and L08 bulkhead in [labs/legacy/Labs.java](../labs/legacy/Labs.java).
+- Projects: Planned canonical notes and later modules stay under this folder only after they exist. No subdirectory is linked yet.
+
+## Independent exercise
+
+Three replicas store a seat map. You require W=2 and R=2. A partition leaves one replica alone. Say which side may accept a write, which side must refuse, and why a client timeout on the majority side still needs an idempotent retry.
+
+## Trade-off or error scenario
+
+CAP asks what you give up when a partition happens. PACELC adds the healthy-path choice: lower latency or stronger consistency. A system can be available and consistent inside one datacenter and still choose latency over consistency across regions.
+
+## Sources
+
+- [Gilbert and Lynch, Perspectives on the CAP Theorem](https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf) — verified 2026-12-28.
+- [Brewer, PODC 2000 keynote](https://www.cs.berkeley.edu/~brewer/cs262b-2004/PODC-keynote.pdf) — verified 2026-12-28 after redirect.
+- [Abadi, PACELC note](https://dbmsmusings.blogspot.com/2010/04/problems-with-cap-and-yahoos-little.html) — verified 2026-12-28.
+
+Roadmap: [docs/study-roadmap/](../docs/study-roadmap/README.md)

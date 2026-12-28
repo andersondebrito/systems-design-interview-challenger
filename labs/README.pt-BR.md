@@ -1,6 +1,6 @@
 # Laboratórios
 
-Os modelos locais herdados ficam em [legacy/](legacy/). Os projetos canônicos continuam **planejados**. Os números de capítulo do livro estão `UNRESOLVED`.
+Os modelos locais herdados ficam em [legacy/](legacy/). Os projetos canônicos continuam **planejados**. Os intervalos de capítulo seguem o [roteiro de estudo](../docs/study-roadmap/README.pt-BR.md).
 
 English: [README.md](README.md)
 
@@ -32,20 +32,20 @@ Esses testes verificam comportamento em processo ou em SQLite local. Eles não m
 
 | Lab | O que o modelo local verifica | Fonte | Capítulo | Projeto canônico | Status |
 | --- | --- | --- | --- | --- | --- |
-| L01 | Um vencedor na reserva, replay por chamador e conflito HTTP em loopback | `legacy/Labs.java` | `UNRESOLVED` | serviço de reserva em `spring-boot/` | Planejado. Modelo legado implementado |
-| L02 | Cache versionado rejeita preenchimento obsoleto | `legacy/Labs.java` | `UNRESOLVED` | `redis/` | Planejado. Modelo legado implementado |
-| L03 | Balde de tokens em memória com relógio injetado | `legacy/Labs.java` | `UNRESOLVED` | `redis/` | Planejado. Modelo legado implementado. O script Redis em quarentena é janela fixa, não este balde |
-| L04 | Quota regional pré-alocada | `legacy/Labs.java` | `UNRESOLVED` | `distributed-systems/` | Planejado. Modelo legado implementado |
-| L05 | Lease com fencing rejeita dono expirado | `legacy/Labs.java` | `UNRESOLVED` | `distributed-systems/` | Planejado. Modelo legado implementado |
-| L06 | Resultado ambíguo de pagamento com provedor falso | `legacy/Labs.java` | `UNRESOLVED` | `case-studies/` | Planejado. Somente falso |
-| L07 | Transferência atômica em memória e overflow | `legacy/Labs.java` | `UNRESOLVED` | `java/` | Planejado. Modelo legado implementado |
-| L08 | Saturação e liberação do bulkhead | `legacy/Labs.java` | `UNRESOLVED` | `microservices/` | Planejado. Modelo legado implementado |
-| L09 | Reserva e outbox transacional em SQLite | `legacy/sql_labs.py` | `UNRESOLVED` | `databases/` e `kafka/` | Planejado. Somente modelo SQLite |
-| L10 | Dedup do consumidor e falha antes do commit | `legacy/sql_labs.py` | `UNRESOLVED` | `kafka/` | Planejado. Somente modelo SQLite |
-| L11 | Paginação keyset com timestamps iguais | `legacy/sql_labs.py` | `UNRESOLVED` | `databases/` | Planejado. Somente modelo SQLite |
-| L12 | Janelas por tempo de evento, duplicatas e atraso | `legacy/Labs.java` | `UNRESOLVED` | `kafka/` | Planejado. Modelo legado implementado |
-| L13 | Ordem de cosseno exato e filtros de tenant e exclusão | `legacy/ai_labs.py` | `UNRESOLVED` | `artificial-intelligence/vector-databases/` e `artificial-intelligence/rag/` | Planejado. Vetores locais exatos |
-| L14 | Gate de aprovação para valor, expiração, tenant e replay | `legacy/ai_labs.py` | `UNRESOLVED` | `artificial-intelligence/mcp/` | Planejado. Sem servidor MCP |
+| L01 | Um vencedor na reserva, replay por chamador e conflito HTTP em loopback | `legacy/Labs.java` | 1–7 | serviço de reserva em `spring-boot/` | Planejado. Modelo legado implementado |
+| L02 | Cache versionado rejeita preenchimento obsoleto | `legacy/Labs.java` | 14–19 | `redis/` | Planejado. Modelo legado implementado |
+| L03 | Balde de tokens em memória com relógio injetado | `legacy/Labs.java` | 1–7, 14–19 | `redis/` | Planejado. Modelo legado implementado. O script Redis em quarentena é janela fixa, não este balde |
+| L04 | Quota regional pré-alocada | `legacy/Labs.java` | 8–13 | `distributed-systems/` | Planejado. Modelo legado implementado |
+| L05 | Lease com fencing rejeita dono expirado | `legacy/Labs.java` | 8–13 | `distributed-systems/` | Planejado. Modelo legado implementado |
+| L06 | Resultado ambíguo de pagamento com provedor falso | `legacy/Labs.java` | 8–13, 37–51 | `case-studies/` | Planejado. Somente falso |
+| L07 | Transferência atômica em memória e overflow | `legacy/Labs.java` | 26–30 | `java/` | Planejado. Modelo legado implementado |
+| L08 | Saturação e liberação do bulkhead | `legacy/Labs.java` | 8–13 | `microservices/` | Planejado. Modelo legado implementado |
+| L09 | Reserva e outbox transacional em SQLite | `legacy/sql_labs.py` | 14–19, 20–25 | `databases/` e `kafka/` | Planejado. Somente modelo SQLite |
+| L10 | Dedup do consumidor e falha antes do commit | `legacy/sql_labs.py` | 20–25 | `kafka/` | Planejado. Somente modelo SQLite |
+| L11 | Paginação keyset com timestamps iguais | `legacy/sql_labs.py` | 14–19 | `databases/` | Planejado. Somente modelo SQLite |
+| L12 | Janelas por tempo de evento, duplicatas e atraso | `legacy/Labs.java` | 20–25 | `kafka/` | Planejado. Modelo legado implementado |
+| L13 | Ordem de cosseno exato e filtros de tenant e exclusão | `legacy/ai_labs.py` | 56–62 | `artificial-intelligence/vector-databases/` e `artificial-intelligence/rag/` | Planejado. Vetores locais exatos |
+| L14 | Gate de aprovação para valor, expiração, tenant e replay | `legacy/ai_labs.py` | 31–36, 56–62 | `artificial-intelligence/mcp/` | Planejado. Sem servidor MCP |
 
 ## Quarentena
 

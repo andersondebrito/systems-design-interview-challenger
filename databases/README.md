@@ -1,9 +1,38 @@
 # Databases
 
-Status: **planned**. No runnable module is registered here yet.
-
-SQL modeling, transactions, indexing, and Flyway migrations.
-
-See the root [README.md](../README.md) for setup, status, and the book-versus-code split.
+Study index for chapters 14–19. Status: **planned** as a canonical module. Existing runnable code is linked below and is not copied into this folder.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
+
+SQL modeling, isolation, indexes, and pagination. The pinned local image for later modules is PostgreSQL 18.7. No database module is implemented here.
+
+## Prerequisite
+
+Fundamentals.
+
+## Concept checklist
+
+- Write explicit constraints and indexes. Do not let an ORM mutate schema.
+- Choose an isolation level for the anomaly you must prevent.
+- Use Flyway versioned migrations when a SQL module exists.
+- Prefer keyset pagination for stable feeds. Offset pagination drifts when rows are inserted.
+- Keep the transaction boundary around the invariant, including the outbox row when events are required.
+
+## Labs and projects
+
+- Labs: L09 outbox, L10 dedup, and L11 keyset pagination in [labs/legacy/sql_labs.py](../labs/legacy/sql_labs.py). Those tests use SQLite, not PostgreSQL.
+- Projects: Planned SQL module under `databases/`. No subdirectory exists yet.
+
+## Independent exercise
+
+A feed is ordered by `(created_at DESC, id DESC)`. A client reads the first page, then a newer row is inserted, then the client asks for the next page with the last seen key. Show why a keyset cursor does not repeat or skip the older rows, and name one case where the new row should appear only on a fresh first page.
+
+## Trade-off or error scenario
+
+Read Committed avoids dirty reads and still allows nonrepeatable reads. Serializable prevents serialization anomalies and can abort a transaction that must be retried.
+
+## Sources
+
+- [PostgreSQL 18 transaction isolation](https://www.postgresql.org/docs/18/transaction-iso.html) — verified 2026-12-28. This matches the pinned `postgres:18.7` image line. `/docs/current/` resolved to PostgreSQL 19 on the same day, so versioned 18 docs are the claim source.
+
+Roadmap: [docs/study-roadmap/](../docs/study-roadmap/README.md)
