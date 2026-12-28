@@ -21,7 +21,7 @@ Fundamentos.
 ## Laboratórios e projetos
 
 - Laboratórios: L09 outbox, L10 dedup e L11 paginação keyset em [labs/legacy/sql_labs.py](../labs/legacy/sql_labs.py). Esses testes usam SQLite, não PostgreSQL.
-- Projetos: O encurtador de URL grava links no PostgreSQL com Flyway, restrições e paginação keyset: [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md). As reservas de horário gravam horários, retenções, idempotência, outbox e inbox no PostgreSQL: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.pt-BR.md). Não há uma segunda cópia desse código em `databases/`.
+- Projetos: O encurtador de URL grava links no PostgreSQL com Flyway, restrições e paginação keyset: [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md). As reservas de horário gravam horários, retenções, idempotência, outbox e inbox no PostgreSQL: [case-studies/appointment-reservations](../case-studies/appointment-reservations/README.pt-BR.md). A plataforma de notificações grava comandos, preferências, tentativas, outbox, inbox e dead letters no PostgreSQL: [case-studies/notification-platform](../case-studies/notification-platform/README.pt-BR.md). Não há uma segunda cópia desse código em `databases/`.
 
 ## Exercício independente
 

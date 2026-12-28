@@ -77,7 +77,7 @@ A folder or test file is not a pass. Benchmark numbers stay blank until a real r
 ### Week 8 — Chapters 37–43
 
 - Theme: case studies
-- Practice: run the [URL shortener](../../case-studies/url-shortener/README.md) and the [distributed rate limiter](../../case-studies/distributed-rate-limiter/README.md). Write each data owner, consistency need, and failure drill. Other case directories do not exist yet.
+- Practice: run the [URL shortener](../../case-studies/url-shortener/README.md), the [distributed rate limiter](../../case-studies/distributed-rate-limiter/README.md), and the [notification platform](../../case-studies/notification-platform/README.md). Write each data owner, consistency need, and failure drill. Other case directories do not exist yet.
 - Review: the case is not started from the quarantined Spring recipe.
 
 ### Week 9 — Chapters 44–51

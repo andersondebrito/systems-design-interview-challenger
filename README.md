@@ -24,10 +24,11 @@ The book explains interview reasoning. This repository holds runnable examples t
 | URL shortener | Local unit and integration PASS on 2026-12-28 | [case-studies/url-shortener](case-studies/url-shortener/README.md), [docs/evidence/2026-12-28-url-shortener.md](docs/evidence/2026-12-28-url-shortener.md) |
 | Distributed rate limiter | Local unit and integration PASS on 2026-12-28 | [case-studies/distributed-rate-limiter](case-studies/distributed-rate-limiter/README.md), [docs/evidence/2026-12-28-distributed-rate-limiter.md](docs/evidence/2026-12-28-distributed-rate-limiter.md) |
 | Appointment reservations | Local unit and integration PASS on 2026-12-28 | [case-studies/appointment-reservations](case-studies/appointment-reservations/README.md), [docs/evidence/2026-12-28-appointment-reservations.md](docs/evidence/2026-12-28-appointment-reservations.md) |
+| Notification platform | Local unit and integration PASS on 2026-12-28 | [case-studies/notification-platform](case-studies/notification-platform/README.md), [docs/evidence/2026-12-28-notification-platform.md](docs/evidence/2026-12-28-notification-platform.md) |
 | Legacy labs L01–L14 | Local script passed on 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). Historical log is separate. External CI NOT RUN |
 | Quarantined Spring recipe | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
-| Unit tests for application modules | URL shortener PASS; rate limiter PASS; reservations PASS | Other application modules are not implemented |
-| Integration tests (`-Pintegration`, Testcontainers) | URL shortener PASS, 7 tests; rate limiter PASS, 6 tests; reservations PASS, 7 tests | Other modules NOT RUN |
+| Unit tests for application modules | URL shortener PASS; rate limiter PASS; reservations PASS; notifications PASS | Other application modules are not implemented |
+| Integration tests (`-Pintegration`, Testcontainers) | URL shortener PASS, 7 tests; rate limiter PASS, 6 tests; reservations PASS, 7 tests; notifications PASS, 7 tests | Other modules NOT RUN |
 | Java 25 compatibility for modules | NOT RUN | Root aggregator accepts the `java25-compat` profile locally |
 | External GitHub Actions | NOT RUN | Workflows are present; this bootstrap did not publish or trigger remote CI |
 
@@ -43,10 +44,10 @@ The ranges below are the study correlation used by this companion. They are not 
 | [distributed-systems/](distributed-systems/) | 8–13 | Index only. Legacy L04, L05, L08 exist. Rate limiter case study is linked |
 | [design-patterns/](design-patterns/) | 56–62 | Index only |
 | [java/](java/) | 26–30 | Index only. Legacy L07, L08 exist |
-| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Index only. Reservations case study is linked |
+| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Index only. Reservations and notification case studies are linked |
 | [databases/](databases/) | 14–19 | Index only. Legacy L09–L11 exist as SQLite |
 | [microservices/](microservices/) | 8–13, 31–36 | Index only |
-| [kafka/](kafka/) | 20–25 | Index only. Legacy L09, L10, L12 exist as local models. Reservations use a Kafka outbox |
+| [kafka/](kafka/) | 20–25 | Index only. Legacy L09, L10, L12 exist as local models. Reservations and notifications use a Kafka outbox |
 | [redis/](redis/) | 14–19 | Index only. Legacy L02, L03 exist in memory. Rate limiter uses Redis as the bucket store |
 | [opensearch/](opensearch/) | 14–19, 56–62 | Index only. Legacy L13 is in-process |
 | [docker/](docker/) | 31–36 | Index only. NOT RUN |
@@ -54,7 +55,7 @@ The ranges below are the study correlation used by this companion. They are not 
 | [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 56–62 | Planned |
 | [artificial-intelligence/rag/](artificial-intelligence/rag/) | 56–62 | Planned |
 | [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 56–62 | Planned |
-| [case-studies/](case-studies/) | 37–51 | URL shortener, rate limiter, and appointment reservations implemented; other cases planned |
+| [case-studies/](case-studies/) | 37–51 | URL shortener, rate limiter, appointment reservations, and notification platform implemented; other cases planned |
 | [labs/](labs/) | 1–62, by lab | Legacy L01–L14 implemented |
 | [benchmarks/](benchmarks/) | — | Planned; scripts only, no throughput claims |
 
@@ -103,7 +104,7 @@ cp .env.example .env
 ./mvnw -B verify
 ```
 
-The root project is a POM aggregator with dependency management. Registered child modules are the URL shortener, the distributed rate limiter, and appointment reservations. Each application builds independently:
+The root project is a POM aggregator with dependency management. Registered child modules are the URL shortener, the distributed rate limiter, appointment reservations, and the notification platform. Each application builds independently:
 
 ```bash
 ./mvnw -f <module>/pom.xml -B verify

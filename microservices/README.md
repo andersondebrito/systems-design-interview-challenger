@@ -21,7 +21,7 @@ Distributed systems and Spring Boot.
 ## Labs and projects
 
 - Labs: L08 bulkhead in [labs/legacy/Labs.java](../labs/legacy/Labs.java).
-- Projects: Planned services, if any, will be listed here after their directories exist. None exist now.
+- Projects: The notification platform keeps fake providers in process and uses a timeout plus a retry budget: [case-studies/notification-platform](../case-studies/notification-platform/README.md). L08 remains an educational bulkhead model.
 
 ## Independent exercise
 
