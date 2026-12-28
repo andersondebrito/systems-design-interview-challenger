@@ -1,0 +1,62 @@
+# Test evidence
+
+Record actual runs here or in module docs. A test file existing is not a passed test.
+
+Copy the template below. Fill every field from a real command. Use `PASS`, `FAIL`, or `NOT RUN`. If a command was not executed, write `NOT RUN` and the blocker.
+
+## Template
+
+```markdown
+# Evidence — <module or task>
+
+- Date:
+- Operator:
+- Git revision: <none / hash>
+- Scope: <root / module path>
+
+## Environment
+
+- OS:
+- Java:
+- Maven / Wrapper:
+- Docker:
+- Other:
+
+## Commands
+
+| Command | Exit code | Result |
+| --- | --- | --- |
+| `...` |  | PASS / FAIL / NOT RUN |
+
+## Test summary
+
+- Unit / slice:
+- Integration:
+- Negative:
+- Concurrent:
+- Retry:
+- Isolation:
+
+Exact Surefire/Failsafe totals:
+
+## Coverage
+
+- Domain line coverage:
+- Module line coverage:
+- Aggregate coverage:
+- Branch coverage:
+- Notes: do not exclude logic to pass
+
+## Status
+
+- Overall: PASS / FAIL / NOT RUN
+- Blockers:
+- Local-only limitations:
+- Reproducible commands:
+```
+
+## Recorded evidence
+
+| Date | Scope | Status | File |
+| --- | --- | --- | --- |
+| 2026-12-28 | Repository bootstrap | Root Maven PASS; application tests NOT RUN; external CI NOT RUN | [2026-12-28-bootstrap.md](2026-12-28-bootstrap.md) |

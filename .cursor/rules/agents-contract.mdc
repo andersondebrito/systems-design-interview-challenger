@@ -1,0 +1,10 @@
+---
+description: Point to the repository engineering contract in AGENTS.md
+alwaysApply: true
+---
+
+# Engineering contract
+
+Read and follow `AGENTS.md` at the repository root. That file is the source of truth.
+
+Also inspect `pom.xml` and `README.md` before making changes.

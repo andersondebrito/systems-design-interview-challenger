@@ -1,0 +1,132 @@
+# Systems Design Interview Challenger
+
+Code companion to Anderson de Brito Oliveira's **Systems Design Interview Challenger**.
+
+Portuguese: [README.pt-BR.md](README.pt-BR.md)
+
+## Book versus code
+
+| Artifact | What it is | License / distribution |
+| --- | --- | --- |
+| Book, cover, and unpublished manuscript | Copyrighted instructional material | Not open source. Do not copy book chapters, figures, or cover art into this repository. |
+| This repository | Original sample applications, labs, and engineering notes | Source-code license is pending owner confirmation. See [LICENSE-PENDING.md](LICENSE-PENDING.md). |
+
+Amazon product URL: `UNRESOLVED` — placeholder until a published listing exists. Do not invent reviews, rankings, or sales figures.
+
+The book explains interview reasoning. This repository holds runnable examples that illustrate those ideas. A passing local test is evidence for the code, not a production guarantee.
+
+## Status
+
+| Area | Status | Evidence |
+| --- | --- | --- |
+| Repository bootstrap, Maven Wrapper, root POM | Locally verified on 2026-12-28 | [docs/evidence/2026-12-28-bootstrap.md](docs/evidence/2026-12-28-bootstrap.md) |
+| Topic folders | Planned | Index READMEs only; no runnable modules yet |
+| Unit tests for application modules | NOT RUN | No module is registered in the Maven reactor or CI allowlist |
+| Integration tests (`-Pintegration`, Testcontainers) | NOT RUN | No module has requested real infrastructure yet |
+| Java 25 compatibility for modules | NOT RUN | Root aggregator accepts the `java25-compat` profile locally |
+| External GitHub Actions | NOT RUN | Workflows are present; this bootstrap did not publish or trigger remote CI |
+
+A test file, workflow, or folder existing is not a passed test. Modules enter the active green CI build only after `./mvnw -f <module>/pom.xml -B verify` succeeds.
+
+## Chapter mapping
+
+Chapter numbers remain `UNRESOLVED` until the published outline is confirmed. Topic folders below are the code map, not a claim that a chapter already has runnable samples.
+
+| Topic folder | Book mapping | Code status |
+| --- | --- | --- |
+| [fundamentals/](fundamentals/) | `UNRESOLVED` | Planned |
+| [distributed-systems/](distributed-systems/) | `UNRESOLVED` | Planned |
+| [design-patterns/](design-patterns/) | `UNRESOLVED` | Planned |
+| [java/](java/) | `UNRESOLVED` | Planned |
+| [spring-boot/](spring-boot/) | `UNRESOLVED` | Planned |
+| [databases/](databases/) | `UNRESOLVED` | Planned |
+| [microservices/](microservices/) | `UNRESOLVED` | Planned |
+| [kafka/](kafka/) | `UNRESOLVED` | Planned |
+| [redis/](redis/) | `UNRESOLVED` | Planned |
+| [opensearch/](opensearch/) | `UNRESOLVED` | Planned |
+| [docker/](docker/) | `UNRESOLVED` | Planned |
+| [kubernetes/](kubernetes/) | `UNRESOLVED` | Planned |
+| [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | `UNRESOLVED` | Planned |
+| [artificial-intelligence/rag/](artificial-intelligence/rag/) | `UNRESOLVED` | Planned |
+| [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | `UNRESOLVED` | Planned |
+| [case-studies/](case-studies/) | `UNRESOLVED` | Planned; each case study lives only in its canonical folder here |
+| [labs/](labs/) | `UNRESOLVED` | Planned |
+| [benchmarks/](benchmarks/) | `UNRESOLVED` | Planned; scripts only, no throughput claims |
+
+See [docs/study-roadmap/](docs/study-roadmap/).
+
+## Setup
+
+Work locally. Do not expose services publicly.
+
+### Required
+
+- JDK 21. The default build enforces `[21,22)`.
+- This repository's Maven Wrapper (`./mvnw`), which downloads Apache Maven 3.10.3.
+- Git, if you are tracking local history. This bootstrap did not create a commit.
+
+### Optional
+
+- Docker Engine and Docker Compose, required later for Testcontainers and per-app Compose files.
+- JDK 25, only for the optional compatibility profile `-Pjava25-compat`.
+- Python 3.12, only for legacy labs.
+
+### Platform notes
+
+**macOS (Apple Silicon or Intel)**  
+Install a JDK 21 distribution and point `JAVA_HOME` at it. Confirm `java -version` reports 21. On this bootstrap machine, Homebrew OpenJDK 21 was present at the path below, while `/usr/libexec/java_home -v 21` returned JDK 25 because 21 was not registered with the macOS Java wrapper.
+
+```bash
+export JAVA_HOME="/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home"
+export PATH="$JAVA_HOME/bin:$PATH"
+java -version
+./mvnw -version
+```
+
+Docker Desktop or another Docker Engine is enough for later integration work. Compose v2 is invoked as `docker compose`.
+
+**Linux**  
+Install Temurin or another TCK-tested JDK 21, Docker Engine, and the Compose plugin. Keep published ports on loopback.
+
+**Windows**  
+Use `mvnw.cmd`. The pinned Maven Wrapper 3.4.0 requires PowerShell for `mvnw.cmd`. Use JDK 21 and Docker Desktop with the WSL2 backend if that is your local engine.
+
+### First commands
+
+```bash
+cp .env.example .env
+./mvnw -B verify
+```
+
+The root project is a POM aggregator with dependency management. It currently has **no child modules**. Each future application builds independently:
+
+```bash
+./mvnw -f <module>/pom.xml -B verify
+./mvnw -f <module>/pom.xml -B -Pintegration verify
+```
+
+There is no global Compose file that starts every app. When a module exists, its Compose file binds to localhost only.
+
+Local scratch directories `.local-input/` and `.local-prompts/` are gitignored. Sample environment values live in [.env.example](.env.example).
+
+## Toolchain
+
+Pinned versions, dates, and source links are in [docs/adrs/0001-toolchain.md](docs/adrs/0001-toolchain.md).
+
+- Java 21 baseline
+- Spring Boot 4.2.1 dependency management
+- JaCoCo line-coverage target of at least 80% on domain packages once modules exist
+- Container tags pinned; `latest` is not used
+
+## Engineering contract
+
+Read [AGENTS.md](AGENTS.md) before changing the repository. It is the source of truth.
+
+## Security and contribution
+
+- [SECURITY.md](SECURITY.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CHANGELOG.md](CHANGELOG.md)
+- [docs/THIRD-PARTY.md](docs/THIRD-PARTY.md)
+
+Do not commit secrets, real customer data, employer source, or copyrighted book content.

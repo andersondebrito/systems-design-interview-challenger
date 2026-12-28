@@ -1,0 +1,11 @@
+# Curated CI allowlist. Readable in pull requests.
+# Add a module only after its unit verification has actually passed:
+#   ./mvnw -f <module>/pom.xml -B verify
+# Integration entries stay empty until -Pintegration has actually run.
+# Empty lists mean no application module is registered as green.
+
+unit_modules: []
+
+java25_modules: []
+
+integration_modules: []

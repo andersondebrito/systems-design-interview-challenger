@@ -1,0 +1,88 @@
+name: Java 25 compatibility
+
+on:
+  push:
+    paths:
+      - "pom.xml"
+      - "mvnw"
+      - ".mvn/**"
+      - ".github/ci-modules.yml"
+      - ".github/workflows/java25.yml"
+      - "**/pom.xml"
+      - "**/src/**"
+  pull_request:
+    paths:
+      - "pom.xml"
+      - "mvnw"
+      - ".mvn/**"
+      - ".github/ci-modules.yml"
+      - ".github/workflows/java25.yml"
+      - "**/pom.xml"
+      - "**/src/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: java25-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  root:
+    name: Root POM on Java 25
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Java 25
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "25"
+          cache: maven
+      - name: Verify root aggregator with compatibility profile
+        run: ./mvnw -B -Pjava25-compat verify
+
+  discover:
+    name: Read Java 25 allowlist
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      modules: ${{ steps.read.outputs.modules }}
+      has_modules: ${{ steps.read.outputs.has_modules }}
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Read curated allowlist
+        id: read
+        run: python3 .github/scripts/read-ci-modules.py java25_modules
+
+  modules:
+    name: Java 25 ${{ matrix.module }}
+    needs: discover
+    if: needs.discover.outputs.has_modules == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJSON(needs.discover.outputs.modules) }}
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Java 25
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "25"
+          cache: maven
+      - name: Verify module on Java 25
+        run: ./mvnw -f "${{ matrix.module }}/pom.xml" -B -Pjava25-compat verify
