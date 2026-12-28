@@ -10,7 +10,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 
 - Repository folder contract and bilingual index READMEs.
 - Maven Wrapper 3.4.0 with Apache Maven 3.10.3.
-- Root POM with Spring Boot 4.2.1 dependency management. The URL shortener is the first registered child module.
+- Root POM with Spring Boot 4.2.1 dependency management. The URL shortener and the distributed rate limiter are registered child modules.
 - Engineering contract in `AGENTS.md`.
 - CI workflow definitions for root verification, optional Java 25 compatibility, and integration tests.
 - Evidence template and bootstrap evidence for 2026-12-28.
@@ -19,10 +19,12 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Added a separate legacy-labs workflow that runs `bash run-tests.sh` from `labs/legacy`.
 - Added bilingual theme indexes, a 12-week study roadmap, and templates for ADRs, failure drills, and load-test reports.
 - Added the URL shortener case study with PostgreSQL, Redis, OpenAPI, and Testcontainers integration tests.
+- Added the distributed rate limiter case study with Redis Lua token buckets, OpenAPI, and Testcontainers integration tests.
 
 ### Status
 
 - URL shortener: local unit PASS, 27 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
+- Distributed rate limiter: local unit PASS, 12 tests; local integration PASS, 6 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Other application modules: planned, NOT RUN.
 - Legacy local models: local PASS on 2026-12-28, 17 Java / 8 SQLite / 6 Python. External CI NOT RUN.
 - Spring recipe: NOT RUN.

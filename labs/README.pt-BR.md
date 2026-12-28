@@ -1,6 +1,6 @@
 # Laboratórios
 
-Os modelos locais herdados ficam em [legacy/](legacy/). Os intervalos de capítulo seguem o [roteiro de estudo](../docs/study-roadmap/README.pt-BR.md). O encurtador de URL está implementado em [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md). L02 e L11 continuam modelos educacionais e não provam esse serviço.
+Os modelos locais herdados ficam em [legacy/](legacy/). Os intervalos de capítulo seguem o [roteiro de estudo](../docs/study-roadmap/README.pt-BR.md). O encurtador de URL está implementado em [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md). O limitador de taxa distribuído está implementado em [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.pt-BR.md). L02, L03, L04, L08 e L11 continuam modelos educacionais e não provam esses serviços.
 
 English: [README.md](README.md)
 

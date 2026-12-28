@@ -1,0 +1,6 @@
+app:
+  clients:
+    - username: client-a
+      password: test-client-a-password
+    - username: client-b
+      password: test-client-b-password

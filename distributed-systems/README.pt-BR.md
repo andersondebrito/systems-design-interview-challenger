@@ -21,7 +21,7 @@ Fundamentos, capítulos 1–7.
 ## Laboratórios e projetos
 
 - Laboratórios: L04 quota, L05 lease com fencing e L08 bulkhead em [labs/legacy/Labs.java](../labs/legacy/Labs.java).
-- Projetos: Notas canônicas e módulos futuros ficam nesta pasta somente depois de existirem. Nenhum subdiretório é ligado ainda.
+- Projetos: O limitador de taxa distribuído é o caso canônico de uma decisão de admissão compartilhada: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.pt-BR.md). L04 continua um modelo educacional de quota, não esse serviço.
 
 ## Exercício independente
 

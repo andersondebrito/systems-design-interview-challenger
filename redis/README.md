@@ -4,7 +4,7 @@ Study index for chapters 14–19. Status: **planned** as a canonical module. Exi
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 
-Cache, counters, and stampede control. The pinned image for later work is `redis:8.10.5`. No Redis module is implemented here.
+Cache, counters, and stampede control. The pinned image is `redis:8.10.5`. Canonical Redis usage lives in the case studies linked below. This folder stays an index.
 
 ## Prerequisite
 
@@ -21,7 +21,7 @@ Databases.
 ## Labs and projects
 
 - Labs: L02 versioned cache and L03 token bucket in [labs/legacy/Labs.java](../labs/legacy/Labs.java). The Lua file under the quarantined recipe is a fixed window and is NOT RUN.
-- Projects: The URL shortener uses Redis as a read-through cache with TTL and invalidation: [case-studies/url-shortener](../case-studies/url-shortener/README.md). L02 remains an in-memory model, not that service.
+- Projects: The URL shortener uses Redis as a read-through cache with TTL and invalidation: [case-studies/url-shortener](../case-studies/url-shortener/README.md). The distributed rate limiter stores token buckets in Redis with one Lua script: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.md). L02 and L03 remain in-memory models, not those services.
 
 ## Independent exercise
 

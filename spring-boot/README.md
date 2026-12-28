@@ -4,7 +4,7 @@ Study index for chapters 1–7, 31–36, 56–62. Status: **planned** as a canon
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 
-HTTP APIs on the repository baseline: Spring Boot 4.2.1, Java 21, loopback bind, Problem Details, and health probes. No application module is registered yet.
+HTTP APIs on the repository baseline: Spring Boot 4.2.1, Java 21, loopback bind, Problem Details, and health probes. Registered applications live under `case-studies/`.
 
 ## Prerequisite
 
@@ -21,7 +21,7 @@ Fundamentals and Java.
 ## Labs and projects
 
 - Labs: L01 HTTP replay in [labs/legacy/Labs.java](../labs/legacy/Labs.java). The Spring recipe is quarantined and NOT RUN: [labs/legacy/examples/spring-recipe/QUARANTINE.md](../labs/legacy/examples/spring-recipe/QUARANTINE.md).
-- Projects: The first Spring Boot application is the URL shortener: [case-studies/url-shortener](../case-studies/url-shortener/README.md). A booking service under `spring-boot/` is still planned and is not linked.
+- Projects: Spring Boot applications include the URL shortener: [case-studies/url-shortener](../case-studies/url-shortener/README.md) and the distributed rate limiter: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.md). A booking service under `spring-boot/` is still planned and is not linked.
 
 ## Independent exercise
 

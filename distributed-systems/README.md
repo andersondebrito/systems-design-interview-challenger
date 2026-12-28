@@ -21,7 +21,7 @@ Fundamentals, chapters 1–7.
 ## Labs and projects
 
 - Labs: L04 quota, L05 fenced lease, and L08 bulkhead in [labs/legacy/Labs.java](../labs/legacy/Labs.java).
-- Projects: Planned canonical notes and later modules stay under this folder only after they exist. No subdirectory is linked yet.
+- Projects: The distributed rate limiter is the canonical case for a shared admission decision: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.md). L04 remains an educational quota model, not that service.
 
 ## Independent exercise
 

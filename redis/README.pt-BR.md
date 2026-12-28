@@ -4,7 +4,7 @@
 
 English: [README.md](README.md)
 
-Cache, contadores e controle de stampede. A imagem pinada para trabalho futuro é `redis:8.10.5`. Nenhum módulo Redis está implementado aqui.
+Cache, contadores e controle de stampede. A imagem pinada é `redis:8.10.5`. O uso canônico de Redis fica nos estudos de caso ligados abaixo. Esta pasta continua um índice.
 
 ## Pré-requisito
 
@@ -21,7 +21,7 @@ Bancos de dados.
 ## Laboratórios e projetos
 
 - Laboratórios: L02 cache versionado e L03 token bucket em [labs/legacy/Labs.java](../labs/legacy/Labs.java). O arquivo Lua da receita em quarentena é janela fixa e está NOT RUN.
-- Projetos: O encurtador de URL usa Redis como cache read-through com TTL e invalidação: [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md). L02 continua um modelo em memória, não esse serviço.
+- Projetos: O encurtador de URL usa Redis como cache read-through com TTL e invalidação: [case-studies/url-shortener](../case-studies/url-shortener/README.pt-BR.md). O limitador de taxa distribuído guarda token buckets no Redis com um script Lua: [case-studies/distributed-rate-limiter](../case-studies/distributed-rate-limiter/README.pt-BR.md). L02 e L03 continuam modelos em memória, não esses serviços.
 
 ## Exercício independente
 

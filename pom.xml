@@ -34,6 +34,7 @@
 
   <modules>
     <module>case-studies/url-shortener</module>
+    <module>case-studies/distributed-rate-limiter</module>
   </modules>
 
   <dependencyManagement>
