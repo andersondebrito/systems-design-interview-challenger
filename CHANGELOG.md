@@ -10,7 +10,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 
 - Repository folder contract and bilingual index READMEs.
 - Maven Wrapper 3.4.0 with Apache Maven 3.10.3.
-- Root POM with Spring Boot 4.2.1 dependency management. The URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, private messaging, the social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, the financial ledger, multi-tenant recruitment, and ride dispatch are registered child modules.
+- Root POM with Spring Boot 4.2.1 dependency management. The URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, private messaging, the social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, the financial ledger, multi-tenant recruitment, ride dispatch, and event ingestion analytics are registered child modules.
 - Engineering contract in `AGENTS.md`.
 - CI workflow definitions for root verification, optional Java 25 compatibility, and integration tests.
 - Evidence template and bootstrap evidence for 2026-12-28.
@@ -32,6 +32,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Added the financial ledger case study with immutable double-entry journals, PostgreSQL constraints, keyset account history, OpenAPI, and Testcontainers integration tests.
 - Added the multi-tenant recruitment case study with shared-schema tenant keys, pipeline transitions, optimistic versions, a Kafka outbox, OpenAPI, and Testcontainers integration tests.
 - Added the ride dispatch case study with PostgreSQL assignment truth, a derived Redis geospatial index, offer leases, OpenAPI, and Testcontainers integration tests.
+- Added the event ingestion analytics case study with durable PostgreSQL accept, a Kafka outbox, event-time tumbling windows, a consumer inbox, OpenAPI, and Testcontainers integration tests.
 
 ### Fixed
 

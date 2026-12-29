@@ -83,7 +83,7 @@ A folder or test file is not a pass. Benchmark numbers stay blank until a real r
 ### Week 9 — Chapters 44–51
 
 - Theme: case studies
-- Practice: run [appointment reservations](../../case-studies/appointment-reservations/README.md), [video delivery](../../case-studies/video-delivery/README.md), [e-commerce checkout](../../case-studies/ecommerce-checkout/README.md), [payment orchestration](../../case-studies/payment-orchestration/README.md), the [financial ledger](../../case-studies/financial-ledger/README.md), [multi-tenant recruitment](../../case-studies/multi-tenant-recruitment/README.md), and [ride dispatch](../../case-studies/ride-dispatch/README.md). Add a threat model using the four questions in the [OWASP threat modeling page](https://owasp.org/www-community/Threat_Modeling) (verified 2026-12-28).
+- Practice: run [appointment reservations](../../case-studies/appointment-reservations/README.md), [video delivery](../../case-studies/video-delivery/README.md), [e-commerce checkout](../../case-studies/ecommerce-checkout/README.md), [payment orchestration](../../case-studies/payment-orchestration/README.md), the [financial ledger](../../case-studies/financial-ledger/README.md), [multi-tenant recruitment](../../case-studies/multi-tenant-recruitment/README.md), [ride dispatch](../../case-studies/ride-dispatch/README.md), and [event ingestion analytics](../../case-studies/event-ingestion-analytics/README.md). Add a threat model using the four questions in the [OWASP threat modeling page](https://owasp.org/www-community/Threat_Modeling) (verified 2026-12-28).
 - Review: threats name a mitigation or an explicit acceptance. No secrets are stored in the notes.
 
 ### Week 10 — Chapters 52–55

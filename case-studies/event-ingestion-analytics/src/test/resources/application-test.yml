@@ -1,0 +1,44 @@
+app:
+  kafka:
+    topic: analytics.events
+    group: analytics-aggregate-test
+  workers:
+    enabled: false
+    batch-size: 20
+  ingest:
+    max-batch-size: 20
+    max-unpublished: 1000
+    max-payload-bytes: 8192
+    future-skew: 5m
+    retention: 7d
+  windows:
+    width: 1m
+    allowed-lateness: 2m
+    max-query-window: 24h
+  clients:
+    - username: producer-north
+      password: test-producer-north-password
+      role: PRODUCER
+      tenant: tenant-north
+    - username: reader-north
+      password: test-reader-north-password
+      role: READER
+      tenant: tenant-north
+    - username: producer-south
+      password: test-producer-south-password
+      role: PRODUCER
+      tenant: tenant-south
+    - username: reader-south
+      password: test-reader-south-password
+      role: READER
+      tenant: tenant-south
+    - username: operator
+      password: test-operator-password
+      role: OPERATOR
+      tenant: operator
+
+spring:
+  datasource:
+    password: unused-until-testcontainers
+  kafka:
+    bootstrap-servers: unused-until-testcontainers:9092
