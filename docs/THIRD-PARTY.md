@@ -15,7 +15,8 @@ Do not redistribute proprietary assets. Book text, cover art, and unpublished ma
 | JaCoCo Maven Plugin | 0.8.16 | Eclipse Public License 2.0 | Coverage tooling |
 | springdoc-openapi | 3.3.1 | Apache License 2.0 | Pinned for future OpenAPI modules; not a Boot-managed artifact |
 | Eclipse Temurin container image | 21.0.13.1_2 | GPL-2.0 with Classpath Exception | Runtime image pin for future Dockerfiles |
-| PostgreSQL container image | 18.7 | PostgreSQL License | Local Compose pin for the URL shortener, appointment reservations, notification platform, distributed job scheduler, private messaging, social activity feed, product search, video delivery, and e-commerce checkout |
+| PostgreSQL container image | 18.7 | PostgreSQL License | Local Compose pin for the URL shortener, appointment reservations, notification platform, distributed job scheduler, private messaging, social activity feed, product search, video delivery, e-commerce checkout, and the MCP agent |
+| MCP Java SDK | 2.2.1 | MIT | Official `io.modelcontextprotocol.sdk:mcp` and `mcp-bom` pin for the MCP agent stdio server and client |
 | Redis container image | 8.10.5 | RSALv2 or SSPLv1 or AGPLv3 (Redis Open Source 8+) | Local Compose pin for the URL shortener, the rate limiter, and the social activity feed. Source: https://redis.io/legal/licenses/ |
 | Apache Kafka container image | 4.4.0 | Apache License 2.0 | Local Compose pin for appointment reservations, the notification platform, private messaging, the social activity feed, product search, and e-commerce checkout |
 | OpenSearch container image | 3.10.1 | Apache License 2.0 | Local Compose pin for product search |

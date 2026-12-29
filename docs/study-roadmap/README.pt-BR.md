@@ -101,7 +101,7 @@ Uma pasta ou um arquivo de teste não é um passe. Números de benchmark ficam e
 ### Semana 12 — Capítulos 60–62
 
 - Temas: [inteligência artificial](../../artificial-intelligence/README.md), capstone
-- Prática: L13 e L14. Execute [bancos vetoriais](../../artificial-intelligence/vector-databases/README.pt-BR.md) e [RAG](../../artificial-intelligence/rag/README.pt-BR.md). Escreva um esboço de capstone que reutilize um laboratório existente e um módulo planejado. Não invente números de benchmark.
+- Prática: L13 e L14. Execute [bancos vetoriais](../../artificial-intelligence/vector-databases/README.pt-BR.md), [RAG](../../artificial-intelligence/rag/README.pt-BR.md) e o [agente MCP](../../artificial-intelligence/mcp/README.pt-BR.md). Escreva um esboço de capstone que reutilize um laboratório existente e um módulo implementado. Não invente números de benchmark.
 - Revisão: código de IA fica em `vector-databases/`, `rag/` ou `mcp/`. Modelos locais não são apresentados como recuperação de produção.
 
 ## Laboratórios existentes

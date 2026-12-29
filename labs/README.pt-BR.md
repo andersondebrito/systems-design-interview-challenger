@@ -45,7 +45,7 @@ Esses testes verificam comportamento em processo ou em SQLite local. Eles não m
 | L11 | Paginação keyset com timestamps iguais | `legacy/sql_labs.py` | 14–19 | [case-studies/financial-ledger](../case-studies/financial-ledger/README.pt-BR.md) | Os módulos do livro-razão e do recrutamento usam leituras keyset no PostgreSQL. O modelo SQLite continua educacional |
 | L12 | Janelas por tempo de evento, duplicatas e atraso | `legacy/Labs.java` | 20–25 | [case-studies/event-ingestion-analytics](../case-studies/event-ingestion-analytics/README.pt-BR.md) | O módulo de analytics aplica janelas tumbling UTC e lateness permitida. O modelo legado continua educacional |
 | L13 | Ordem de cosseno exato e filtros de tenant e exclusão | `legacy/ai_labs.py` | 56–62 | [artificial-intelligence/vector-databases](../artificial-intelligence/vector-databases/README.pt-BR.md) e [artificial-intelligence/rag](../artificial-intelligence/rag/README.pt-BR.md) | Módulos de bancos vetoriais e RAG implementados. L13 continua um modelo educacional em processo |
-| L14 | Gate de aprovação para valor, expiração, tenant e replay | `legacy/ai_labs.py` | 31–36, 56–62 | `artificial-intelligence/mcp/` | Planejado. Sem servidor MCP |
+| L14 | Gate de aprovação para valor, expiração, tenant e replay | `legacy/ai_labs.py` | 31–36, 56–62 | [artificial-intelligence/mcp](../artificial-intelligence/mcp/README.pt-BR.md) | Módulo MCP implementado. L14 continua um modelo educacional em processo |
 
 ## Quarentena
 

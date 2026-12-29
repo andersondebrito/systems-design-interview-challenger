@@ -10,7 +10,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 
 - Repository folder contract and bilingual index READMEs.
 - Maven Wrapper 3.4.0 with Apache Maven 3.10.3.
-- Root POM with Spring Boot 4.2.1 dependency management. The URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, private messaging, the social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, the financial ledger, multi-tenant recruitment, ride dispatch, event ingestion analytics, vector databases, and RAG are registered child modules.
+- Root POM with Spring Boot 4.2.1 dependency management. The URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, private messaging, the social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, the financial ledger, multi-tenant recruitment, ride dispatch, event ingestion analytics, vector databases, RAG, and the MCP agent are registered child modules.
 - Engineering contract in `AGENTS.md`.
 - CI workflow definitions for root verification, optional Java 25 compatibility, and integration tests.
 - Evidence template and bootstrap evidence for 2026-12-28.
@@ -35,6 +35,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Added the event ingestion analytics case study with durable PostgreSQL accept, a Kafka outbox, event-time tumbling windows, a consumer inbox, OpenAPI, and Testcontainers integration tests.
 - Added the vector databases module with PostgreSQL pgvector, a deterministic local embedding fixture, ACL-filtered exact and hybrid retrieval, OpenAPI, and Testcontainers integration tests.
 - Added the RAG module with a synthetic knowledge base, pgvector retrieval, grounded citations, abstention, a deterministic extractive stub, OpenAPI, and Testcontainers integration tests.
+- Added the MCP agent module with a fake deterministic planner, official stdio MCP tools, an independent approval gate, OpenAPI, and Testcontainers integration tests.
 
 ### Fixed
 
@@ -59,6 +60,8 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Ride dispatch: local unit PASS, 10 tests; local integration PASS, 6 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Event ingestion analytics: local unit PASS, 11 tests; local integration PASS, 11 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Vector databases: local unit PASS, 9 tests; local integration PASS, 8 tests. External CI NOT RUN. Java 25 module check NOT RUN.
+- RAG: local unit PASS, 11 tests; local integration PASS, 9 tests. External CI NOT RUN. Java 25 module check NOT RUN.
+- MCP agent: local unit PASS, 15 tests; local integration PASS, 6 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Other application modules: planned, NOT RUN.
 - Legacy local models: local PASS on 2026-12-28, 17 Java / 8 SQLite / 6 Python. External CI NOT RUN.
 - Spring recipe: NOT RUN.

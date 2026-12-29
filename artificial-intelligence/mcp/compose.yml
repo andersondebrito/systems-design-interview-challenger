@@ -1,0 +1,20 @@
+# Local dependencies only. Host ports bind to loopback.
+services:
+  postgres:
+    image: postgres:18.7
+    ports:
+      - "127.0.0.1:${POSTGRES_HOST_PORT:-5432}:5432"
+    environment:
+      POSTGRES_DB: mcp
+      POSTGRES_USER: mcp
+      POSTGRES_PASSWORD: mcp-local-only
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mcp -d mcp"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - mcp_pg:/var/lib/postgresql
+
+volumes:
+  mcp_pg:

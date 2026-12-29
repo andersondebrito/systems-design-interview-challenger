@@ -1,0 +1,41 @@
+app:
+  planner:
+    mode: fake-deterministic
+  agent:
+    max-prompt-chars: 500
+    max-tool-calls: 3
+    approval-ttl-seconds: 300
+  mcp:
+    mode: http
+    principal: ""
+    tenant: ""
+    role: ""
+  clients:
+    - username: admin-north
+      password: test-admin-north-password
+      role: ADMIN
+      tenant: tenant-north
+    - username: owner-north
+      password: test-owner-north-password
+      role: OWNER
+      tenant: tenant-north
+    - username: reader-north
+      password: test-reader-north-password
+      role: READER
+      tenant: tenant-north
+    - username: admin-south
+      password: test-admin-south-password
+      role: ADMIN
+      tenant: tenant-south
+    - username: reader-south
+      password: test-reader-south-password
+      role: READER
+      tenant: tenant-south
+    - username: operator
+      password: test-operator-password
+      role: OPERATOR
+      tenant: operator
+
+spring:
+  datasource:
+    password: unused-until-testcontainers

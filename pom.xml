@@ -50,6 +50,7 @@
     <module>case-studies/event-ingestion-analytics</module>
     <module>artificial-intelligence/vector-databases</module>
     <module>artificial-intelligence/rag</module>
+    <module>artificial-intelligence/mcp</module>
   </modules>
 
   <dependencyManagement>
