@@ -34,10 +34,11 @@ The book explains interview reasoning. This repository holds runnable examples t
 | Payment orchestration | Local unit and integration PASS on 2026-12-29 | [case-studies/payment-orchestration](case-studies/payment-orchestration/README.md), [docs/evidence/2026-12-29-payment-orchestration.md](docs/evidence/2026-12-29-payment-orchestration.md) |
 | Financial ledger | Local unit and integration PASS on 2026-12-29 | [case-studies/financial-ledger](case-studies/financial-ledger/README.md), [docs/evidence/2026-12-29-financial-ledger.md](docs/evidence/2026-12-29-financial-ledger.md) |
 | Multi-tenant recruitment | Local unit and integration PASS on 2026-12-29 | [case-studies/multi-tenant-recruitment](case-studies/multi-tenant-recruitment/README.md), [docs/evidence/2026-12-29-multi-tenant-recruitment.md](docs/evidence/2026-12-29-multi-tenant-recruitment.md) |
+| Ride dispatch | Local unit and integration PASS on 2026-12-29 | [case-studies/ride-dispatch](case-studies/ride-dispatch/README.md), [docs/evidence/2026-12-29-ride-dispatch.md](docs/evidence/2026-12-29-ride-dispatch.md) |
 | Legacy labs L01–L14 | Local script passed on 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). Historical log is separate. External CI NOT RUN |
 | Quarantined Spring recipe | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
-| Unit tests for application modules | URL shortener PASS; rate limiter PASS; reservations PASS; notifications PASS; job scheduler PASS; private messaging PASS; social activity feed PASS; product search PASS; video delivery PASS; e-commerce checkout PASS; payment orchestration PASS; financial ledger PASS; multi-tenant recruitment PASS | Other application modules are not implemented |
-| Integration tests (`-Pintegration`, Testcontainers) | URL shortener PASS, 7 tests; rate limiter PASS, 6 tests; reservations PASS, 7 tests; notifications PASS, 7 tests; job scheduler PASS, 7 tests; private messaging PASS, 8 tests; social activity feed PASS, 10 tests; product search PASS, 7 tests; video delivery PASS, 5 tests; e-commerce checkout PASS, 9 tests; payment orchestration PASS, 8 tests; financial ledger PASS, 9 tests; multi-tenant recruitment PASS, 9 tests | Other modules NOT RUN |
+| Unit tests for application modules | URL shortener PASS; rate limiter PASS; reservations PASS; notifications PASS; job scheduler PASS; private messaging PASS; social activity feed PASS; product search PASS; video delivery PASS; e-commerce checkout PASS; payment orchestration PASS; financial ledger PASS; multi-tenant recruitment PASS; ride dispatch PASS | Other application modules are not implemented |
+| Integration tests (`-Pintegration`, Testcontainers) | URL shortener PASS, 7 tests; rate limiter PASS, 6 tests; reservations PASS, 7 tests; notifications PASS, 7 tests; job scheduler PASS, 7 tests; private messaging PASS, 8 tests; social activity feed PASS, 10 tests; product search PASS, 7 tests; video delivery PASS, 5 tests; e-commerce checkout PASS, 9 tests; payment orchestration PASS, 8 tests; financial ledger PASS, 9 tests; multi-tenant recruitment PASS, 9 tests; ride dispatch PASS, 6 tests | Other modules NOT RUN |
 | Java 25 compatibility for modules | NOT RUN | Root aggregator accepts the `java25-compat` profile locally |
 | External GitHub Actions | NOT RUN | Workflows are present; this bootstrap did not publish or trigger remote CI |
 
@@ -50,21 +51,21 @@ The ranges below are the study correlation used by this companion. They are not 
 | Topic folder | Chapter range | Code status |
 | --- | --- | --- |
 | [fundamentals/](fundamentals/) | 1–7 | Index only. Legacy L01 exists. Reservations and private messaging case studies are linked |
-| [distributed-systems/](distributed-systems/) | 8–13 | Index only. Legacy L04, L05, L08 exist. Rate limiter, job scheduler, and social feed case studies are linked |
+| [distributed-systems/](distributed-systems/) | 8–13 | Index only. Legacy L04, L05, L08 exist. Rate limiter, job scheduler, social feed, and ride dispatch case studies are linked |
 | [design-patterns/](design-patterns/) | 56–62 | Index only |
-| [java/](java/) | 26–30 | Index only. Legacy L07, L08 exist. Job scheduler, private messaging, social feed, product search, video delivery, e-commerce checkout, payment orchestration, financial ledger, and multi-tenant recruitment concurrency tests are linked |
-| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Index only. Reservations, notification, job scheduler, private messaging, social feed, product search, video delivery, e-commerce checkout, payment orchestration, financial ledger, and multi-tenant recruitment case studies are linked |
-| [databases/](databases/) | 14–19 | Index only. Legacy L09–L11 exist as SQLite. Private messaging and social feed keyset reads are linked. Product search catalog constraints, video delivery metadata, checkout schemas, payment schemas, financial ledger constraints, and multi-tenant recruitment tenant keys are linked |
+| [java/](java/) | 26–30 | Index only. Legacy L07, L08 exist. Job scheduler, private messaging, social feed, product search, video delivery, e-commerce checkout, payment orchestration, financial ledger, multi-tenant recruitment, and ride dispatch concurrency tests are linked |
+| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Index only. Reservations, notification, job scheduler, private messaging, social feed, product search, video delivery, e-commerce checkout, payment orchestration, financial ledger, multi-tenant recruitment, and ride dispatch case studies are linked |
+| [databases/](databases/) | 14–19 | Index only. Legacy L09–L11 exist as SQLite. Private messaging and social feed keyset reads are linked. Product search catalog constraints, video delivery metadata, checkout schemas, payment schemas, financial ledger constraints, multi-tenant recruitment tenant keys, and ride dispatch assignment constraints are linked |
 | [microservices/](microservices/) | 8–13, 31–36 | Index only |
 | [kafka/](kafka/) | 20–25 | Index only. Legacy L09, L10, L12 exist as local models. Reservations, notifications, private messaging, the social feed, product search, e-commerce checkout, payment orchestration, and multi-tenant recruitment use a Kafka outbox |
-| [redis/](redis/) | 14–19 | Index only. Legacy L02, L03 exist in memory. Rate limiter uses Redis as the bucket store. Social feed uses Redis for the first page |
+| [redis/](redis/) | 14–19 | Index only. Legacy L02, L03 exist in memory. Rate limiter uses Redis as the bucket store. Social feed uses Redis for the first page. Ride dispatch uses Redis GEO as a derived availability index |
 | [opensearch/](opensearch/) | 14–19, 56–62 | Index only. Legacy L13 is in-process. Product search uses a real OpenSearch projection |
 | [docker/](docker/) | 31–36 | Index only. NOT RUN |
 | [kubernetes/](kubernetes/) | 31–36 | Index only. NOT RUN |
 | [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 56–62 | Planned |
 | [artificial-intelligence/rag/](artificial-intelligence/rag/) | 56–62 | Planned |
 | [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 56–62 | Planned |
-| [case-studies/](case-studies/) | 37–51 | URL shortener, rate limiter, appointment reservations, notification platform, job scheduler, private messaging, social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, financial ledger, and multi-tenant recruitment implemented; other cases planned |
+| [case-studies/](case-studies/) | 37–51 | URL shortener, rate limiter, appointment reservations, notification platform, job scheduler, private messaging, social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, financial ledger, multi-tenant recruitment, and ride dispatch implemented; other cases planned |
 | [labs/](labs/) | 1–62, by lab | Legacy L01–L14 implemented |
 | [benchmarks/](benchmarks/) | — | Planned; scripts only, no throughput claims |
 
@@ -113,7 +114,7 @@ cp .env.example .env
 ./mvnw -B verify
 ```
 
-The root project is a POM aggregator with dependency management. Registered child modules are the URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, private messaging, the social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, the financial ledger, and multi-tenant recruitment. Each application builds independently:
+The root project is a POM aggregator with dependency management. Registered child modules are the URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, private messaging, the social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, the financial ledger, multi-tenant recruitment, and ride dispatch. Each application builds independently:
 
 ```bash
 ./mvnw -f <module>/pom.xml -B verify

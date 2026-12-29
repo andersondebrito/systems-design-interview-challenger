@@ -18,6 +18,7 @@ unit_modules:
   - case-studies/payment-orchestration
   - case-studies/financial-ledger
   - case-studies/multi-tenant-recruitment
+  - case-studies/ride-dispatch
 
 java25_modules: []
 
@@ -35,3 +36,4 @@ integration_modules:
   - case-studies/payment-orchestration
   - case-studies/financial-ledger
   - case-studies/multi-tenant-recruitment
+  - case-studies/ride-dispatch

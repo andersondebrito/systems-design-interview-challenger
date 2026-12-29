@@ -17,6 +17,7 @@ Each case study lives only in its canonical folder under `case-studies/`.
 | [payment-orchestration](payment-orchestration/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-payment-orchestration.md](../docs/evidence/2026-12-29-payment-orchestration.md) |
 | [financial-ledger](financial-ledger/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-financial-ledger.md](../docs/evidence/2026-12-29-financial-ledger.md) |
 | [multi-tenant-recruitment](multi-tenant-recruitment/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-multi-tenant-recruitment.md](../docs/evidence/2026-12-29-multi-tenant-recruitment.md) |
+| [ride-dispatch](ride-dispatch/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-ride-dispatch.md](../docs/evidence/2026-12-29-ride-dispatch.md) |
 
 Other case-study modules remain planned. Their directories do not exist yet.
 

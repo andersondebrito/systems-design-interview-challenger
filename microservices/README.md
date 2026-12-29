@@ -21,7 +21,7 @@ Distributed systems and Spring Boot.
 ## Labs and projects
 
 - Labs: L08 bulkhead in [labs/legacy/Labs.java](../labs/legacy/Labs.java).
-- Projects: The notification platform keeps fake providers in process and uses a timeout plus a retry budget: [case-studies/notification-platform](../case-studies/notification-platform/README.md). The distributed job scheduler bounds the worker pool and rejects untrusted job types: [case-studies/distributed-job-scheduler](../case-studies/distributed-job-scheduler/README.md). L08 remains an educational bulkhead model.
+- Projects: The notification platform keeps fake providers in process and uses a timeout plus a retry budget: [case-studies/notification-platform](../case-studies/notification-platform/README.md). The distributed job scheduler bounds the worker pool and rejects untrusted job types: [case-studies/distributed-job-scheduler](../case-studies/distributed-job-scheduler/README.md). Ride dispatch bounds nearby search with a semaphore bulkhead: [case-studies/ride-dispatch](../case-studies/ride-dispatch/README.md). L08 remains an educational bulkhead model.
 
 ## Independent exercise
 

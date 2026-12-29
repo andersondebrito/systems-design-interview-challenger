@@ -1,0 +1,30 @@
+# Local dependencies only. Host ports bind to loopback.
+services:
+  postgres:
+    image: postgres:18.7
+    ports:
+      - "127.0.0.1:${POSTGRES_HOST_PORT:-5432}:5432"
+    environment:
+      POSTGRES_DB: ride_dispatch
+      POSTGRES_USER: dispatch
+      POSTGRES_PASSWORD: dispatch-local-only
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dispatch -d ride_dispatch"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - ride_dispatch_pg:/var/lib/postgresql
+
+  redis:
+    image: redis:8.10.5
+    ports:
+      - "127.0.0.1:${REDIS_HOST_PORT:-6379}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  ride_dispatch_pg:

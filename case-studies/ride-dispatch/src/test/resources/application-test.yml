@@ -1,0 +1,37 @@
+app:
+  radius-meters: 2000
+  location-ttl: 30s
+  offer-ttl: 15s
+  request-ttl: 60s
+  search-limit: 20
+  sql-fallback-limit: 50
+  search-bulkhead: 8
+  workers:
+    enabled: false
+    cleanup-delay-ms: 500
+  clients:
+    - username: rider-a
+      password: test-rider-a-password
+      role: RIDER
+    - username: rider-b
+      password: test-rider-b-password
+      role: RIDER
+    - username: driver-a
+      password: test-driver-a-password
+      role: DRIVER
+    - username: driver-b
+      password: test-driver-b-password
+      role: DRIVER
+    - username: driver-c
+      password: test-driver-c-password
+      role: DRIVER
+    - username: operator
+      password: test-operator-password
+      role: OPERATOR
+
+spring:
+  datasource:
+    password: unused-until-testcontainers
+  data:
+    redis:
+      host: unused-until-testcontainers

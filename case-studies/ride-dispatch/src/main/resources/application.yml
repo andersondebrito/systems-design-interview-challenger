@@ -1,0 +1,86 @@
+server:
+  address: ${APP_BIND_ADDRESS:127.0.0.1}
+  port: ${APP_PORT:8094}
+  tomcat:
+    threads:
+      max: 50
+      min-spare: 2
+    max-connections: 100
+    accept-count: 50
+    max-http-form-post-size: 8KB
+    max-swallow-size: 8KB
+
+spring:
+  application:
+    name: ride-dispatch
+  mvc:
+    problemdetails:
+      enabled: true
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:127.0.0.1}:${POSTGRES_PORT:5432}/${POSTGRES_DB:ride_dispatch}
+    username: ${POSTGRES_USER:dispatch}
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 1
+      connection-timeout: 2000
+      validation-timeout: 1000
+  flyway:
+    enabled: true
+  data:
+    redis:
+      host: ${REDIS_HOST:127.0.0.1}
+      port: ${REDIS_PORT:6379}
+      timeout: 200ms
+      connect-timeout: 200ms
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+      group:
+        readiness:
+          include: readinessState,db
+        liveness:
+          include: livenessState
+
+app:
+  radius-meters: 2000
+  location-ttl: 30s
+  offer-ttl: 15s
+  request-ttl: 60s
+  search-limit: 20
+  sql-fallback-limit: 50
+  search-bulkhead: 8
+  workers:
+    enabled: true
+    cleanup-delay-ms: 500
+  clients:
+    - username: rider-a
+      password: ${DISPATCH_RIDER_A_PASSWORD:}
+      role: RIDER
+    - username: rider-b
+      password: ${DISPATCH_RIDER_B_PASSWORD:}
+      role: RIDER
+    - username: driver-a
+      password: ${DISPATCH_DRIVER_A_PASSWORD:}
+      role: DRIVER
+    - username: driver-b
+      password: ${DISPATCH_DRIVER_B_PASSWORD:}
+      role: DRIVER
+    - username: driver-c
+      password: ${DISPATCH_DRIVER_C_PASSWORD:}
+      role: DRIVER
+    - username: operator
+      password: ${DISPATCH_OPERATOR_PASSWORD:}
+      role: OPERATOR
+
+logging:
+  pattern:
+    level: "%5p [correlation=%X{correlationId}]"

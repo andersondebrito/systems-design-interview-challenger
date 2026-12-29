@@ -46,6 +46,7 @@
     <module>case-studies/payment-orchestration</module>
     <module>case-studies/financial-ledger</module>
     <module>case-studies/multi-tenant-recruitment</module>
+    <module>case-studies/ride-dispatch</module>
   </modules>
 
   <dependencyManagement>
