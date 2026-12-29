@@ -292,6 +292,32 @@ class EcommerceCheckoutIT {
   }
 
   @Test
+  void concurrentChargeOfSameIntentCapturesOnce() throws Exception {
+    UUID checkoutId = UUID.randomUUID();
+    UUID intentId = SagaIds.charge(checkoutId);
+    int clients = 8;
+    ExecutorService pool = Executors.newFixedThreadPool(clients);
+    CountDownLatch start = new CountDownLatch(1);
+    try {
+      List<Future<PaymentOutcome>> futures = new ArrayList<>();
+      for (int i = 0; i < clients; i++) {
+        futures.add(pool.submit(() -> {
+          start.await(2, TimeUnit.SECONDS);
+          return payment.charge(intentId, checkoutId, 800);
+        }));
+      }
+      start.countDown();
+      for (Future<PaymentOutcome> future : futures) {
+        assertEquals(PaymentOutcome.CAPTURED, future.get(10, TimeUnit.SECONDS));
+      }
+      assertEquals(1, payment.captureCount());
+      assertEquals(PaymentOutcome.CAPTURED, payment.lookup(intentId));
+    } finally {
+      pool.shutdownNow();
+    }
+  }
+
+  @Test
   void tamperedPriceIsRejectedBeforeReservation() throws Exception {
     postCheckout("buyer-a", "tamper-key-1", "sku-pen", 1, 1)
         .andExpect(status().isBadRequest());

@@ -102,9 +102,24 @@ Load script:
 - The failed checkout is consistent with mug stock 5 after the pause checkout reserved one unit
 - These figures are local elapsed times only. They are not a capacity claim
 
+## Follow-up — concurrent charge duplicate key
+
+A later local run hit `EcommerceCheckoutIT.outboxRollbackAndCrashAfterSendStaySafe` with `DuplicateKeyException` on `payment.intents`. Kafka delivery and the test drain can charge the same stable intent at the same time. `SELECT ... FOR UPDATE` does not lock a missing row, so both transactions inserted.
+
+The fake provider now inserts with `ON CONFLICT (intent_id) DO NOTHING` and re-reads the stored status. Inventory reserve rechecks the reservation after locking item rows and inserts with `ON CONFLICT (reservation_id) DO NOTHING`.
+
+| Command | Exit code | Result |
+| --- | --- | --- |
+| `./mvnw -f case-studies/ecommerce-checkout/pom.xml -B verify` after the upsert fix | 0 | PASS, 10 tests. Finished 2026-12-29T15:02:40Z |
+| `./mvnw -f case-studies/ecommerce-checkout/pom.xml -B clean verify -Pintegration` | 0 | PASS, Surefire 10, Failsafe 9. Finished 2026-12-29T15:03:12Z |
+| `./mvnw -f case-studies/ecommerce-checkout/pom.xml -B verify -Pintegration` repeat | 0 | PASS, Surefire 10, Failsafe 9. Finished 2026-12-29T15:03:47Z |
+
+- `EcommerceCheckoutIT`: 9, including `concurrentChargeOfSameIntentCapturesOnce`
+- `failsafe-summary.xml`: completed 9
+
 ## Status
 
 - Overall: PASS for local unit, integration, and smoke
-- Blockers: none after the domain coverage tests
+- Blockers: none after the domain coverage tests and the concurrent charge upsert fix
 - Local-only limitations: Java 21.0.4 is older than the Temurin 21.0.13.1 image pin. External CI was not triggered. Java 25 was not run for this module. The Dockerfile was not built. One PostgreSQL, one Kafka broker, and one local process were used. Payments are a deterministic fake. No real money moved.
 - Reproducible commands: the two Maven commands in the module README, then the README startup and curl examples

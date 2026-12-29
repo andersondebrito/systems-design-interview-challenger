@@ -34,6 +34,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 ### Fixed
 
 - GitHub Actions unit and integration artifact names now replace invalid characters such as `/` in module paths, so report uploads can succeed. External CI remains NOT RUN.
+- E-commerce checkout fake charges and inventory reservations now tolerate concurrent retries of the same stable step id.
 
 ### Status
 
@@ -46,7 +47,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Social activity feed: local unit PASS, 9 tests; local integration PASS, 10 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Product search: local unit PASS, 9 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Video delivery: local unit PASS, 9 tests; local integration PASS, 5 tests. External CI NOT RUN. Java 25 module check NOT RUN. Actual FFmpeg NOT RUN.
-- E-commerce checkout: local unit PASS, 10 tests; local integration PASS, 8 tests. External CI NOT RUN. Java 25 module check NOT RUN.
+- E-commerce checkout: local unit PASS, 10 tests; local integration PASS, 9 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Payment orchestration: local unit PASS, 10 tests; local integration PASS, 8 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Financial ledger: local unit PASS, 6 tests; local integration PASS, 9 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Other application modules: planned, NOT RUN.

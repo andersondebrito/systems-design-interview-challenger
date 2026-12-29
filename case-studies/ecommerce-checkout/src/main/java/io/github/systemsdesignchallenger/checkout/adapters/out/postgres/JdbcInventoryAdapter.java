@@ -34,8 +34,25 @@ public final class JdbcInventoryAdapter implements InventoryPort {
         return "RESERVED".equals(existing.get()) ? ReserveResult.ALREADY_RESERVED : ReserveResult.INSUFFICIENT;
       }
       for (CheckoutLine line : lines) {
-        Integer available = jdbc.sql("""
+        jdbc.sql("""
                 SELECT available FROM inventory.items WHERE sku = :sku FOR UPDATE
+                """)
+            .param("sku", line.sku().value())
+            .query(Integer.class)
+            .optional();
+      }
+      Optional<String> raced = jdbc.sql("""
+              SELECT status FROM inventory.reservations WHERE reservation_id = :id FOR UPDATE
+              """)
+          .param("id", reservationId)
+          .query(String.class)
+          .optional();
+      if (raced.isPresent()) {
+        return "RESERVED".equals(raced.get()) ? ReserveResult.ALREADY_RESERVED : ReserveResult.INSUFFICIENT;
+      }
+      for (CheckoutLine line : lines) {
+        Integer available = jdbc.sql("""
+                SELECT available FROM inventory.items WHERE sku = :sku
                 """)
             .param("sku", line.sku().value())
             .query(Integer.class)
@@ -46,14 +63,26 @@ public final class JdbcInventoryAdapter implements InventoryPort {
         }
       }
       Timestamp now = Timestamp.from(clock.instant());
-      jdbc.sql("""
+      int inserted = jdbc.sql("""
               INSERT INTO inventory.reservations (reservation_id, checkout_id, status, created_at, updated_at)
               VALUES (:id, :checkoutId, 'RESERVED', :now, :now)
+              ON CONFLICT (reservation_id) DO NOTHING
               """)
           .param("id", reservationId)
           .param("checkoutId", checkoutId)
           .param("now", now)
           .update();
+      if (inserted == 0) {
+        Optional<String> stored = jdbc.sql("""
+                SELECT status FROM inventory.reservations WHERE reservation_id = :id FOR UPDATE
+                """)
+            .param("id", reservationId)
+            .query(String.class)
+            .optional();
+        return stored.filter("RESERVED"::equals).isPresent()
+            ? ReserveResult.ALREADY_RESERVED
+            : ReserveResult.INSUFFICIENT;
+      }
       for (CheckoutLine line : lines) {
         jdbc.sql("""
                 UPDATE inventory.items

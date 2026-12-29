@@ -81,9 +81,10 @@ public final class FakePaymentProvider implements PaymentPort {
     }
     String status = mode == PaymentSwitch.Mode.DECLINE ? "DECLINED" : "CAPTURED";
     Timestamp now = Timestamp.from(clock.instant());
-    jdbc.sql("""
+    int inserted = jdbc.sql("""
             INSERT INTO payment.intents (intent_id, checkout_id, amount_minor, status, created_at, updated_at)
             VALUES (:id, :checkoutId, :amount, :status, :now, :now)
+            ON CONFLICT (intent_id) DO NOTHING
             """)
         .param("id", intentId)
         .param("checkoutId", checkoutId)
@@ -91,7 +92,10 @@ public final class FakePaymentProvider implements PaymentPort {
         .param("status", status)
         .param("now", now)
         .update();
-    return PaymentOutcome.valueOf(status);
+    if (inserted == 1) {
+      return PaymentOutcome.valueOf(status);
+    }
+    return PaymentOutcome.valueOf(lock(intentId).orElseThrow());
   }
 
   private Optional<String> lock(UUID intentId) {
