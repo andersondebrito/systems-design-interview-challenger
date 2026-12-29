@@ -1,6 +1,6 @@
 # Diagramas
 
-Diagramas compartilhados do roteiro de estudo. Diagramas de arquitetura e sequência ficam junto do módulo que os possui. Os estudos de caso implementados incluem mensagens privadas em `case-studies/private-messaging/`, o feed de atividade social em `case-studies/social-activity-feed/`, a busca de produtos em `case-studies/product-search/`, a entrega de vídeo em `case-studies/video-delivery/`, o checkout de e-commerce em `case-studies/ecommerce-checkout/`, a orquestração de pagamentos em `case-studies/payment-orchestration/` o livro-razão financeiro em `case-studies/financial-ledger/` o recrutamento multi-inquilino em `case-studies/multi-tenant-recruitment/`, o despacho de corridas em `case-studies/ride-dispatch/`, a ingestão de eventos em `case-studies/event-ingestion-analytics/` os bancos vetoriais em `artificial-intelligence/vector-databases/`, o RAG em `artificial-intelligence/rag/` e o agente MCP em `artificial-intelligence/mcp/`.
+Diagramas compartilhados do roteiro de estudo. Diagramas de arquitetura e sequência ficam junto do módulo que os possui. Os 18 módulos registrados guardam diagramas nos README. Os resumos de portfólio acrescentam diagramas originais em [docs/portfolio/](../portfolio/README.pt-BR.md).
 
 English: [README.md](README.md)
 
@@ -21,8 +21,9 @@ flowchart LR
 | Tipo | Local | Status |
 | --- | --- | --- |
 | Caminho de estudo | Este arquivo | Presente |
-| Arquitetura de módulo | Junto do módulo | Planejado até o módulo existir |
-| Sequência de módulo | Junto do módulo | Planejado até o módulo existir |
+| Arquitetura de módulo | Junto do módulo | Presente nos 18 módulos registrados |
+| Sequência de módulo | Junto do módulo | Presente nos 18 módulos registrados |
 | Estudo de caso | Pasta canônica em `case-studies/` | Os módulos implementados guardam os diagramas no README |
+| Visões de portfólio | [docs/portfolio/](../portfolio/README.pt-BR.md) | Diagramas originais de estudo |
 
 Não cole figuras do livro aqui.

@@ -23,7 +23,9 @@ Theme indexes hold the prerequisite, checklist, lab links, independent exercise,
 | Word | Meaning |
 | --- | --- |
 | planned | Directory or module is not implemented |
-| implemented | Runnable source exists |
+| unit-tested | Module unit verification passed locally |
+| integration-tested | Module `-Pintegration` verification passed locally |
+| blocked | A required gate failed or was not run |
 | PASS | A recorded command succeeded |
 | FAIL | A recorded command failed |
 | NOT RUN | The command was not executed |
@@ -106,7 +108,7 @@ A folder or test file is not a pass. Benchmark numbers stay blank until a real r
 
 ## Existing labs
 
-The L01–L14 map is [labs/README.md](../../labs/README.md). Local execution evidence is [2026-12-28-legacy-labs.md](../evidence/2026-12-28-legacy-labs.md). External CI for that workflow is NOT RUN.
+The L01–L14 map is [labs/README.md](../../labs/README.md). Local execution evidence is [2026-12-28-legacy-labs.md](../evidence/2026-12-28-legacy-labs.md). The 2026-12-29 audit re-ran the same script and recorded PASS. External CI for that workflow is NOT RUN.
 
 ## Templates
 

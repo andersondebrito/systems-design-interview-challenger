@@ -20,4 +20,4 @@ If you confirm MIT:
 
 If you choose a different license, record that choice here and add the corresponding license text for source code only.
 
-Third-party components keep their own licenses. See [docs/THIRD-PARTY.md](docs/THIRD-PARTY.md).
+Third-party components keep their own licenses. See [docs/THIRD-PARTY.md](docs/THIRD-PARTY.md) and [docs/license-decision.md](docs/license-decision.md).

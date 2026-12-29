@@ -1,0 +1,19 @@
+module	exit	result	surefire	failsafe	finished
+case-studies/url-shortener	0	PASS	Tests run: 27, Failures: 0, Errors: 0, Skipped: 0	Tests run: 7, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:28:41Z
+case-studies/distributed-rate-limiter	0	PASS	Tests run: 12, Failures: 0, Errors: 0, Skipped: 0	Tests run: 6, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:29:16Z
+case-studies/appointment-reservations	0	PASS	Tests run: 10, Failures: 0, Errors: 0, Skipped: 0	Tests run: 7, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:29:54Z
+case-studies/notification-platform	0	PASS	Tests run: 10, Failures: 0, Errors: 0, Skipped: 0	Tests run: 7, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:30:29Z
+case-studies/distributed-job-scheduler	0	PASS	Tests run: 11, Failures: 0, Errors: 0, Skipped: 0	Tests run: 7, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:30:54Z
+case-studies/private-messaging	0	PASS	Tests run: 9, Failures: 0, Errors: 0, Skipped: 0	Tests run: 8, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:31:24Z
+case-studies/social-activity-feed	0	PASS	Tests run: 9, Failures: 0, Errors: 0, Skipped: 0	Tests run: 10, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:32:10Z
+case-studies/product-search	0	PASS	Tests run: 9, Failures: 0, Errors: 0, Skipped: 0	Tests run: 7, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:33:47Z
+case-studies/video-delivery	0	PASS	Tests run: 9, Failures: 0, Errors: 0, Skipped: 0	Tests run: 5, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:34:26Z
+case-studies/ecommerce-checkout	0	PASS	Tests run: 10, Failures: 0, Errors: 0, Skipped: 0	Tests run: 9, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:35:07Z
+case-studies/payment-orchestration	0	PASS	Tests run: 10, Failures: 0, Errors: 0, Skipped: 0	Tests run: 8, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:35:38Z
+case-studies/financial-ledger	0	PASS	Tests run: 6, Failures: 0, Errors: 0, Skipped: 0	Tests run: 9, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:36:03Z
+case-studies/multi-tenant-recruitment	0	PASS	Tests run: 6, Failures: 0, Errors: 0, Skipped: 0	Tests run: 9, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:36:34Z
+case-studies/ride-dispatch	0	PASS	Tests run: 10, Failures: 0, Errors: 0, Skipped: 0	Tests run: 6, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:37:05Z
+case-studies/event-ingestion-analytics	0	PASS	Tests run: 11, Failures: 0, Errors: 0, Skipped: 0	Tests run: 11, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:37:39Z
+artificial-intelligence/vector-databases	0	PASS	Tests run: 9, Failures: 0, Errors: 0, Skipped: 0	Tests run: 8, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:38:03Z
+artificial-intelligence/rag	0	PASS	Tests run: 11, Failures: 0, Errors: 0, Skipped: 0	Tests run: 9, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:38:38Z
+artificial-intelligence/mcp	0	PASS	Tests run: 15, Failures: 0, Errors: 0, Skipped: 0	Tests run: 6, Failures: 0, Errors: 0, Skipped: 0	2026-12-29T21:39:13Z

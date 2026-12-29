@@ -20,4 +20,4 @@ No public security contact URL is published yet. `UNRESOLVED`
 
 ## Supported versions
 
-Only the current default branch of this companion is in scope once a remote exists. No remote was created by the bootstrap task.
+Only the current default branch of this companion is in scope. A GitHub remote named `origin` already exists. This increment does not push, tag, or publish. Public visibility remains an owner decision.

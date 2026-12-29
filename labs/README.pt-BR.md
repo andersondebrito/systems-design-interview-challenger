@@ -22,7 +22,7 @@ rm -rf "$shim"
 
 No GitHub Actions, `actions/setup-java` e `actions/setup-python` colocam Java 21 e Python 3.12 no `PATH`. O workflow executa `bash run-tests.sh` com diretório de trabalho `labs/legacy`.
 
-O log histórico é [legacy/test-results.txt](legacy/test-results.txt). Ele não é um resultado atual de CI. A execução local atual está em [../docs/evidence/2026-12-28-legacy-labs.md](../docs/evidence/2026-12-28-legacy-labs.md).
+O log histórico é [legacy/test-results.txt](legacy/test-results.txt). Ele não é um resultado atual de CI. A primeira execução local registrada está em [../docs/evidence/2026-12-28-legacy-labs.md](../docs/evidence/2026-12-28-legacy-labs.md). A auditoria de 2026-12-29 reexecutou o script e registrou PASS em [../docs/evidence/2026-12-29-repository-audit.md](../docs/evidence/2026-12-29-repository-audit.md).
 
 ## Limites dos modelos locais
 

@@ -23,7 +23,9 @@ Os índices de tema trazem o pré-requisito, o checklist, os links dos laborató
 | Palavra | Significado |
 | --- | --- |
 | planned / planejado | O diretório ou módulo não está implementado |
-| implemented / implementado | Existe código executável |
+| unit-tested | A verificação de unidade do módulo passou localmente |
+| integration-tested | A verificação `-Pintegration` do módulo passou localmente |
+| blocked | Um gate obrigatório falhou ou não foi executado |
 | PASS | Um comando registrado teve sucesso |
 | FAIL | Um comando registrado falhou |
 | NOT RUN | O comando não foi executado |
@@ -106,7 +108,7 @@ Uma pasta ou um arquivo de teste não é um passe. Números de benchmark ficam e
 
 ## Laboratórios existentes
 
-O mapa L01–L14 está em [labs/README.pt-BR.md](../../labs/README.pt-BR.md). A evidência da execução local está em [2026-12-28-legacy-labs.md](../evidence/2026-12-28-legacy-labs.md). O CI externo desse workflow está NOT RUN.
+O mapa L01–L14 está em [labs/README.pt-BR.md](../../labs/README.pt-BR.md). A evidência da execução local está em [2026-12-28-legacy-labs.md](../evidence/2026-12-28-legacy-labs.md). A auditoria de 2026-12-29 reexecutou o mesmo script e registrou PASS. O CI externo desse workflow está NOT RUN.
 
 ## Modelos
 

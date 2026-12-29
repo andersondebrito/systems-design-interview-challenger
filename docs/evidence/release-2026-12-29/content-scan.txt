@@ -1,0 +1,17 @@
+scan_scope=working-tree-and-history-sanitized
+date=2026-12-29
+files_scanned_working_tree=1174
+raw_heuristic_hits=234
+sanitized_findings:
+- kindle-or-manuscript: 3 hits, all policy wording in README.md, LICENSE-PENDING.md, docs/THIRD-PARTY.md
+- email: synthetic example.test addresses in notification fixtures and evidence
+- card-like: 184 false positives from UUIDs, timestamps, and Maven metadata numbers
+- generic-password-assignment: 1 raw hit; follow-up grep for non-placeholder assignments returned none
+- private keys / AKIA / ghp_ / sk_live_: 0 working-tree hits
+- history filename search for manuscript/kindle/epub/pdf/isbn/amazon: none
+- git log -S for BEGIN PRIVATE KEY, AKIA, ghp_, sk_live_, amazon.com, ISBN: no commits
+- tracked zip/pdf/docx/epub/images: none
+- gitignored .local-input/Systems_Design_Interview_Challenger_Labs.zip: present locally, not tracked
+- workflows: contents read only; no secrets. references; no deploy workflow
+dedicated_secret_scanner=NOT RUN
+legal_clearance=not claimed

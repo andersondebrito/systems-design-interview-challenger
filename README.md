@@ -4,79 +4,98 @@ Code companion to Anderson de Brito Oliveira's **Systems Design Interview Challe
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 
+This repository is a local study portfolio of runnable systems. It is not a production deployment, not a copy of the book, and not a public release until the owner approves license, visibility, and remaining gates.
+
+## Problem
+
+Interview answers often stop at a diagram. This companion keeps the same design questions attached to original sample services that can be built, tested, and broken on a laptop. Each implemented module records what it stores, what it refuses, and which failure was actually exercised.
+
 ## Book versus code
 
 | Artifact | What it is | License / distribution |
 | --- | --- | --- |
-| Book, cover, and unpublished manuscript | Copyrighted instructional material | Not open source. Do not copy book chapters, figures, or cover art into this repository. |
-| This repository | Original sample applications, labs, and engineering notes | Source-code license is pending owner confirmation. See [LICENSE-PENDING.md](LICENSE-PENDING.md). |
+| Book, cover, and unpublished manuscript | Copyrighted instructional material | Not open source. Do not copy book chapters, figures, questionnaires, answer keys, Kindle files, or cover art into this repository. |
+| This repository | Original sample applications, labs, and engineering notes | Source-code license is pending owner confirmation. See [LICENSE-PENDING.md](LICENSE-PENDING.md) and [docs/license-decision.md](docs/license-decision.md). |
 
-Amazon product URL: `UNRESOLVED` — placeholder until a published listing exists. Do not invent reviews, rankings, or sales figures.
+Amazon product URL: `UNRESOLVED` — placeholder until the owner supplies a published listing. Do not invent buy links, ISBNs, reviews, rankings, user counts, endorsements, or badges.
 
-The book explains interview reasoning. This repository holds runnable examples that illustrate those ideas. A passing local test is evidence for the code, not a production guarantee.
+Cover art is omitted. Display a cover only if the owner supplies approved art and permission for public use.
 
-## Status
+KDP Select exclusivity, where it applies to the book, is unchanged by this code companion. A source-code license would not apply to book artwork or text.
 
-| Area | Status | Evidence |
-| --- | --- | --- |
-| Repository bootstrap, Maven Wrapper, root POM | Locally verified on 2026-12-28 | [docs/evidence/2026-12-28-bootstrap.md](docs/evidence/2026-12-28-bootstrap.md) |
-| Topic folders | Study indexes | Theme READMEs point at labs and at the implemented case studies |
-| URL shortener | Local unit and integration PASS on 2026-12-28 | [case-studies/url-shortener](case-studies/url-shortener/README.md), [docs/evidence/2026-12-28-url-shortener.md](docs/evidence/2026-12-28-url-shortener.md) |
-| Distributed rate limiter | Local unit and integration PASS on 2026-12-28 | [case-studies/distributed-rate-limiter](case-studies/distributed-rate-limiter/README.md), [docs/evidence/2026-12-28-distributed-rate-limiter.md](docs/evidence/2026-12-28-distributed-rate-limiter.md) |
-| Appointment reservations | Local unit and integration PASS on 2026-12-28 | [case-studies/appointment-reservations](case-studies/appointment-reservations/README.md), [docs/evidence/2026-12-28-appointment-reservations.md](docs/evidence/2026-12-28-appointment-reservations.md) |
-| Notification platform | Local unit and integration PASS on 2026-12-28 | [case-studies/notification-platform](case-studies/notification-platform/README.md), [docs/evidence/2026-12-28-notification-platform.md](docs/evidence/2026-12-28-notification-platform.md) |
-| Distributed job scheduler | Local unit and integration PASS on 2026-12-28 | [case-studies/distributed-job-scheduler](case-studies/distributed-job-scheduler/README.md), [docs/evidence/2026-12-28-distributed-job-scheduler.md](docs/evidence/2026-12-28-distributed-job-scheduler.md) |
-| Private messaging | Local unit and integration PASS on 2026-12-28 | [case-studies/private-messaging](case-studies/private-messaging/README.md), [docs/evidence/2026-12-28-private-messaging.md](docs/evidence/2026-12-28-private-messaging.md) |
-| Social activity feed | Local unit and integration PASS on 2026-12-28 | [case-studies/social-activity-feed](case-studies/social-activity-feed/README.md), [docs/evidence/2026-12-28-social-activity-feed.md](docs/evidence/2026-12-28-social-activity-feed.md) |
-| Product search | Local unit and integration PASS on 2026-12-28 | [case-studies/product-search](case-studies/product-search/README.md), [docs/evidence/2026-12-28-product-search.md](docs/evidence/2026-12-28-product-search.md) |
-| Video delivery | Local unit and integration PASS on 2026-12-29 | [case-studies/video-delivery](case-studies/video-delivery/README.md), [docs/evidence/2026-12-29-video-delivery.md](docs/evidence/2026-12-29-video-delivery.md) |
-| E-commerce checkout | Local unit and integration PASS on 2026-12-29 | [case-studies/ecommerce-checkout](case-studies/ecommerce-checkout/README.md), [docs/evidence/2026-12-29-ecommerce-checkout.md](docs/evidence/2026-12-29-ecommerce-checkout.md) |
-| Payment orchestration | Local unit and integration PASS on 2026-12-29 | [case-studies/payment-orchestration](case-studies/payment-orchestration/README.md), [docs/evidence/2026-12-29-payment-orchestration.md](docs/evidence/2026-12-29-payment-orchestration.md) |
-| Financial ledger | Local unit and integration PASS on 2026-12-29 | [case-studies/financial-ledger](case-studies/financial-ledger/README.md), [docs/evidence/2026-12-29-financial-ledger.md](docs/evidence/2026-12-29-financial-ledger.md) |
-| Multi-tenant recruitment | Local unit and integration PASS on 2026-12-29 | [case-studies/multi-tenant-recruitment](case-studies/multi-tenant-recruitment/README.md), [docs/evidence/2026-12-29-multi-tenant-recruitment.md](docs/evidence/2026-12-29-multi-tenant-recruitment.md) |
-| Ride dispatch | Local unit and integration PASS on 2026-12-29 | [case-studies/ride-dispatch](case-studies/ride-dispatch/README.md), [docs/evidence/2026-12-29-ride-dispatch.md](docs/evidence/2026-12-29-ride-dispatch.md) |
-| Event ingestion analytics | Local unit and integration PASS on 2026-12-29 | [case-studies/event-ingestion-analytics](case-studies/event-ingestion-analytics/README.md), [docs/evidence/2026-12-29-event-ingestion-analytics.md](docs/evidence/2026-12-29-event-ingestion-analytics.md) |
-| Vector databases | Local unit and integration PASS on 2026-12-29 | [artificial-intelligence/vector-databases](artificial-intelligence/vector-databases/README.md), [docs/evidence/2026-12-29-vector-databases.md](docs/evidence/2026-12-29-vector-databases.md) |
-| RAG | Local unit and integration PASS on 2026-12-29 | [artificial-intelligence/rag](artificial-intelligence/rag/README.md), [docs/evidence/2026-12-29-rag.md](docs/evidence/2026-12-29-rag.md) |
-| MCP agent | Local unit and integration PASS on 2026-12-29 | [artificial-intelligence/mcp](artificial-intelligence/mcp/README.md), [docs/evidence/2026-12-29-mcp.md](docs/evidence/2026-12-29-mcp.md) |
-| Legacy labs L01–L14 | Local script passed on 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). Historical log is separate. External CI NOT RUN |
-| Quarantined Spring recipe | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
-| Unit tests for application modules | URL shortener PASS; rate limiter PASS; reservations PASS; notifications PASS; job scheduler PASS; private messaging PASS; social activity feed PASS; product search PASS; video delivery PASS; e-commerce checkout PASS; payment orchestration PASS; financial ledger PASS; multi-tenant recruitment PASS; ride dispatch PASS; event ingestion analytics PASS; vector databases PASS; RAG PASS; MCP agent PASS | Other application modules are not implemented |
-| Integration tests (`-Pintegration`, Testcontainers) | URL shortener PASS, 7 tests; rate limiter PASS, 6 tests; reservations PASS, 7 tests; notifications PASS, 7 tests; job scheduler PASS, 7 tests; private messaging PASS, 8 tests; social activity feed PASS, 10 tests; product search PASS, 7 tests; video delivery PASS, 5 tests; e-commerce checkout PASS, 9 tests; payment orchestration PASS, 8 tests; financial ledger PASS, 9 tests; multi-tenant recruitment PASS, 9 tests; ride dispatch PASS, 6 tests; event ingestion analytics PASS, 11 tests; vector databases PASS, 8 tests; RAG PASS, 9 tests; MCP agent PASS, 6 tests | Other modules NOT RUN |
-| Java 25 compatibility for modules | Local unit PASS on 2026-12-29 for all 18 registered modules; root `-Pjava25-compat verify` PASS | [docs/evidence/verification-matrix.md](docs/evidence/verification-matrix.md). Compatibility only. External CI NOT RUN |
-| Repository audit | Local matrix recorded on 2026-12-29. Not all gates complete | [docs/evidence/verification-matrix.md](docs/evidence/verification-matrix.md), [docs/evidence/2026-12-29-repository-audit.md](docs/evidence/2026-12-29-repository-audit.md) |
-| External GitHub Actions | NOT RUN | Workflows are present; this bootstrap did not publish or trigger remote CI |
+## Status words
 
-A test file, workflow, or folder existing is not a passed test. Modules enter the active green CI build only after `./mvnw -f <module>/pom.xml -B verify` succeeds.
+| Word | Meaning |
+| --- | --- |
+| planned | Folder or module is not implemented |
+| unit-tested | `./mvnw -f <module>/pom.xml -B verify` passed locally |
+| integration-tested | `./mvnw -f <module>/pom.xml -B verify -Pintegration` passed locally with Testcontainers |
+| blocked | A required release or operational gate failed or was not run |
 
-## Chapter mapping
+A test file, workflow, or folder existing is not a passed test. External GitHub Actions remain **NOT RUN**.
 
-The ranges below are the study correlation used by this companion. They are not a copy of chapter text. The week-by-week plan is [docs/study-roadmap/](docs/study-roadmap/).
+## Implemented modules
+
+Local unit and integration results below were re-run on 2026-12-29. Details: [docs/evidence/verification-matrix.md](docs/evidence/verification-matrix.md).
+
+| Module | Path | Status | Evidence |
+| --- | --- | --- | --- |
+| URL shortener | [case-studies/url-shortener](case-studies/url-shortener/README.md) | integration-tested, 27 unit / 7 IT | [verification matrix](docs/evidence/verification-matrix.md) |
+| Distributed rate limiter | [case-studies/distributed-rate-limiter](case-studies/distributed-rate-limiter/README.md) | integration-tested, 12 / 6 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Appointment reservations | [case-studies/appointment-reservations](case-studies/appointment-reservations/README.md) | integration-tested, 10 / 7 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Notification platform | [case-studies/notification-platform](case-studies/notification-platform/README.md) | integration-tested, 10 / 7 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Distributed job scheduler | [case-studies/distributed-job-scheduler](case-studies/distributed-job-scheduler/README.md) | integration-tested, 11 / 7 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Private messaging | [case-studies/private-messaging](case-studies/private-messaging/README.md) | integration-tested, 9 / 8 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Social activity feed | [case-studies/social-activity-feed](case-studies/social-activity-feed/README.md) | integration-tested, 9 / 10 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Product search | [case-studies/product-search](case-studies/product-search/README.md) | integration-tested, 9 / 7 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Video delivery | [case-studies/video-delivery](case-studies/video-delivery/README.md) | integration-tested, 9 / 5 | [verification matrix](docs/evidence/verification-matrix.md) |
+| E-commerce checkout | [case-studies/ecommerce-checkout](case-studies/ecommerce-checkout/README.md) | integration-tested, 10 / 9 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Payment orchestration | [case-studies/payment-orchestration](case-studies/payment-orchestration/README.md) | integration-tested, 10 / 8 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Financial ledger | [case-studies/financial-ledger](case-studies/financial-ledger/README.md) | integration-tested, 6 / 9 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Multi-tenant recruitment | [case-studies/multi-tenant-recruitment](case-studies/multi-tenant-recruitment/README.md) | integration-tested, 6 / 9 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Ride dispatch | [case-studies/ride-dispatch](case-studies/ride-dispatch/README.md) | integration-tested, 10 / 6 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Event ingestion analytics | [case-studies/event-ingestion-analytics](case-studies/event-ingestion-analytics/README.md) | integration-tested, 11 / 11 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Vector databases | [artificial-intelligence/vector-databases](artificial-intelligence/vector-databases/README.md) | integration-tested, 9 / 8 | [verification matrix](docs/evidence/verification-matrix.md) |
+| RAG | [artificial-intelligence/rag](artificial-intelligence/rag/README.md) | integration-tested, 11 / 9 | [verification matrix](docs/evidence/verification-matrix.md) |
+| MCP agent | [artificial-intelligence/mcp](artificial-intelligence/mcp/README.md) | integration-tested, 15 / 6 | [verification matrix](docs/evidence/verification-matrix.md) |
+| Legacy labs L01–L14 | [labs/legacy](labs/legacy/README.md) | local script PASS, 17 Java / 8 SQLite / 6 Python | [2026-12-29 audit](docs/evidence/2026-12-29-repository-audit.md) |
+| Remaining case studies | planned: no directory yet | planned | [case-studies/README.md](case-studies/README.md) |
+| Quarantined Spring recipe | [labs/legacy/examples/spring-recipe](labs/legacy/examples/spring-recipe/QUARANTINE.md) | blocked / NOT RUN | Do not start |
+| Source-code license | [LICENSE-PENDING.md](LICENSE-PENDING.md) | blocked | Owner confirmation required |
+| External CI | `.github/workflows/` | blocked / NOT RUN | Workflows exist; remote CI has not run |
+| Dependency and secret scanners | — | blocked / NOT RUN | Tools were absent |
+| Docker image builds | module Dockerfiles | blocked / NOT RUN | |
+| Kubernetes deploy | [kubernetes/](kubernetes/README.md) | blocked | Kustomize PASS; kubectl dry-run FAIL; deploy NOT RUN |
+| Measured benchmarks | [benchmarks/](benchmarks/README.md) | blocked / NOT RUN | Scripts exist; no approved measurement run |
+
+Portfolio summaries: [docs/portfolio/](docs/portfolio/README.md).
+
+## Chapter and lab mapping
+
+Chapter ranges are a study correlation. They are not a copy of chapter text. The week-by-week plan is [docs/study-roadmap/](docs/study-roadmap/).
 
 | Topic folder | Chapter range | Code status |
 | --- | --- | --- |
-| [fundamentals/](fundamentals/) | 1–7 | Index only. Legacy L01 exists. Reservations and private messaging case studies are linked |
-| [distributed-systems/](distributed-systems/) | 8–13 | Index only. Legacy L04, L05, L08 exist. Rate limiter, job scheduler, social feed, and ride dispatch case studies are linked |
+| [fundamentals/](fundamentals/) | 1–7 | Index only. Legacy L01 exists. Reservations and private messaging are linked |
+| [distributed-systems/](distributed-systems/) | 8–13 | Index only. Legacy L04, L05, L08 exist. Rate limiter, job scheduler, social feed, and ride dispatch are linked |
 | [design-patterns/](design-patterns/) | 56–62 | Index only |
-| [java/](java/) | 26–30 | Index only. Legacy L07, L08 exist. Job scheduler, private messaging, social feed, product search, video delivery, e-commerce checkout, payment orchestration, financial ledger, multi-tenant recruitment, ride dispatch, event ingestion analytics, vector databases, RAG, and MCP concurrency tests are linked |
-| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Index only. Reservations, notification, job scheduler, private messaging, social feed, product search, video delivery, e-commerce checkout, payment orchestration, financial ledger, multi-tenant recruitment, ride dispatch, event ingestion analytics, vector databases, RAG, and MCP case studies are linked |
-| [databases/](databases/) | 14–19 | Index only. Legacy L09–L11 exist as SQLite. Private messaging and social feed keyset reads are linked. Product search catalog constraints, video delivery metadata, checkout schemas, payment schemas, financial ledger constraints, multi-tenant recruitment tenant keys, ride dispatch assignment constraints, event ingestion analytics aggregate constraints, vector databases pgvector schema, RAG knowledge schema, and MCP ticket and approval schema are linked |
+| [java/](java/) | 26–30 | Index only. Legacy L07, L08 exist. Concurrency tests from the implemented modules are linked |
+| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Index only. Implemented Spring Boot modules are linked |
+| [databases/](databases/) | 14–19 | Index only. Legacy L09–L11 exist as SQLite. Implemented schemas are linked |
 | [microservices/](microservices/) | 8–13, 31–36 | Index only |
-| [kafka/](kafka/) | 20–25 | Index only. Legacy L09, L10, L12 exist as local models. Reservations, notifications, private messaging, the social feed, product search, e-commerce checkout, payment orchestration, multi-tenant recruitment, and event ingestion analytics use a Kafka outbox |
-| [redis/](redis/) | 14–19 | Index only. Legacy L02, L03 exist in memory. Rate limiter uses Redis as the bucket store. Social feed uses Redis for the first page. Ride dispatch uses Redis GEO as a derived availability index |
-| [opensearch/](opensearch/) | 14–19, 56–62 | Index only. Legacy L13 is in-process. Product search uses a real OpenSearch projection |
-| [docker/](docker/) | 31–36 | Local Compose guide. Selected smokes recorded. Image builds NOT RUN |
-| [kubernetes/](kubernetes/) | 31–36 | URL shortener manifests. Kustomize static check PASS. kubectl dry-run FAIL. Deploy NOT RUN |
-| [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 59, 18, 33 | Implemented. Local fixture embeddings, pgvector cosine, ACL-before-rank, and hybrid RRF |
-| [artificial-intelligence/rag/](artificial-intelligence/rag/) | 60, 59, 33 | Implemented. Grounded citations, abstention, ACL-filtered pgvector retrieval, and a deterministic extractive stub |
-| [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 61, 33, 35 | Implemented. Fake planner, stdio MCP tools, and an independent approval gate |
-| [case-studies/](case-studies/) | 37–51 | URL shortener, rate limiter, appointment reservations, notification platform, job scheduler, private messaging, social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, financial ledger, multi-tenant recruitment, ride dispatch, and event ingestion analytics implemented; other cases planned |
+| [kafka/](kafka/) | 20–25 | Index only. Legacy L09, L10, L12 exist as local models. Outbox modules are linked |
+| [redis/](redis/) | 14–19 | Index only. Rate limiter, social feed, and ride dispatch use Redis |
+| [opensearch/](opensearch/) | 14–19, 56–62 | Index only. Product search uses a real OpenSearch projection |
+| [docker/](docker/) | 31–36 | Local Compose guide. Image builds NOT RUN |
+| [kubernetes/](kubernetes/) | 31–36 | URL shortener manifests. Deploy NOT RUN |
+| [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 59, 18, 33 | integration-tested |
+| [artificial-intelligence/rag/](artificial-intelligence/rag/) | 60, 59, 33 | integration-tested |
+| [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 61, 33, 35 | integration-tested |
+| [case-studies/](case-studies/) | 37–51 | 15 case studies integration-tested; other cases planned |
 | [labs/](labs/) | 1–62, by lab | Legacy L01–L14 implemented |
-| [benchmarks/](benchmarks/) | — | Scripts present. Measured runs NOT RUN. No throughput claims |
+| [benchmarks/](benchmarks/) | — | Scripts present. Measured runs NOT RUN |
 
-See [docs/study-roadmap/](docs/study-roadmap/).
-
-## Setup
+## Quick start
 
 Work locally. Do not expose services publicly.
 
@@ -84,18 +103,17 @@ Work locally. Do not expose services publicly.
 
 - JDK 21. The default build enforces `[21,22)`.
 - This repository's Maven Wrapper (`./mvnw`), which downloads Apache Maven 3.10.3.
-- Git, if you are tracking local history. This bootstrap did not create a commit.
+- Git, if you are tracking local history.
 
 ### Optional
 
-- Docker Engine and Docker Compose, required later for Testcontainers and per-app Compose files.
-- JDK 25, only for the optional compatibility profile `-Pjava25-compat`.
-- Python 3.12, only for legacy labs.
+- Docker Engine and Docker Compose, required for Testcontainers and per-app Compose files.
+- JDK 25, only for `-Pjava25-compat`. Local Java 25 unit checks passed on 2026-12-29 and are compatibility only.
+- Python 3.12, for legacy labs. The 2026-12-29 lab re-run used Python 3.11.4 successfully.
 
 ### Platform notes
 
-**macOS (Apple Silicon or Intel)**  
-Install a JDK 21 distribution and point `JAVA_HOME` at it. Confirm `java -version` reports 21. On this bootstrap machine, Homebrew OpenJDK 21 was present at the path below, while `/usr/libexec/java_home -v 21` returned JDK 25 because 21 was not registered with the macOS Java wrapper.
+**macOS**
 
 ```bash
 export JAVA_HOME="/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home"
@@ -104,13 +122,13 @@ java -version
 ./mvnw -version
 ```
 
-Docker Desktop or another Docker Engine is enough for later integration work. Compose v2 is invoked as `docker compose`.
+On the verification machine, `/usr/libexec/java_home -v 21` was not a reliable JDK 21 selector. Point `JAVA_HOME` at a real JDK 21 install.
 
 **Linux**  
 Install Temurin or another TCK-tested JDK 21, Docker Engine, and the Compose plugin. Keep published ports on loopback.
 
 **Windows**  
-Use `mvnw.cmd`. The pinned Maven Wrapper 3.4.0 requires PowerShell for `mvnw.cmd`. Use JDK 21 and Docker Desktop with the WSL2 backend if that is your local engine.
+Use `mvnw.cmd`. The pinned Maven Wrapper 3.4.0 requires PowerShell for `mvnw.cmd`.
 
 ### First commands
 
@@ -119,16 +137,17 @@ cp .env.example .env
 ./mvnw -B verify
 ```
 
-The root project is a POM aggregator with dependency management. Registered child modules are the URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, private messaging, the social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, the financial ledger, multi-tenant recruitment, ride dispatch, event ingestion analytics, vector databases, RAG, and the MCP agent. Each application builds independently:
+Then run one demo, for example the URL shortener, using its README. There is no global Compose file that starts every app.
 
 ```bash
-./mvnw -f <module>/pom.xml -B verify
-./mvnw -f <module>/pom.xml -B -Pintegration verify
+./mvnw -f case-studies/url-shortener/pom.xml -B verify
+./mvnw -f case-studies/url-shortener/pom.xml -B -Pintegration verify
+bash labs/legacy/run-tests.sh
 ```
 
-There is no global Compose file that starts every app. When a module exists, its Compose file binds to localhost only.
-
 Local scratch directories `.local-input/` and `.local-prompts/` are gitignored. Sample environment values live in [.env.example](.env.example).
+
+Clean-clone notes from this release candidate are in [docs/evidence/2026-12-29-release-candidate.md](docs/evidence/2026-12-29-release-candidate.md).
 
 ## Toolchain
 
@@ -136,18 +155,21 @@ Pinned versions, dates, and source links are in [docs/adrs/0001-toolchain.md](do
 
 - Java 21 baseline
 - Spring Boot 4.2.1 dependency management
-- JaCoCo line-coverage target of at least 80% on domain packages once modules exist
+- JaCoCo line-coverage target of at least 80% on domain packages
 - Container tags pinned; `latest` is not used
 
 ## Engineering contract
 
-Read [AGENTS.md](AGENTS.md) before changing the repository. It is the source of truth.
+Read [AGENTS.md](AGENTS.md) before changing the repository.
 
-## Security and contribution
+## Security, contribution, and release
 
 - [SECURITY.md](SECURITY.md)
 - [CONTRIBUTING.md](CONTRIBUTING.md)
 - [CHANGELOG.md](CHANGELOG.md)
 - [docs/THIRD-PARTY.md](docs/THIRD-PARTY.md)
+- [docs/evidence/](docs/evidence/README.md)
+- [docs/release/checklist.md](docs/release/checklist.md)
+- [docs/release/pr-description.md](docs/release/pr-description.md)
 
-Do not commit secrets, real customer data, employer source, or copyrighted book content.
+Do not commit secrets, real customer data, employer source, or copyrighted book content. Do not tag or publish a release until the owner completes the checklist.

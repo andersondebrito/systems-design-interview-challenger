@@ -2,24 +2,28 @@
 
 Each case study lives only in its canonical folder under `case-studies/`.
 
+Status words: planned, unit-tested, integration-tested, blocked. Local results below were re-run on 2026-12-29. See [docs/evidence/verification-matrix.md](../docs/evidence/verification-matrix.md). External CI remains NOT RUN.
+
 | Module | Status |
 | --- | --- |
-| [url-shortener](url-shortener/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-url-shortener.md](../docs/evidence/2026-12-28-url-shortener.md) |
-| [distributed-rate-limiter](distributed-rate-limiter/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-distributed-rate-limiter.md](../docs/evidence/2026-12-28-distributed-rate-limiter.md) |
-| [appointment-reservations](appointment-reservations/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-appointment-reservations.md](../docs/evidence/2026-12-28-appointment-reservations.md) |
-| [notification-platform](notification-platform/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-notification-platform.md](../docs/evidence/2026-12-28-notification-platform.md) |
-| [distributed-job-scheduler](distributed-job-scheduler/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-distributed-job-scheduler.md](../docs/evidence/2026-12-28-distributed-job-scheduler.md) |
-| [private-messaging](private-messaging/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-private-messaging.md](../docs/evidence/2026-12-28-private-messaging.md) |
-| [social-activity-feed](social-activity-feed/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-social-activity-feed.md](../docs/evidence/2026-12-28-social-activity-feed.md) |
-| [product-search](product-search/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-product-search.md](../docs/evidence/2026-12-28-product-search.md) |
-| [video-delivery](video-delivery/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-video-delivery.md](../docs/evidence/2026-12-29-video-delivery.md) |
-| [ecommerce-checkout](ecommerce-checkout/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-ecommerce-checkout.md](../docs/evidence/2026-12-29-ecommerce-checkout.md) |
-| [payment-orchestration](payment-orchestration/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-payment-orchestration.md](../docs/evidence/2026-12-29-payment-orchestration.md) |
-| [financial-ledger](financial-ledger/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-financial-ledger.md](../docs/evidence/2026-12-29-financial-ledger.md) |
-| [multi-tenant-recruitment](multi-tenant-recruitment/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-multi-tenant-recruitment.md](../docs/evidence/2026-12-29-multi-tenant-recruitment.md) |
-| [ride-dispatch](ride-dispatch/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-ride-dispatch.md](../docs/evidence/2026-12-29-ride-dispatch.md) |
-| [event-ingestion-analytics](event-ingestion-analytics/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-event-ingestion-analytics.md](../docs/evidence/2026-12-29-event-ingestion-analytics.md) |
+| [url-shortener](url-shortener/README.md) | integration-tested, 27 unit / 7 IT |
+| [distributed-rate-limiter](distributed-rate-limiter/README.md) | integration-tested, 12 / 6 |
+| [appointment-reservations](appointment-reservations/README.md) | integration-tested, 10 / 7 |
+| [notification-platform](notification-platform/README.md) | integration-tested, 10 / 7 |
+| [distributed-job-scheduler](distributed-job-scheduler/README.md) | integration-tested, 11 / 7 |
+| [private-messaging](private-messaging/README.md) | integration-tested, 9 / 8 |
+| [social-activity-feed](social-activity-feed/README.md) | integration-tested, 9 / 10 |
+| [product-search](product-search/README.md) | integration-tested, 9 / 7 |
+| [video-delivery](video-delivery/README.md) | integration-tested, 9 / 5 |
+| [ecommerce-checkout](ecommerce-checkout/README.md) | integration-tested, 10 / 9 |
+| [payment-orchestration](payment-orchestration/README.md) | integration-tested, 10 / 8 |
+| [financial-ledger](financial-ledger/README.md) | integration-tested, 6 / 9 |
+| [multi-tenant-recruitment](multi-tenant-recruitment/README.md) | integration-tested, 6 / 9 |
+| [ride-dispatch](ride-dispatch/README.md) | integration-tested, 10 / 6 |
+| [event-ingestion-analytics](event-ingestion-analytics/README.md) | integration-tested, 11 / 11 |
 
-Other case-study modules remain planned. Their directories do not exist yet.
+Other case-study modules remain planned. Their directories do not exist yet, and this index does not invent their names.
+
+Portfolio summaries: [docs/portfolio/case-studies.md](../docs/portfolio/case-studies.md).
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
