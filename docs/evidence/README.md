@@ -82,4 +82,4 @@ Exact Surefire/Failsafe totals:
 | 2026-12-29 | RAG | Unit PASS 11; integration PASS 9; external CI NOT RUN | [2026-12-29-rag.md](2026-12-29-rag.md) |
 | 2026-12-29 | MCP agent | Unit PASS 15; integration PASS 6; external CI NOT RUN | [2026-12-29-mcp.md](2026-12-29-mcp.md) |
 | 2026-12-29 | Repository audit | Unit and integration PASS for 18 modules; scanners, image builds, benchmarks, k8s deploy, external CI NOT RUN or FAIL | [verification-matrix.md](verification-matrix.md), [2026-12-29-repository-audit.md](2026-12-29-repository-audit.md) |
-| 2026-12-29 | Release candidate documentation | Documentation and clean-clone checks. Public release remains blocked | [2026-12-29-release-candidate.md](2026-12-29-release-candidate.md) |
+| 2026-12-29 | Release candidate documentation | Clean clone unit, labs, demo, and 18-module integration PASS. Public release remains blocked | [2026-12-29-release-candidate.md](2026-12-29-release-candidate.md) |

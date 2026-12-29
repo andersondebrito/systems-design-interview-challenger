@@ -4,7 +4,7 @@ Companheiro de código do livro **Systems Design Interview Challenger**, de Ande
 
 English: [README.md](README.md)
 
-Este repositório é um portfólio local de estudo com sistemas executáveis. Não é uma implantação de produção, não é uma cópia do livro e não é um release público até o autor aprovar licença, visibilidade e os gates restantes.
+Este repositório é um portfólio local de estudo com sistemas executáveis. Não é uma implantação de produção e não é uma cópia do livro. O código-fonte original está sob a Apache License 2.0. O release público ainda depende da visibilidade e dos gates restantes.
 
 ## Problema
 
@@ -15,7 +15,7 @@ Respostas de entrevista frequentemente param no diagrama. Este companheiro mant�
 | Artefato | O que é | Licença / distribuição |
 | --- | --- | --- |
 | Livro, capa e manuscrito não publicado | Material instrucional protegido por direito autoral | Não é open source. Não copie capítulos, figuras, questionários, gabaritos, arquivos Kindle ou arte da capa para este repositório. |
-| Este repositório | Aplicações de exemplo, laboratórios e notas de engenharia originais | A licença do código-fonte aguarda confirmação do autor. Veja [LICENSE-PENDING.md](LICENSE-PENDING.md) e [docs/license-decision.md](docs/license-decision.md). |
+| Este repositório | Aplicações de exemplo, laboratórios e notas de engenharia originais | Apache License 2.0, somente código-fonte. Veja [LICENSE](LICENSE) e [docs/license-decision.md](docs/license-decision.md). |
 
 URL do produto na Amazon: `UNRESOLVED` — placeholder até o autor fornecer um anúncio publicado. Não invente links de compra, ISBN, resenhas, rankings, contagem de usuários, endossos ou badges.
 
@@ -61,7 +61,7 @@ Os resultados locais de unidade e integração abaixo foram reexecutados em 2026
 | Laboratórios legados L01–L14 | [labs/legacy](labs/legacy/README.md) | script local PASS, 17 Java / 8 SQLite / 6 Python | [auditoria 2026-12-29](docs/evidence/2026-12-29-repository-audit.md) |
 | Demais estudos de caso | planned: ainda sem diretório | planned | [case-studies/README.md](case-studies/README.md) |
 | Receita Spring em quarentena | [labs/legacy/examples/spring-recipe](labs/legacy/examples/spring-recipe/QUARANTINE.md) | blocked / NOT RUN | Não iniciar |
-| Licença do código | [LICENSE-PENDING.md](LICENSE-PENDING.md) | blocked | Confirmação do autor obrigatória |
+| Licença do código | [LICENSE](LICENSE) | Apache License 2.0, somente código-fonte | Livro e capa ficam fora desta licença |
 | CI externo | `.github/workflows/` | blocked / NOT RUN | Os workflows existem; o CI remoto não rodou |
 | Scanners de dependência e segredo | — | blocked / NOT RUN | Ferramentas ausentes |
 | Build de imagens Docker | Dockerfiles dos módulos | blocked / NOT RUN | |
@@ -143,6 +143,7 @@ Leia [AGENTS.md](AGENTS.md) antes de alterar o repositório.
 - [SECURITY.md](SECURITY.md)
 - [CONTRIBUTING.md](CONTRIBUTING.md)
 - [CHANGELOG.md](CHANGELOG.md)
+- [LICENSE](LICENSE)
 - [docs/THIRD-PARTY.md](docs/THIRD-PARTY.md)
 - [docs/evidence/](docs/evidence/README.md)
 - [docs/release/checklist.md](docs/release/checklist.md)

@@ -4,7 +4,7 @@ Code companion to Anderson de Brito Oliveira's **Systems Design Interview Challe
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 
-This repository is a local study portfolio of runnable systems. It is not a production deployment, not a copy of the book, and not a public release until the owner approves license, visibility, and remaining gates.
+This repository is a local study portfolio of runnable systems. It is not a production deployment and not a copy of the book. Original source code is licensed under the Apache License 2.0. Public release still waits on visibility and the remaining gates.
 
 ## Problem
 
@@ -15,7 +15,7 @@ Interview answers often stop at a diagram. This companion keeps the same design 
 | Artifact | What it is | License / distribution |
 | --- | --- | --- |
 | Book, cover, and unpublished manuscript | Copyrighted instructional material | Not open source. Do not copy book chapters, figures, questionnaires, answer keys, Kindle files, or cover art into this repository. |
-| This repository | Original sample applications, labs, and engineering notes | Source-code license is pending owner confirmation. See [LICENSE-PENDING.md](LICENSE-PENDING.md) and [docs/license-decision.md](docs/license-decision.md). |
+| This repository | Original sample applications, labs, and engineering notes | Apache License 2.0, source code only. See [LICENSE](LICENSE) and [docs/license-decision.md](docs/license-decision.md). |
 
 Amazon product URL: `UNRESOLVED` — placeholder until the owner supplies a published listing. Do not invent buy links, ISBNs, reviews, rankings, user counts, endorsements, or badges.
 
@@ -61,7 +61,7 @@ Local unit and integration results below were re-run on 2026-12-29. Details: [do
 | Legacy labs L01–L14 | [labs/legacy](labs/legacy/README.md) | local script PASS, 17 Java / 8 SQLite / 6 Python | [2026-12-29 audit](docs/evidence/2026-12-29-repository-audit.md) |
 | Remaining case studies | planned: no directory yet | planned | [case-studies/README.md](case-studies/README.md) |
 | Quarantined Spring recipe | [labs/legacy/examples/spring-recipe](labs/legacy/examples/spring-recipe/QUARANTINE.md) | blocked / NOT RUN | Do not start |
-| Source-code license | [LICENSE-PENDING.md](LICENSE-PENDING.md) | blocked | Owner confirmation required |
+| Source-code license | [LICENSE](LICENSE) | Apache License 2.0, source code only | Book and cover stay outside this license |
 | External CI | `.github/workflows/` | blocked / NOT RUN | Workflows exist; remote CI has not run |
 | Dependency and secret scanners | — | blocked / NOT RUN | Tools were absent |
 | Docker image builds | module Dockerfiles | blocked / NOT RUN | |
@@ -167,6 +167,7 @@ Read [AGENTS.md](AGENTS.md) before changing the repository.
 - [SECURITY.md](SECURITY.md)
 - [CONTRIBUTING.md](CONTRIBUTING.md)
 - [CHANGELOG.md](CHANGELOG.md)
+- [LICENSE](LICENSE)
 - [docs/THIRD-PARTY.md](docs/THIRD-PARTY.md)
 - [docs/evidence/](docs/evidence/README.md)
 - [docs/release/checklist.md](docs/release/checklist.md)

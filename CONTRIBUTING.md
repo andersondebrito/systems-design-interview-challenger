@@ -37,4 +37,4 @@ Use the pull request template. Include:
 
 ## Licensing
 
-Source-code licensing is pending. See [LICENSE-PENDING.md](LICENSE-PENDING.md). Do not add a license file unless the owner confirms the choice.
+Original source code is licensed under the Apache License 2.0. See [LICENSE](LICENSE) and [docs/license-decision.md](docs/license-decision.md). The book and cover stay outside that license. Portfolio summaries live in [docs/portfolio/](docs/portfolio/README.md).

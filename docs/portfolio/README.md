@@ -21,7 +21,7 @@ Each summary names the data owner, one rejected alternative, a constraint, inter
 
 ## Status
 
-All 18 registered modules are **integration-tested** on 2026-12-29. Remaining unnamed case studies are **planned**. Public release is **blocked** on license confirmation and the gates in the checklist.
+All 18 registered modules are **integration-tested** on 2026-12-29. Remaining unnamed case studies are **planned**. Original source code is licensed under the Apache License 2.0. Public release is **blocked** on the remaining gates in the checklist.
 
 ```mermaid
 flowchart TB

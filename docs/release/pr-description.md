@@ -5,7 +5,7 @@ Use this text only if the owner later asks to open a pull request. Do not open i
 ## Summary
 
 - Align root README tables, study status words, and portfolio pages with the 18 implemented modules and the 2026-12-29 verification matrix.
-- Record the pending source-code license, third-party notices, content-scan concerns, and a manual release checklist.
+- Record the Apache License 2.0 for source code, third-party notices, content-scan concerns, and a manual release checklist. The book and cover stay outside that license.
 - Keep Amazon URLs as `UNRESOLVED`. Do not add cover art, badges, or fabricated product facts.
 - Suggested version `v0.1.0` remains blocked. This change does not tag, publish, or deploy.
 

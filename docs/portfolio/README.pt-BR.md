@@ -21,7 +21,7 @@ Cada resumo nomeia o dono dos dados, uma alternativa recusada, uma restrição, 
 
 ## Status
 
-Os 18 módulos registrados estão **integration-tested** em 2026-12-29. Os demais estudos de caso, ainda sem nome, estão **planned**. O release público está **blocked** na confirmação de licença e nos gates do checklist.
+Os 18 módulos registrados estão **integration-tested** em 2026-12-29. Os demais estudos de caso, ainda sem nome, estão **planned**. O código-fonte original está sob a Apache License 2.0. O release público está **blocked** nos gates restantes do checklist.
 
 ```mermaid
 flowchart TB

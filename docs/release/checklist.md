@@ -8,7 +8,7 @@ Do not tag, push, or create a GitHub release until every blocked gate below is a
 
 ## Before making the repository public
 
-- [ ] Confirm the source-code license and add `LICENSE` for source only. See [../license-decision.md](../license-decision.md).
+- [x] Confirm the source-code license and add `LICENSE` for source only. See [../license-decision.md](../license-decision.md). Apache License 2.0 was confirmed on 2026-12-29.
 - [ ] Keep book text, cover art, and manuscript files out of the public tree.
 - [ ] Review git history for secrets, personal data, employer material, and unpublished book content. A local scan is not clearance.
 - [ ] Confirm `.local-input/` and `.local-prompts/` stay gitignored. Do not publish `Systems_Design_Interview_Challenger_Labs.zip`.
@@ -27,7 +27,7 @@ Do not tag, push, or create a GitHub release until every blocked gate below is a
 
 | Gate | Status |
 | --- | --- |
-| Source-code license | blocked |
+| Source-code license | Apache License 2.0, source code only |
 | Amazon URL | pending `UNRESOLVED` |
 | External CI | NOT RUN |
 | Secret and dependency scanners | NOT RUN |

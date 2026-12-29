@@ -26,7 +26,7 @@ This is a local heuristic scan. It is not legal clearance and not a dedicated se
 
 ## Concerns requiring owner review
 
-1. Source-code license is still pending. Public open-source distribution is blocked until the owner confirms a license.
+1. The owner later confirmed the Apache License 2.0 for original source code only. The book and cover stay outside that license.
 2. The ignored labs zip must stay out of any public tree.
 3. A scan cannot prove the absence of unpublished book text. The owner should still review the public diff.
 4. Case-study modules still return HTTP 500 on some database-down paths. That is an operational defect, not a secret leak.

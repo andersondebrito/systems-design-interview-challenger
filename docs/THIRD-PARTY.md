@@ -29,4 +29,4 @@ Do not redistribute proprietary assets. Book text, cover art, and unpublished ma
 
 When a module adds a dependency or image, update this table with the exact version and license.
 
-Original source-code licensing for this repository remains pending. See [LICENSE-PENDING.md](../LICENSE-PENDING.md) and [license-decision.md](license-decision.md).
+Original source code in this repository is licensed under the Apache License 2.0. See [LICENSE](../LICENSE) and [license-decision.md](license-decision.md). The book and cover are not covered by that license.

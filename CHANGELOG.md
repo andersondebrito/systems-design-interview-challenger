@@ -37,6 +37,8 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Added the RAG module with a synthetic knowledge base, pgvector retrieval, grounded citations, abstention, a deterministic extractive stub, OpenAPI, and Testcontainers integration tests.
 - Added the MCP agent module with a fake deterministic planner, official stdio MCP tools, an independent approval gate, OpenAPI, and Testcontainers integration tests.
 - Added a local Docker guide, URL shortener Kubernetes example manifests, conservative benchmark scripts, and `docs/evidence/verification-matrix.md` from the 2026-12-29 repository audit. Image builds, cluster deploy, measured benchmarks, scanners, and external CI remain NOT RUN or FAIL as recorded.
+- Prepared a public portfolio release candidate without publishing: bilingual root README status tables, `docs/portfolio/`, license decision notes, sanitized content-scan summary, clean-clone verification, and a manual owner checklist. Suggested version `v0.1.0` remains blocked.
+- Confirmed the Apache License 2.0 for original source code only. Added `LICENSE`. The book, cover, and manuscript stay outside that license.
 
 ### Fixed
 
@@ -45,25 +47,26 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 
 ### Status
 
-- URL shortener: local unit PASS, 27 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Distributed rate limiter: local unit PASS, 12 tests; local integration PASS, 6 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Appointment reservations: local unit PASS, 10 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Notification platform: local unit PASS, 10 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Distributed job scheduler: local unit PASS, 11 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Private messaging: local unit PASS, 9 tests; local integration PASS, 8 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Social activity feed: local unit PASS, 9 tests; local integration PASS, 10 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Product search: local unit PASS, 9 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Video delivery: local unit PASS, 9 tests; local integration PASS, 5 tests. External CI NOT RUN. Java 25 module check NOT RUN. Actual FFmpeg NOT RUN.
-- E-commerce checkout: local unit PASS, 10 tests; local integration PASS, 9 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Payment orchestration: local unit PASS, 10 tests; local integration PASS, 8 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Financial ledger: local unit PASS, 6 tests; local integration PASS, 9 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Multi-tenant recruitment: local unit PASS, 6 tests; local integration PASS, 9 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Ride dispatch: local unit PASS, 10 tests; local integration PASS, 6 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Event ingestion analytics: local unit PASS, 11 tests; local integration PASS, 11 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Vector databases: local unit PASS, 9 tests; local integration PASS, 8 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- RAG: local unit PASS, 11 tests; local integration PASS, 9 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- MCP agent: local unit PASS, 15 tests; local integration PASS, 6 tests. External CI NOT RUN. Java 25 module check NOT RUN.
-- Other application modules: planned, NOT RUN.
-- Legacy local models: local PASS on 2026-12-28, 17 Java / 8 SQLite / 6 Python. External CI NOT RUN.
+- URL shortener: integration-tested, 27 unit / 7 IT. Local Java 25 unit PASS on 2026-12-29. External CI NOT RUN.
+- Distributed rate limiter: integration-tested, 12 / 6. Local Java 25 unit PASS. External CI NOT RUN.
+- Appointment reservations: integration-tested, 10 / 7. Local Java 25 unit PASS. External CI NOT RUN.
+- Notification platform: integration-tested, 10 / 7. Local Java 25 unit PASS. External CI NOT RUN.
+- Distributed job scheduler: integration-tested, 11 / 7. Local Java 25 unit PASS. External CI NOT RUN.
+- Private messaging: integration-tested, 9 / 8. Local Java 25 unit PASS. External CI NOT RUN.
+- Social activity feed: integration-tested, 9 / 10. Local Java 25 unit PASS. External CI NOT RUN.
+- Product search: integration-tested, 9 / 7. Local Java 25 unit PASS. External CI NOT RUN.
+- Video delivery: integration-tested, 9 / 5. Local Java 25 unit PASS. External CI NOT RUN. Actual FFmpeg NOT RUN.
+- E-commerce checkout: integration-tested, 10 / 9. Local Java 25 unit PASS. External CI NOT RUN.
+- Payment orchestration: integration-tested, 10 / 8. Local Java 25 unit PASS. External CI NOT RUN.
+- Financial ledger: integration-tested, 6 / 9. Local Java 25 unit PASS. External CI NOT RUN.
+- Multi-tenant recruitment: integration-tested, 6 / 9. Local Java 25 unit PASS. External CI NOT RUN.
+- Ride dispatch: integration-tested, 10 / 6. Local Java 25 unit PASS. External CI NOT RUN.
+- Event ingestion analytics: integration-tested, 11 / 11. Local Java 25 unit PASS. External CI NOT RUN.
+- Vector databases: integration-tested, 9 / 8. Local Java 25 unit PASS. External CI NOT RUN.
+- RAG: integration-tested, 11 / 9. Local Java 25 unit PASS. External CI NOT RUN.
+- MCP agent: integration-tested, 15 / 6. Local Java 25 unit PASS. External CI NOT RUN.
+- Other application modules: planned.
+- Legacy local models: local PASS on 2026-12-29, 17 Java / 8 SQLite / 6 Python. External CI NOT RUN.
 - Spring recipe: NOT RUN.
-- Source-code license: pending owner confirmation.
+- Source-code license: Apache License 2.0 for original source code only. Public release still blocked on remaining gates.
+- Known limitations: case-study DB-down paths can return HTTP 500; scanners, image builds, Kubernetes deploy, measured benchmarks, and external CI remain NOT RUN or FAIL as recorded.
