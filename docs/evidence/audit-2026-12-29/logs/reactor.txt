@@ -1,0 +1,57 @@
+=== modules from root POM ===
+count 18
+OK case-studies/url-shortener
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/distributed-rate-limiter
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/appointment-reservations
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/notification-platform
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/distributed-job-scheduler
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/private-messaging
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/social-activity-feed
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/product-search
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/video-delivery
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/ecommerce-checkout
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/payment-orchestration
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/financial-ledger
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/multi-tenant-recruitment
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/ride-dispatch
+  parent relativePath ../../pom.xml sibling deps []
+OK case-studies/event-ingestion-analytics
+  parent relativePath ../../pom.xml sibling deps []
+OK artificial-intelligence/vector-databases
+  parent relativePath ../../pom.xml sibling deps []
+OK artificial-intelligence/rag
+  parent relativePath ../../pom.xml sibling deps []
+OK artificial-intelligence/mcp
+  parent relativePath ../../pom.xml sibling deps []
+=== duplicate artifactIds ===
+artificial-intelligence/mcp/pom.xml
+artificial-intelligence/rag/pom.xml
+artificial-intelligence/vector-databases/pom.xml
+case-studies/appointment-reservations/pom.xml
+case-studies/distributed-job-scheduler/pom.xml
+case-studies/distributed-rate-limiter/pom.xml
+case-studies/ecommerce-checkout/pom.xml
+case-studies/event-ingestion-analytics/pom.xml
+case-studies/financial-ledger/pom.xml
+case-studies/multi-tenant-recruitment/pom.xml
+case-studies/notification-platform/pom.xml
+case-studies/payment-orchestration/pom.xml
+case-studies/private-messaging/pom.xml
+case-studies/product-search/pom.xml
+case-studies/ride-dispatch/pom.xml
+case-studies/social-activity-feed/pom.xml
+case-studies/url-shortener/pom.xml
+case-studies/video-delivery/pom.xml

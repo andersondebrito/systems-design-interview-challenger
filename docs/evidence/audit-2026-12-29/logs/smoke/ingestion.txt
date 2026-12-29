@@ -1,0 +1,16 @@
+=== INGESTION SMOKE ===
+health=UP
+bind=127.0.0.1:8195
+occurredAt=2026-12-29T21:12:03Z
+accept={"accepted":1,"duplicates":0,"events":[{"eventId":"aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa","status":"ACCEPTED"}]} http=202
+duplicate={"accepted":0,"duplicates":1,"events":[{"eventId":"aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa","status":"DUPLICATE"}]} http=202
+pii_reject=400
+mismatch_tenant=403
+{"tenantId":"tenant-north","from":"2026-12-29T20:13:03Z","to":"2026-12-29T22:13:03Z","bucket":"1m","type":"CLICK","windows":[{"windowStart":"2026-12-29T21:12:00Z","windowEnd":"2026-12-29T21:13:00Z","eventType":"CLICK","count":1}]}
+{"tenantId":"tenant-south","from":"2026-12-29T20:13:03Z","to":"2026-12-29T22:13:03Z","bucket":"1m","type":"CLICK","windows":[]}
+
+{"unpublished":1,"lateEvents":0,"deadLetters":0,"inboxRows":1}
+{"unpublished":0,"lateEvents":0,"deadLetters":0,"inboxRows":2}
+
+
+{"timestamp":"2026-12-29T21:13:18.830Z","status":500,"error":"Internal Server Error","path":"/api/v1/events"}

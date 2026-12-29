@@ -43,7 +43,8 @@ O livro explica o raciocínio de entrevista. Este repositório guarda exemplos e
 | Receita Spring em quarentena | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
 | Testes unitários de módulos de aplicação | Encurtador de URL PASS; limitador de taxa PASS; reservas PASS; notificações PASS; agendador de jobs PASS; mensagens privadas PASS; feed de atividade social PASS; busca de produtos PASS; entrega de vídeo PASS; checkout de e-commerce PASS; orquestração de pagamentos PASS; livro-razão financeiro PASS; recrutamento multi-inquilino PASS; despacho de corridas PASS; ingestão de eventos e analytics PASS; bancos vetoriais PASS; RAG PASS; agente MCP PASS | Os demais módulos de aplicação não estão implementados |
 | Testes de integração (`-Pintegration`, Testcontainers) | Encurtador de URL PASS, 7 testes; limitador de taxa PASS, 6 testes; reservas PASS, 7 testes; notificações PASS, 7 testes; agendador de jobs PASS, 7 testes; mensagens privadas PASS, 8 testes; feed de atividade social PASS, 10 testes; busca de produtos PASS, 7 testes; entrega de vídeo PASS, 5 testes; checkout de e-commerce PASS, 9 testes; orquestração de pagamentos PASS, 8 testes; livro-razão financeiro PASS, 9 testes; recrutamento multi-inquilino PASS, 9 testes; despacho de corridas PASS, 6 testes; ingestão de eventos e analytics PASS, 11 testes; bancos vetoriais PASS, 8 testes; RAG PASS, 9 testes; agente MCP PASS, 6 testes | Demais módulos NOT RUN |
-| Compatibilidade Java 25 para módulos | NOT RUN | O agregador raiz aceita o perfil `java25-compat` localmente |
+| Compatibilidade Java 25 para módulos | Unidade local PASS em 2026-12-29 para os 18 módulos registrados; `./mvnw -B -Pjava25-compat verify` PASS | [docs/evidence/verification-matrix.md](docs/evidence/verification-matrix.md). Somente compatibilidade. CI externo NOT RUN |
+| Auditoria do repositório | Matriz local registrada em 2026-12-29. Nem todos os gates estão completos | [docs/evidence/verification-matrix.md](docs/evidence/verification-matrix.md) |
 | GitHub Actions externos | NOT RUN | Os workflows existem; este bootstrap não publicou nem disparou CI remoto |
 
 A existência de um arquivo de teste, workflow ou pasta não significa teste aprovado. Um módulo entra no build verde ativo de CI somente depois que `./mvnw -f <module>/pom.xml -B verify` for bem-sucedido.
@@ -64,14 +65,14 @@ Os intervalos abaixo são a correlação de estudo deste companheiro. Eles não 
 | [kafka/](kafka/) | 20–25 | Somente índice. L09, L10 e L12 legados existem como modelos locais. Reservas, notificações, mensagens privadas, o feed social, a busca de produtos, o checkout de e-commerce, a orquestração de pagamentos, o recrutamento multi-inquilino e a ingestão de eventos usam outbox Kafka |
 | [redis/](redis/) | 14–19 | Somente índice. L02 e L03 legados existem em memória. O limitador usa Redis como armazenamento do bucket. O feed social usa Redis na primeira página. O despacho de corridas usa GEO do Redis como índice derivado de disponibilidade |
 | [opensearch/](opensearch/) | 14–19, 56–62 | Somente índice. L13 legado é em processo. A busca de produtos usa uma projeção OpenSearch real |
-| [docker/](docker/) | 31–36 | Somente índice. NOT RUN |
-| [kubernetes/](kubernetes/) | 31–36 | Somente índice. NOT RUN |
+| [docker/](docker/) | 31–36 | Guia Compose local. Smokes selecionados registrados. Build de imagens NOT RUN |
+| [kubernetes/](kubernetes/) | 31–36 | Manifestos do encurtador. Kustomize estático PASS. Dry-run kubectl FAIL. Deploy NOT RUN |
 | [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 59, 18, 33 | Implementado. Embeddings de fixture local, cosseno pgvector, ACL antes do ranking e RRF híbrido |
 | [artificial-intelligence/rag/](artificial-intelligence/rag/) | 60, 59, 33 | Implementado. Citações fundamentadas, abstenção, recuperação pgvector filtrada por ACL e stub extrativo determinístico |
 | [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 61, 33, 35 | Implementado. Planejador fake, ferramentas MCP stdio e gate de aprovação independente |
 | [case-studies/](case-studies/) | 37–51 | Encurtador de URL, limitador de taxa, reservas de horário, plataforma de notificações, agendador de jobs, mensagens privadas, feed de atividade social, busca de produtos, entrega de vídeo, checkout de e-commerce, orquestração de pagamentos, livro-razão financeiro, recrutamento multi-inquilino, despacho de corridas e ingestão de eventos implementados; demais casos planejados |
 | [labs/](labs/) | 1–62, por laboratório | L01–L14 legados implementados |
-| [benchmarks/](benchmarks/) | — | Planejado; somente scripts, sem afirmações de throughput |
+| [benchmarks/](benchmarks/) | — | Scripts presentes. Medições NOT RUN. Sem afirmações de throughput |
 
 Veja [docs/study-roadmap/](docs/study-roadmap/).
 

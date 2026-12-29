@@ -1,0 +1,52 @@
+=== URL SHORTENER SMOKE ===
+blank_password_start=REFUSED
+APPLICATION FAILED TO START
+    Reason: java.lang.IllegalStateException: Each synthetic owner needs a username and a non-blank password from the environment
+url_pid=51275
+health=UP
+bind=127.0.0.1:8180
+health_body={"groups":["liveness","readiness"],"status":"UP"}
+ready=200
+{"status":"UP"}
+unauth_list=401
+prometheus_unauth=401
+openapi=['/api/v1/links', '/api/v1/links/{code}', '/r/{code}']
+create={"code":"audit1","destination":"https://example.com/audit","status":"ACTIVE","version":0,"createdAt":"2026-12-29T21:11:52.679955Z","expiresAt":null,"link":"http://127.0.0.1:8080/r/audit1"} http=201
+redirect=HTTP/1.1 302 
+X-Correlation-Id: c186eaa4-7190-4ef5-b339-8225e9dcd8e3
+Location: https://example.com/audit
+Cache-Control: no-store, private
+Referrer-Policy: no-referrer
+X-Redirect-Source: database
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+X-Frame-Options: DENY
+Date: Tue, 29 Dec 2026 21:11:52 GMT
+
+owner_b_list={"items":[],"nextCursor":null}
+bad_dest=400
+HTTP/1.1 302 
+X-Correlation-Id: 30eb7e25-16b5-47ac-bd30-77db6d80d928
+Location: https://example.com/audit
+Cache-Control: no-store, private
+Referrer-Policy: no-referrer
+X-Redirect-Source: database
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+
+{"status":"UP"}
+concurrent_alias [201, 409]
+
+{"status":"DOWN"}
+
+{"timestamp":"2026-12-29T21:11:54.925Z","status":500,"error":"Internal Server Error","path":"/api/v1/links"}
+
+=== url log destination check ===
+2026-12-29T21:11:52.716Z  INFO [correlation=30074d00-4ffb-4f66-9760-0f828651443e] 51367 --- [url-shortener] [0.1-8180-exec-1] i.g.s.u.application.LinkService          : Created link code=audit1 owner=owner-a host=example.com
+2026-12-29T21:11:53.665Z  WARN [correlation=30eb7e25-16b5-47ac-bd30-77db6d80d928] 51367 --- [url-shortener] [0.1-8180-exec-2] i.g.s.u.application.LinkService          : Redirect cache unavailable for code audit1
+2026-12-29T21:11:54.543Z  INFO [correlation=554a58ab-af6f-4a9e-a6af-a5c18c90fedb] 51367 --- [url-shortener] [0.1-8180-exec-2] i.g.s.u.application.LinkService          : Created link code=raceaud owner=owner-b host=example.com
+url_compose_down=done
+=== unrelated containers ===
+reprise-mailpit
+reprise-postgres
+mariadb

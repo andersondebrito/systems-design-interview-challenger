@@ -43,7 +43,8 @@ The book explains interview reasoning. This repository holds runnable examples t
 | Quarantined Spring recipe | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
 | Unit tests for application modules | URL shortener PASS; rate limiter PASS; reservations PASS; notifications PASS; job scheduler PASS; private messaging PASS; social activity feed PASS; product search PASS; video delivery PASS; e-commerce checkout PASS; payment orchestration PASS; financial ledger PASS; multi-tenant recruitment PASS; ride dispatch PASS; event ingestion analytics PASS; vector databases PASS; RAG PASS; MCP agent PASS | Other application modules are not implemented |
 | Integration tests (`-Pintegration`, Testcontainers) | URL shortener PASS, 7 tests; rate limiter PASS, 6 tests; reservations PASS, 7 tests; notifications PASS, 7 tests; job scheduler PASS, 7 tests; private messaging PASS, 8 tests; social activity feed PASS, 10 tests; product search PASS, 7 tests; video delivery PASS, 5 tests; e-commerce checkout PASS, 9 tests; payment orchestration PASS, 8 tests; financial ledger PASS, 9 tests; multi-tenant recruitment PASS, 9 tests; ride dispatch PASS, 6 tests; event ingestion analytics PASS, 11 tests; vector databases PASS, 8 tests; RAG PASS, 9 tests; MCP agent PASS, 6 tests | Other modules NOT RUN |
-| Java 25 compatibility for modules | NOT RUN | Root aggregator accepts the `java25-compat` profile locally |
+| Java 25 compatibility for modules | Local unit PASS on 2026-12-29 for all 18 registered modules; root `-Pjava25-compat verify` PASS | [docs/evidence/verification-matrix.md](docs/evidence/verification-matrix.md). Compatibility only. External CI NOT RUN |
+| Repository audit | Local matrix recorded on 2026-12-29. Not all gates complete | [docs/evidence/verification-matrix.md](docs/evidence/verification-matrix.md), [docs/evidence/2026-12-29-repository-audit.md](docs/evidence/2026-12-29-repository-audit.md) |
 | External GitHub Actions | NOT RUN | Workflows are present; this bootstrap did not publish or trigger remote CI |
 
 A test file, workflow, or folder existing is not a passed test. Modules enter the active green CI build only after `./mvnw -f <module>/pom.xml -B verify` succeeds.
@@ -64,14 +65,14 @@ The ranges below are the study correlation used by this companion. They are not 
 | [kafka/](kafka/) | 20–25 | Index only. Legacy L09, L10, L12 exist as local models. Reservations, notifications, private messaging, the social feed, product search, e-commerce checkout, payment orchestration, multi-tenant recruitment, and event ingestion analytics use a Kafka outbox |
 | [redis/](redis/) | 14–19 | Index only. Legacy L02, L03 exist in memory. Rate limiter uses Redis as the bucket store. Social feed uses Redis for the first page. Ride dispatch uses Redis GEO as a derived availability index |
 | [opensearch/](opensearch/) | 14–19, 56–62 | Index only. Legacy L13 is in-process. Product search uses a real OpenSearch projection |
-| [docker/](docker/) | 31–36 | Index only. NOT RUN |
-| [kubernetes/](kubernetes/) | 31–36 | Index only. NOT RUN |
+| [docker/](docker/) | 31–36 | Local Compose guide. Selected smokes recorded. Image builds NOT RUN |
+| [kubernetes/](kubernetes/) | 31–36 | URL shortener manifests. Kustomize static check PASS. kubectl dry-run FAIL. Deploy NOT RUN |
 | [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 59, 18, 33 | Implemented. Local fixture embeddings, pgvector cosine, ACL-before-rank, and hybrid RRF |
 | [artificial-intelligence/rag/](artificial-intelligence/rag/) | 60, 59, 33 | Implemented. Grounded citations, abstention, ACL-filtered pgvector retrieval, and a deterministic extractive stub |
 | [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 61, 33, 35 | Implemented. Fake planner, stdio MCP tools, and an independent approval gate |
 | [case-studies/](case-studies/) | 37–51 | URL shortener, rate limiter, appointment reservations, notification platform, job scheduler, private messaging, social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, financial ledger, multi-tenant recruitment, ride dispatch, and event ingestion analytics implemented; other cases planned |
 | [labs/](labs/) | 1–62, by lab | Legacy L01–L14 implemented |
-| [benchmarks/](benchmarks/) | — | Planned; scripts only, no throughput claims |
+| [benchmarks/](benchmarks/) | — | Scripts present. Measured runs NOT RUN. No throughput claims |
 
 See [docs/study-roadmap/](docs/study-roadmap/).
 

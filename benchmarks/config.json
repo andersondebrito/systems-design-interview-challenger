@@ -1,0 +1,15 @@
+{
+  "allowHosts": ["127.0.0.1", "localhost"],
+  "maxRps": 20,
+  "maxDurationSeconds": 15,
+  "maxConcurrency": 4,
+  "warmupSeconds": 3,
+  "cooldownSeconds": 2,
+  "ownerApprovalEnv": "BENCHMARK_OWNER_APPROVED",
+  "workloads": {
+    "url": "http://127.0.0.1:8080",
+    "ratelimiter": "http://127.0.0.1:8081",
+    "bookings": "http://127.0.0.1:8082",
+    "ingestion": "http://127.0.0.1:8095"
+  }
+}

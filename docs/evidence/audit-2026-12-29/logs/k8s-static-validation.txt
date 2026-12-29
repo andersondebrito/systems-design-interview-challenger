@@ -1,0 +1,41 @@
+=== kubectl version ===
+Client Version: v1.28.2
+Kustomize Version: v5.0.4-0.20230601165947-6ce0bf390ce3
+=== context present, cluster API unused for this check ===
+docker-desktop
+=== kustomize CLI ===
+kustomize_exit=0
+     357 /tmp/kustomize-url.yaml
+=== kubectl kustomize ===
+kubectl_kustomize_exit=0
+=== client dry-run validate=false ===
+E1229 21:14:44.810205   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.812938   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.814933   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.816495   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.818112   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.820817   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.823908   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.825026   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.826102   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.827206   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.828243   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.829439   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+E1229 21:14:44.830543   53536 memcache.go:265] couldn't get current server API group list: Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+unable to recognize "/tmp/kustomize-url.yaml": Get "https://kubernetes.docker.internal:6443/api?timeout=32s": dial tcp 127.0.0.1:6443: connect: connection refused
+dry_run_validate_false_exit=1
+=== client dry-run default ===
+The connection to the server kubernetes.docker.internal:6443 was refused - did you specify the right host or port?
+dry_run_default_exit=1

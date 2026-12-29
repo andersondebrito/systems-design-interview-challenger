@@ -1,0 +1,37 @@
+module	phase	command	exit	started	finished	surefire_tests	surefire_failures	surefire_errors	surefire_skipped	failsafe_tests	failsafe_failures	failsafe_errors	failsafe_skipped
+case-studies/url-shortener	unit	./mvnw -f case-studies/url-shortener/pom.xml -B verify	0	2026-12-29T20:51:39Z	2026-12-29T20:51:48Z	27	0	0	0	7	0	0	0
+case-studies/url-shortener	integration	./mvnw -f case-studies/url-shortener/pom.xml -B verify -Pintegration	0	2026-12-29T20:51:48Z	2026-12-29T20:52:13Z	27	0	0	0	7	0	0	0
+case-studies/distributed-rate-limiter	unit	./mvnw -f case-studies/distributed-rate-limiter/pom.xml -B verify	0	2026-12-29T20:52:13Z	2026-12-29T20:52:22Z	12	0	0	0	6	0	0	0
+case-studies/distributed-rate-limiter	integration	./mvnw -f case-studies/distributed-rate-limiter/pom.xml -B verify -Pintegration	0	2026-12-29T20:52:22Z	2026-12-29T20:52:45Z	12	0	0	0	6	0	0	0
+case-studies/appointment-reservations	unit	./mvnw -f case-studies/appointment-reservations/pom.xml -B verify	0	2026-12-29T20:52:45Z	2026-12-29T20:52:55Z	10	0	0	0	7	0	0	0
+case-studies/appointment-reservations	integration	./mvnw -f case-studies/appointment-reservations/pom.xml -B verify -Pintegration	0	2026-12-29T20:52:55Z	2026-12-29T20:53:22Z	10	0	0	0	7	0	0	0
+case-studies/notification-platform	unit	./mvnw -f case-studies/notification-platform/pom.xml -B verify	0	2026-12-29T20:53:22Z	2026-12-29T20:53:34Z	10	0	0	0	7	0	0	0
+case-studies/notification-platform	integration	./mvnw -f case-studies/notification-platform/pom.xml -B verify -Pintegration	0	2026-12-29T20:53:34Z	2026-12-29T20:54:08Z	10	0	0	0	7	0	0	0
+case-studies/distributed-job-scheduler	unit	./mvnw -f case-studies/distributed-job-scheduler/pom.xml -B verify	0	2026-12-29T20:54:08Z	2026-12-29T20:54:25Z	11	0	0	0	7	0	0	0
+case-studies/distributed-job-scheduler	integration	./mvnw -f case-studies/distributed-job-scheduler/pom.xml -B verify -Pintegration	0	2026-12-29T20:54:25Z	2026-12-29T20:54:58Z	11	0	0	0	7	0	0	0
+case-studies/private-messaging	unit	./mvnw -f case-studies/private-messaging/pom.xml -B verify	0	2026-12-29T20:54:58Z	2026-12-29T20:55:14Z	9	0	0	0	8	0	0	0
+case-studies/private-messaging	integration	./mvnw -f case-studies/private-messaging/pom.xml -B verify -Pintegration	0	2026-12-29T20:55:14Z	2026-12-29T20:55:51Z	9	0	0	0	8	0	0	0
+case-studies/social-activity-feed	unit	./mvnw -f case-studies/social-activity-feed/pom.xml -B verify	0	2026-12-29T20:55:52Z	2026-12-29T20:56:07Z	9	0	0	0	10	0	0	0
+case-studies/social-activity-feed	integration	./mvnw -f case-studies/social-activity-feed/pom.xml -B verify -Pintegration	0	2026-12-29T20:56:08Z	2026-12-29T20:56:56Z	9	0	0	0	10	0	0	0
+case-studies/product-search	unit	./mvnw -f case-studies/product-search/pom.xml -B verify	0	2026-12-29T20:56:56Z	2026-12-29T20:57:09Z	9	0	0	0	7	0	0	0
+case-studies/product-search	integration	./mvnw -f case-studies/product-search/pom.xml -B verify -Pintegration	0	2026-12-29T20:57:09Z	2026-12-29T20:58:56Z	9	0	0	0	7	0	0	0
+case-studies/video-delivery	unit	./mvnw -f case-studies/video-delivery/pom.xml -B verify	0	2026-12-29T20:58:56Z	2026-12-29T20:59:11Z	9	0	0	0	5	0	0	0
+case-studies/video-delivery	integration	./mvnw -f case-studies/video-delivery/pom.xml -B verify -Pintegration	0	2026-12-29T20:59:12Z	2026-12-29T20:59:56Z	9	0	0	0	5	0	0	0
+case-studies/ecommerce-checkout	unit	./mvnw -f case-studies/ecommerce-checkout/pom.xml -B verify	0	2026-12-29T20:59:56Z	2026-12-29T21:00:07Z	10	0	0	0	9	0	0	0
+case-studies/ecommerce-checkout	integration	./mvnw -f case-studies/ecommerce-checkout/pom.xml -B verify -Pintegration	0	2026-12-29T21:00:07Z	2026-12-29T21:00:57Z	10	0	0	0	9	0	0	0
+case-studies/payment-orchestration	unit	./mvnw -f case-studies/payment-orchestration/pom.xml -B verify	0	2026-12-29T21:00:57Z	2026-12-29T21:01:13Z	10	0	0	0	8	0	0	0
+case-studies/payment-orchestration	integration	./mvnw -f case-studies/payment-orchestration/pom.xml -B verify -Pintegration	0	2026-12-29T21:01:14Z	2026-12-29T21:01:53Z	10	0	0	0	8	0	0	0
+case-studies/financial-ledger	unit	./mvnw -f case-studies/financial-ledger/pom.xml -B verify	0	2026-12-29T21:01:53Z	2026-12-29T21:02:13Z	6	0	0	0	9	0	0	0
+case-studies/financial-ledger	integration	./mvnw -f case-studies/financial-ledger/pom.xml -B verify -Pintegration	0	2026-12-29T21:02:13Z	2026-12-29T21:02:42Z	6	0	0	0	9	0	0	0
+case-studies/multi-tenant-recruitment	unit	./mvnw -f case-studies/multi-tenant-recruitment/pom.xml -B verify	0	2026-12-29T21:02:42Z	2026-12-29T21:02:53Z	6	0	0	0	0	0	0	0
+case-studies/multi-tenant-recruitment	integration	./mvnw -f case-studies/multi-tenant-recruitment/pom.xml -B verify -Pintegration	0	2026-12-29T21:02:53Z	2026-12-29T21:03:25Z	6	0	0	0	9	0	0	0
+case-studies/ride-dispatch	unit	./mvnw -f case-studies/ride-dispatch/pom.xml -B verify	0	2026-12-29T21:03:25Z	2026-12-29T21:03:36Z	10	0	0	0	6	0	0	0
+case-studies/ride-dispatch	integration	./mvnw -f case-studies/ride-dispatch/pom.xml -B verify -Pintegration	0	2026-12-29T21:03:36Z	2026-12-29T21:04:06Z	10	0	0	0	6	0	0	0
+case-studies/event-ingestion-analytics	unit	./mvnw -f case-studies/event-ingestion-analytics/pom.xml -B verify	0	2026-12-29T21:04:07Z	2026-12-29T21:04:18Z	11	0	0	0	11	0	0	0
+case-studies/event-ingestion-analytics	integration	./mvnw -f case-studies/event-ingestion-analytics/pom.xml -B verify -Pintegration	0	2026-12-29T21:04:18Z	2026-12-29T21:04:51Z	11	0	0	0	11	0	0	0
+artificial-intelligence/vector-databases	unit	./mvnw -f artificial-intelligence/vector-databases/pom.xml -B verify	0	2026-12-29T21:04:51Z	2026-12-29T21:05:00Z	9	0	0	0	8	0	0	0
+artificial-intelligence/vector-databases	integration	./mvnw -f artificial-intelligence/vector-databases/pom.xml -B verify -Pintegration	0	2026-12-29T21:05:00Z	2026-12-29T21:05:24Z	9	0	0	0	8	0	0	0
+artificial-intelligence/rag	unit	./mvnw -f artificial-intelligence/rag/pom.xml -B verify	0	2026-12-29T21:05:24Z	2026-12-29T21:05:35Z	11	0	0	0	9	0	0	0
+artificial-intelligence/rag	integration	./mvnw -f artificial-intelligence/rag/pom.xml -B verify -Pintegration	0	2026-12-29T21:05:35Z	2026-12-29T21:06:50Z	11	0	0	0	9	0	0	0
+artificial-intelligence/mcp	unit	./mvnw -f artificial-intelligence/mcp/pom.xml -B verify	0	2026-12-29T21:06:50Z	2026-12-29T21:07:04Z	15	0	0	0	6	0	0	0
+artificial-intelligence/mcp	integration	./mvnw -f artificial-intelligence/mcp/pom.xml -B verify -Pintegration	0	2026-12-29T21:07:04Z	2026-12-29T21:07:44Z	15	0	0	0	6	0	0	0

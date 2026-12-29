@@ -1,39 +1,28 @@
 # Kubernetes
 
-Índice de estudo dos capítulos 31–36. Status: **planejado** como módulo canônico. O código executável existente é ligado abaixo e não é copiado para esta pasta.
+Manifestos de exemplo locais para o encurtador de URL. Capítulos 31–36. Isto não é uma implantação de produção.
 
 English: [README.md](README.md)
 
-Somente laboratórios em cluster local. Nenhum serviço é exposto publicamente. Nenhum laboratório Kubernetes foi executado neste repositório.
+O exemplo está em [url-shortener/](url-shortener/). Usa Namespace, Services ClusterIP, probes, requests e limits, ConfigMap, referências de Secret com valores vazios, NetworkPolicies e um HPA opcional. Não há Ingress nem LoadBalancer público.
 
-## Pré-requisito
+Dentro do Pod o ConfigMap define `APP_BIND_ADDRESS=0.0.0.0` porque o tráfego ClusterIP não chega em loopback. A restrição fica na NetworkPolicy.
 
-Docker e endpoints de saúde do Spring Boot.
+## Validação estática
 
-## Checklist de conceitos
+```bash
+kubectl kustomize kubernetes/url-shortener/overlays/local
+kubectl apply --dry-run=client -k kubernetes/url-shortener/overlays/local
+```
 
-- Use probe de startup para boot lento, probe de readiness para receber tráfego e probe de liveness para reiniciar um processo travado.
-- Não aponte liveness para uma dependência que pode falhar enquanto o processo ainda está saudável.
-- Defina requests e limits de recurso.
-- Execute como non-root e remova capabilities.
-- Mantenha secrets fora do manifesto.
+Em 2026-12-29 o `kustomize build` passou. O `kubectl apply --dry-run=client` falhou porque a API local recusou a conexão. Isso não é um deploy.
 
-## Laboratórios e projetos
+## Implantação só com autorização separada
 
-- Laboratórios: Nenhum laboratório Kubernetes foi executado. Status: NOT RUN.
-- Projetos: Manifestos planejados em `kubernetes/` depois que existir um drill em cluster local. Nenhum subdiretório existe ainda. O manifesto de exemplo em quarentena não é um deploy.
+Não aplique estes manifestos sem autorização explícita para um cluster local efêmero kind ou minikube. Nunca use ingress público nem um kubecontext de produção. A auditoria de 2026-12-29 encontrou o contexto `docker-desktop` e **não** implantou.
 
-## Exercício independente
+## Status
 
-Uma aplicação precisa de 40 segundos para aquecer um cache. Uma probe de liveness começa após 5 segundos e falha no aquecimento, então o container reinicia para sempre. Reescreva o plano de probes com startup, readiness e liveness, e diga qual probe deve falhar se o banco estiver fora mas o processo ainda puder responder health.
-
-## Trade-off ou cenário de erro
-
-Uma probe de liveness que consulta o banco reinicia pods saudáveis durante uma queda do banco. Readiness pode tirar tráfego sem matar o processo.
-
-## Fontes
-
-- [Probes de liveness, readiness e startup no Kubernetes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) — verificado em 2026-12-28. Falha de readiness tira o Pod do tráfego do Service. Falha de liveness reinicia o container.
-- [Endpoints do Actuator do Spring Boot](https://docs.spring.io/spring-boot/reference/actuator/endpoints.html) — verificado em 2026-12-28.
-
-Roteiro: [docs/study-roadmap/](../docs/study-roadmap/README.pt-BR.md)
+- Manifestos: presentes
+- Deploy em cluster: **NOT RUN**
+- Build da imagem: **NOT RUN**

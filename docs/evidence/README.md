@@ -73,3 +73,12 @@ Exact Surefire/Failsafe totals:
 | 2026-12-28 | GitHub Actions artifact names | Local sanitizer PASS; actionlint PASS; external CI NOT RUN | [2026-12-28-ci-artifact-names.md](2026-12-28-ci-artifact-names.md) |
 | 2026-12-29 | Video delivery | Unit PASS 9; integration PASS 5; external CI NOT RUN; Java 25 NOT RUN; FFmpeg NOT RUN | [2026-12-29-video-delivery.md](2026-12-29-video-delivery.md) |
 | 2026-12-29 | E-commerce checkout | Unit PASS 10; integration PASS 8; external CI NOT RUN; Java 25 NOT RUN | [2026-12-29-ecommerce-checkout.md](2026-12-29-ecommerce-checkout.md) |
+| 2026-12-29 | Payment orchestration | See module evidence; this index row was missing before the audit | [2026-12-29-payment-orchestration.md](2026-12-29-payment-orchestration.md) |
+| 2026-12-29 | Financial ledger | See module evidence; this index row was missing before the audit | [2026-12-29-financial-ledger.md](2026-12-29-financial-ledger.md) |
+| 2026-12-29 | Multi-tenant recruitment | See module evidence; this index row was missing before the audit | [2026-12-29-multi-tenant-recruitment.md](2026-12-29-multi-tenant-recruitment.md) |
+| 2026-12-29 | Ride dispatch | See module evidence; this index row was missing before the audit | [2026-12-29-ride-dispatch.md](2026-12-29-ride-dispatch.md) |
+| 2026-12-29 | Event ingestion analytics | See module evidence; this index row was missing before the audit | [2026-12-29-event-ingestion-analytics.md](2026-12-29-event-ingestion-analytics.md) |
+| 2026-12-29 | Vector databases | See module evidence; this index row was missing before the audit | [2026-12-29-vector-databases.md](2026-12-29-vector-databases.md) |
+| 2026-12-29 | RAG | See module evidence; this index row was missing before the audit | [2026-12-29-rag.md](2026-12-29-rag.md) |
+| 2026-12-29 | MCP agent | See module evidence; this index row was missing before the audit | [2026-12-29-mcp.md](2026-12-29-mcp.md) |
+| 2026-12-29 | Repository audit | Unit and integration PASS for 18 modules; scanners, image builds, benchmarks, k8s deploy, external CI NOT RUN or FAIL | [verification-matrix.md](verification-matrix.md), [2026-12-29-repository-audit.md](2026-12-29-repository-audit.md) |

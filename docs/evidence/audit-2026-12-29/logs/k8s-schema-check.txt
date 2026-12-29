@@ -1,0 +1,6 @@
+PyYAML absent; using a minimal document split
+documents 13
+kinds ['Namespace', 'ConfigMap', 'Secret', 'Service', 'Service', 'Service', 'Deployment', 'Deployment', 'Deployment', 'HorizontalPodAutoscaler', 'NetworkPolicy', 'NetworkPolicy', 'NetworkPolicy']
+problems none
+secret_keys_present
+ingress_present False

@@ -1,39 +1,54 @@
 # Kubernetes
 
-Study index for chapters 31–36. Status: **planned** as a canonical module. Existing runnable code is linked below and is not copied into this folder.
+Local example manifests for the URL shortener. Chapters 31–36. This is not a production deployment.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 
-Local cluster labs only. No service is exposed publicly. No Kubernetes lab has been run in this repository.
+The example lives under [url-shortener/](url-shortener/). It uses a Namespace, ClusterIP Services, probes, resource requests and limits, a ConfigMap, Secret references with empty values, NetworkPolicies, and an optional HPA. There is no Ingress and no public LoadBalancer.
 
-## Prerequisite
+## Why the Pod bind address is not loopback
 
-Docker and Spring Boot health endpoints.
+The Java process still defaults to `127.0.0.1` on a laptop. Inside a Pod, ClusterIP traffic does not arrive on loopback, so the ConfigMap sets `APP_BIND_ADDRESS=0.0.0.0`. NetworkPolicy is the restriction. Do not add Ingress.
 
-## Concept checklist
+## Static validation
 
-- Use a startup probe for slow boots, a readiness probe to take traffic, and a liveness probe to restart a stuck process.
-- Do not point liveness at a dependency that can fail while the process is still healthy.
-- Set resource requests and limits.
-- Run as non-root and drop capabilities.
-- Keep secrets out of the manifest.
+```bash
+kustomize build kubernetes/url-shortener/overlays/local
+kubectl apply --dry-run=client -k kubernetes/url-shortener/overlays/local
+```
 
-## Labs and projects
+On 2026-12-29, `kustomize build` succeeded and a local schema check found 13 documents, ClusterIP services, empty Secret values, and no Ingress. `kubectl apply --dry-run=client` **FAIL**ed because the `docker-desktop` API at `127.0.0.1:6443` refused the connection. That dry-run is **NOT RUN** as a successful validation. None of this proves a cluster deploy.
 
-- Labs: No Kubernetes lab has been executed. Status: NOT RUN.
-- Projects: Planned manifests under `kubernetes/` after a local cluster drill exists. No subdirectory exists yet. The quarantined example manifest is not a deployment.
+## Deploy only with separate authorization
 
-## Independent exercise
+Do not apply these manifests unless the owner separately authorizes an ephemeral local kind or minikube cluster. Never use a public ingress or a production kubecontext. The 2026-12-29 audit found kubecontext `docker-desktop` and did **not** deploy.
 
-An app needs 40 seconds to warm a cache. A liveness probe starts after 5 seconds and fails during warmup, so the container restarts forever. Rewrite the probe plan with startup, readiness, and liveness, and say which probe should fail if the database is down but the process can still answer health.
+HPA needs metrics-server. NetworkPolicy needs a CNI that enforces it.
 
-## Trade-off or error scenario
+The application image `url-shortener:local` was **NOT RUN** in this audit. Build it first if a later authorized drill happens:
 
-A liveness probe that checks the database restarts healthy pods during a database outage. Readiness can shed traffic without killing the process.
+```bash
+./mvnw -f case-studies/url-shortener/pom.xml -B package
+docker build -t url-shortener:local case-studies/url-shortener
+```
 
-## Sources
+Fill `secret.example.yaml` locally. Do not commit real values. The committed Secret data fields are empty.
 
-- [Kubernetes liveness, readiness, and startup probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) — verified 2026-12-28. Readiness failure removes the Pod from Service traffic. Liveness failure restarts the container.
-- [Spring Boot actuator endpoints](https://docs.spring.io/spring-boot/reference/actuator/endpoints.html) — verified 2026-12-28.
+## Failure and cleanup
 
-Roadmap: [docs/study-roadmap/](../docs/study-roadmap/README.md)
+If a later authorized apply fails:
+
+```bash
+kubectl -n url-shortener get pods,svc,networkpolicy
+kubectl -n url-shortener describe pod -l app=url-shortener
+kubectl delete namespace url-shortener
+```
+
+Liveness points at process liveness, not PostgreSQL. Readiness includes the database. Redis can fail while redirects still fall back to PostgreSQL.
+
+## Status
+
+- Manifests: present
+- Static validation: recorded in [docs/evidence/verification-matrix.md](../docs/evidence/verification-matrix.md)
+- Cluster deploy: **NOT RUN**
+- Image build: **NOT RUN**

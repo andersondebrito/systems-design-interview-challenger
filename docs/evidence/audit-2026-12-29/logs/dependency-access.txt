@@ -1,0 +1,27 @@
+=== maven central HEAD ===
+HTTP/2 200 
+date: Tue, 29 Dec 2026 20:51:39 GMT
+content-type: text/xml
+content-length: 142085
+cf-ray: a71baf1be9a14891-LIS
+cf-cache-status: HIT
+accept-ranges: bytes
+age: 1055347
+etag: "9b2ce703a54d70dee46fbcdbb337fff8"
+last-modified: Thu, 17 Dec 2026 14:36:59 GMT
+x-checksum-md5: 9b2ce703a54d70dee46fbcdbb337fff8
+x-checksum-sha1: 3c0eebe47f4008e596f2f8e4dd4c8674bd9577bf
+set-cookie: REDACTED
+server: cloudflare
+alt-svc: h3=":443"; ma=86400
+=== docker hub ping ===
+HTTP/2 200 
+date: Tue, 29 Dec 2026 20:51:39 GMT
+content-type: text/html; charset=utf-8
+set-cookie: REDACTED
+set-cookie: REDACTED
+x-ratelimit-limit: 180
+x-ratelimit-reset: 1798577559
+x-ratelimit-remaining: 180
+x-ratelimit-ip: REDACTED
+x-frame-options: deny

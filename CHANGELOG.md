@@ -36,6 +36,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Added the vector databases module with PostgreSQL pgvector, a deterministic local embedding fixture, ACL-filtered exact and hybrid retrieval, OpenAPI, and Testcontainers integration tests.
 - Added the RAG module with a synthetic knowledge base, pgvector retrieval, grounded citations, abstention, a deterministic extractive stub, OpenAPI, and Testcontainers integration tests.
 - Added the MCP agent module with a fake deterministic planner, official stdio MCP tools, an independent approval gate, OpenAPI, and Testcontainers integration tests.
+- Added a local Docker guide, URL shortener Kubernetes example manifests, conservative benchmark scripts, and `docs/evidence/verification-matrix.md` from the 2026-12-29 repository audit. Image builds, cluster deploy, measured benchmarks, scanners, and external CI remain NOT RUN or FAIL as recorded.
 
 ### Fixed
 

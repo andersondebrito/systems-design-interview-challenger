@@ -1,0 +1,23 @@
+=== RATE LIMITER SMOKE ===
+health=UP
+bind=127.0.0.1:8181
+unauth=401
+admit={"allowed":true,"remaining":4,"retryAfterSeconds":0,"limit":5,"policy":"demo","outcome":"allow"} http=200
+openapi=['/api/v1/admissions', '/api/v1/low-risk', '/api/v1/sample']
+
+{"detail":"Rate limiter dependency unavailable","status":503,"title":"Service Unavailable","correlationId":"9f3700ba-ac96-42ae-90a9-973d441b5282"}
+HTTP/1.1 200 
+X-Correlation-Id: 8f5f0a6a-9042-481c-a92b-2eac0fb5b9d1
+RateLimit-Limit: 20
+RateLimit-Remaining: 20
+RateLimit-Policy: low-risk
+X-RateLimit-Fallback: fail-open
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+
+{"status":"DOWN"}
+
