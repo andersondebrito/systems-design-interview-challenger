@@ -1,0 +1,82 @@
+server:
+  address: ${APP_BIND_ADDRESS:127.0.0.1}
+  port: ${APP_PORT:8090}
+  tomcat:
+    threads:
+      max: 50
+      min-spare: 2
+    max-connections: 100
+    accept-count: 50
+    max-http-form-post-size: 8KB
+    max-swallow-size: 8KB
+
+spring:
+  application:
+    name: ecommerce-checkout
+  mvc:
+    problemdetails:
+      enabled: true
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:127.0.0.1}:${POSTGRES_PORT:5432}/${POSTGRES_DB:ecommerce_checkout}
+    username: ${POSTGRES_USER:checkout}
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 1
+      connection-timeout: 2000
+      validation-timeout: 1000
+  flyway:
+    enabled: true
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:127.0.0.1:9092}
+    producer:
+      acks: all
+      retries: 3
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+    consumer:
+      group-id: ${app.kafka.group}
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+    listener:
+      ack-mode: record
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+      group:
+        readiness:
+          include: readinessState,db
+        liveness:
+          include: livenessState
+
+app:
+  payment-timeout: 5s
+  kafka:
+    topic: checkout.events
+    group: checkout-saga
+  workers:
+    enabled: true
+    batch-size: 20
+  clients:
+    - username: ${CHECKOUT_BUYER_A:buyer-a}
+      password: ${CHECKOUT_BUYER_A_PASSWORD:}
+      role: BUYER
+    - username: ${CHECKOUT_BUYER_B:buyer-b}
+      password: ${CHECKOUT_BUYER_B_PASSWORD:}
+      role: BUYER
+    - username: ${CHECKOUT_OPERATOR:operator}
+      password: ${CHECKOUT_OPERATOR_PASSWORD:}
+      role: OPERATOR
+
+logging:
+  pattern:
+    level: "%5p [correlation=%X{correlationId}]"

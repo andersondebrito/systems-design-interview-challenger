@@ -42,6 +42,7 @@
     <module>case-studies/social-activity-feed</module>
     <module>case-studies/product-search</module>
     <module>case-studies/video-delivery</module>
+    <module>case-studies/ecommerce-checkout</module>
   </modules>
 
   <dependencyManagement>

@@ -1,0 +1,24 @@
+app:
+  payment-timeout: 5s
+  kafka:
+    topic: checkout.events
+    group: checkout-saga-test
+  workers:
+    enabled: false
+    batch-size: 20
+  clients:
+    - username: buyer-a
+      password: test-buyer-a-password
+      role: BUYER
+    - username: buyer-b
+      password: test-buyer-b-password
+      role: BUYER
+    - username: operator
+      password: test-operator-password
+      role: OPERATOR
+
+spring:
+  datasource:
+    password: unused-until-testcontainers
+  kafka:
+    bootstrap-servers: unused-until-testcontainers:9092

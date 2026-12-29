@@ -72,3 +72,4 @@ Exact Surefire/Failsafe totals:
 | 2026-12-28 | Product search | Unit PASS 9; integration PASS 7; external CI NOT RUN; Java 25 NOT RUN | [2026-12-28-product-search.md](2026-12-28-product-search.md) |
 | 2026-12-28 | GitHub Actions artifact names | Local sanitizer PASS; actionlint PASS; external CI NOT RUN | [2026-12-28-ci-artifact-names.md](2026-12-28-ci-artifact-names.md) |
 | 2026-12-29 | Video delivery | Unit PASS 9; integration PASS 5; external CI NOT RUN; Java 25 NOT RUN; FFmpeg NOT RUN | [2026-12-29-video-delivery.md](2026-12-29-video-delivery.md) |
+| 2026-12-29 | E-commerce checkout | Unit PASS 10; integration PASS 8; external CI NOT RUN; Java 25 NOT RUN | [2026-12-29-ecommerce-checkout.md](2026-12-29-ecommerce-checkout.md) |
