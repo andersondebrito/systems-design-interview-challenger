@@ -1,0 +1,26 @@
+app:
+  webhook-secret: test-webhook-secret
+  webhook-tolerance: 5m
+  reconcile-budget: 3
+  kafka:
+    topic: payment.events
+    group: payment-projection-test
+  workers:
+    enabled: false
+    batch-size: 20
+  clients:
+    - username: merchant-a
+      password: test-merchant-a-password
+      role: MERCHANT
+    - username: merchant-b
+      password: test-merchant-b-password
+      role: MERCHANT
+    - username: reviewer
+      password: test-reviewer-password
+      role: REVIEWER
+
+spring:
+  datasource:
+    password: unused-until-testcontainers
+  kafka:
+    bootstrap-servers: unused-until-testcontainers:9092

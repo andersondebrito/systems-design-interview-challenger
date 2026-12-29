@@ -15,6 +15,7 @@ unit_modules:
   - case-studies/product-search
   - case-studies/video-delivery
   - case-studies/ecommerce-checkout
+  - case-studies/payment-orchestration
 
 java25_modules: []
 
@@ -29,3 +30,4 @@ integration_modules:
   - case-studies/product-search
   - case-studies/video-delivery
   - case-studies/ecommerce-checkout
+  - case-studies/payment-orchestration

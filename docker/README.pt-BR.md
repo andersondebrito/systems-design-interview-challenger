@@ -21,7 +21,7 @@ Setup de Java e Spring Boot do README raiz.
 ## Laboratórios e projetos
 
 - Laboratórios: Nenhum laboratório Docker foi executado ainda. O Compose da receita em quarentena está documentado em [labs/legacy/examples/spring-recipe/QUARANTINE.md](../labs/legacy/examples/spring-recipe/QUARANTINE.md) e não deve ser iniciado como setup do repositório.
-- Projetos: Os nomes de imagem pinados estão em [docs/adrs/0001-toolchain.md](../docs/adrs/0001-toolchain.md). A entrega de vídeo publica PostgreSQL e Silo em loopback e inclui um Dockerfile sem root: [case-studies/video-delivery](../case-studies/video-delivery/README.pt-BR.md). O checkout de e-commerce publica PostgreSQL e Kafka em loopback: [case-studies/ecommerce-checkout](../case-studies/ecommerce-checkout/README.pt-BR.md). O build da imagem Docker ficou NOT RUN.
+- Projetos: Os nomes de imagem pinados estão em [docs/adrs/0001-toolchain.md](../docs/adrs/0001-toolchain.md). A entrega de vídeo publica PostgreSQL e Silo em loopback e inclui um Dockerfile sem root: [case-studies/video-delivery](../case-studies/video-delivery/README.pt-BR.md). O checkout de e-commerce publica PostgreSQL e Kafka em loopback: [case-studies/ecommerce-checkout](../case-studies/ecommerce-checkout/README.pt-BR.md). A orquestração de pagamentos publica PostgreSQL e Kafka em loopback: [case-studies/payment-orchestration](../case-studies/payment-orchestration/README.pt-BR.md). O build da imagem Docker ficou NOT RUN.
 
 ## Exercício independente
 

@@ -43,6 +43,7 @@
     <module>case-studies/product-search</module>
     <module>case-studies/video-delivery</module>
     <module>case-studies/ecommerce-checkout</module>
+    <module>case-studies/payment-orchestration</module>
   </modules>
 
   <dependencyManagement>

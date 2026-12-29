@@ -31,10 +31,11 @@ O livro explica o raciocínio de entrevista. Este repositório guarda exemplos e
 | Busca de produtos | Unidade e integração locais PASS em 2026-12-28 | [case-studies/product-search](case-studies/product-search/README.pt-BR.md), [docs/evidence/2026-12-28-product-search.md](docs/evidence/2026-12-28-product-search.md) |
 | Entrega de vídeo | Unidade e integração locais PASS em 2026-12-29 | [case-studies/video-delivery](case-studies/video-delivery/README.pt-BR.md), [docs/evidence/2026-12-29-video-delivery.md](docs/evidence/2026-12-29-video-delivery.md) |
 | Checkout de e-commerce | Unidade e integração locais PASS em 2026-12-29 | [case-studies/ecommerce-checkout](case-studies/ecommerce-checkout/README.pt-BR.md), [docs/evidence/2026-12-29-ecommerce-checkout.md](docs/evidence/2026-12-29-ecommerce-checkout.md) |
+| Orquestração de pagamentos | Unidade e integração locais PASS em 2026-12-29 | [case-studies/payment-orchestration](case-studies/payment-orchestration/README.pt-BR.md), [docs/evidence/2026-12-29-payment-orchestration.md](docs/evidence/2026-12-29-payment-orchestration.md) |
 | Laboratórios legados L01–L14 | Script local aprovado em 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). O log histórico é separado. CI externo NOT RUN |
 | Receita Spring em quarentena | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
-| Testes unitários de módulos de aplicação | Encurtador de URL PASS; limitador de taxa PASS; reservas PASS; notificações PASS; agendador de jobs PASS; mensagens privadas PASS; feed de atividade social PASS; busca de produtos PASS; entrega de vídeo PASS; checkout de e-commerce PASS | Os demais módulos de aplicação não estão implementados |
-| Testes de integração (`-Pintegration`, Testcontainers) | Encurtador de URL PASS, 7 testes; limitador de taxa PASS, 6 testes; reservas PASS, 7 testes; notificações PASS, 7 testes; agendador de jobs PASS, 7 testes; mensagens privadas PASS, 8 testes; feed de atividade social PASS, 10 testes; busca de produtos PASS, 7 testes; entrega de vídeo PASS, 5 testes; checkout de e-commerce PASS, 8 testes | Demais módulos NOT RUN |
+| Testes unitários de módulos de aplicação | Encurtador de URL PASS; limitador de taxa PASS; reservas PASS; notificações PASS; agendador de jobs PASS; mensagens privadas PASS; feed de atividade social PASS; busca de produtos PASS; entrega de vídeo PASS; checkout de e-commerce PASS; orquestração de pagamentos PASS | Os demais módulos de aplicação não estão implementados |
+| Testes de integração (`-Pintegration`, Testcontainers) | Encurtador de URL PASS, 7 testes; limitador de taxa PASS, 6 testes; reservas PASS, 7 testes; notificações PASS, 7 testes; agendador de jobs PASS, 7 testes; mensagens privadas PASS, 8 testes; feed de atividade social PASS, 10 testes; busca de produtos PASS, 7 testes; entrega de vídeo PASS, 5 testes; checkout de e-commerce PASS, 8 testes; orquestração de pagamentos PASS, 8 testes | Demais módulos NOT RUN |
 | Compatibilidade Java 25 para módulos | NOT RUN | O agregador raiz aceita o perfil `java25-compat` localmente |
 | GitHub Actions externos | NOT RUN | Os workflows existem; este bootstrap não publicou nem disparou CI remoto |
 
@@ -49,11 +50,11 @@ Os intervalos abaixo são a correlação de estudo deste companheiro. Eles não 
 | [fundamentals/](fundamentals/) | 1–7 | Somente índice. L01 legado existe. Os estudos de caso de reservas e mensagens privadas estão ligados |
 | [distributed-systems/](distributed-systems/) | 8–13 | Somente índice. L04, L05 e L08 legados existem. Os estudos de caso do limitador, do agendador e do feed social estão ligados |
 | [design-patterns/](design-patterns/) | 56–62 | Somente índice |
-| [java/](java/) | 26–30 | Somente índice. L07 e L08 legados existem. Os testes de concorrência do agendador, de mensagens privadas, do feed social, da busca de produtos, da entrega de vídeo e do checkout de e-commerce estão ligados |
-| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Somente índice. Os estudos de caso de reservas, notificações, agendador, mensagens privadas, feed social, busca de produtos, entrega de vídeo e checkout de e-commerce estão ligados |
-| [databases/](databases/) | 14–19 | Somente índice. L09–L11 legados existem em SQLite. As leituras keyset de mensagens privadas e do feed social estão ligadas. As restrições do catálogo da busca de produtos, os metadados da entrega de vídeo e os schemas do checkout estão ligados |
+| [java/](java/) | 26–30 | Somente índice. L07 e L08 legados existem. Os testes de concorrência do agendador, de mensagens privadas, do feed social, da busca de produtos, da entrega de vídeo, do checkout de e-commerce e da orquestração de pagamentos estão ligados |
+| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Somente índice. Os estudos de caso de reservas, notificações, agendador, mensagens privadas, feed social, busca de produtos, entrega de vídeo, checkout de e-commerce e orquestração de pagamentos estão ligados |
+| [databases/](databases/) | 14–19 | Somente índice. L09–L11 legados existem em SQLite. As leituras keyset de mensagens privadas e do feed social estão ligadas. As restrições do catálogo da busca de produtos, os metadados da entrega de vídeo, os schemas do checkout e os schemas de pagamento estão ligados |
 | [microservices/](microservices/) | 8–13, 31–36 | Somente índice |
-| [kafka/](kafka/) | 20–25 | Somente índice. L09, L10 e L12 legados existem como modelos locais. Reservas, notificações, mensagens privadas, o feed social, a busca de produtos e o checkout de e-commerce usam outbox Kafka |
+| [kafka/](kafka/) | 20–25 | Somente índice. L09, L10 e L12 legados existem como modelos locais. Reservas, notificações, mensagens privadas, o feed social, a busca de produtos, o checkout de e-commerce e a orquestração de pagamentos usam outbox Kafka |
 | [redis/](redis/) | 14–19 | Somente índice. L02 e L03 legados existem em memória. O limitador usa Redis como armazenamento do bucket. O feed social usa Redis na primeira página |
 | [opensearch/](opensearch/) | 14–19, 56–62 | Somente índice. L13 legado é em processo. A busca de produtos usa uma projeção OpenSearch real |
 | [docker/](docker/) | 31–36 | Somente índice. NOT RUN |
@@ -61,7 +62,7 @@ Os intervalos abaixo são a correlação de estudo deste companheiro. Eles não 
 | [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 56–62 | Planejado |
 | [artificial-intelligence/rag/](artificial-intelligence/rag/) | 56–62 | Planejado |
 | [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 56–62 | Planejado |
-| [case-studies/](case-studies/) | 37–51 | Encurtador de URL, limitador de taxa, reservas de horário, plataforma de notificações, agendador de jobs, mensagens privadas, feed de atividade social, busca de produtos, entrega de vídeo e checkout de e-commerce implementados; demais casos planejados |
+| [case-studies/](case-studies/) | 37–51 | Encurtador de URL, limitador de taxa, reservas de horário, plataforma de notificações, agendador de jobs, mensagens privadas, feed de atividade social, busca de produtos, entrega de vídeo, checkout de e-commerce e orquestração de pagamentos implementados; demais casos planejados |
 | [labs/](labs/) | 1–62, por laboratório | L01–L14 legados implementados |
 | [benchmarks/](benchmarks/) | — | Planejado; somente scripts, sem afirmações de throughput |
 

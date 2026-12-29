@@ -14,6 +14,7 @@ Each case study lives only in its canonical folder under `case-studies/`.
 | [product-search](product-search/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-28-product-search.md](../docs/evidence/2026-12-28-product-search.md) |
 | [video-delivery](video-delivery/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-video-delivery.md](../docs/evidence/2026-12-29-video-delivery.md) |
 | [ecommerce-checkout](ecommerce-checkout/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-ecommerce-checkout.md](../docs/evidence/2026-12-29-ecommerce-checkout.md) |
+| [payment-orchestration](payment-orchestration/README.md) | Implemented. Local unit and integration verification recorded in [docs/evidence/2026-12-29-payment-orchestration.md](../docs/evidence/2026-12-29-payment-orchestration.md) |
 
 Other case-study modules remain planned. Their directories do not exist yet.
 
