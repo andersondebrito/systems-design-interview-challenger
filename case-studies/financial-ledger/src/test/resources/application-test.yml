@@ -1,0 +1,15 @@
+app:
+  clients:
+    - username: owner-a
+      password: test-owner-a-password
+      role: OWNER
+    - username: owner-b
+      password: test-owner-b-password
+      role: OWNER
+    - username: auditor
+      password: test-auditor-password
+      role: AUDITOR
+
+spring:
+  datasource:
+    password: unused-until-testcontainers

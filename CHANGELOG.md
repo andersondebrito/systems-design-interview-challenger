@@ -10,7 +10,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 
 - Repository folder contract and bilingual index READMEs.
 - Maven Wrapper 3.4.0 with Apache Maven 3.10.3.
-- Root POM with Spring Boot 4.2.1 dependency management. The URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, private messaging, the social activity feed, product search, video delivery, and e-commerce checkout are registered child modules.
+- Root POM with Spring Boot 4.2.1 dependency management. The URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, private messaging, the social activity feed, product search, video delivery, e-commerce checkout, payment orchestration, and the financial ledger are registered child modules.
 - Engineering contract in `AGENTS.md`.
 - CI workflow definitions for root verification, optional Java 25 compatibility, and integration tests.
 - Evidence template and bootstrap evidence for 2026-12-28.
@@ -28,6 +28,8 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Added the product search case study with a PostgreSQL catalog, Kafka outbox, OpenSearch projection, OpenAPI, and Testcontainers integration tests.
 - Added the video delivery case study with PostgreSQL metadata, a private S3-compatible store, signed upload and playback URLs, a simulated transcoder, OpenAPI, and Testcontainers integration tests.
 - Added the e-commerce checkout case study with an orchestrated saga, isolated inventory and fake payment schemas, a Kafka outbox and inbox, OpenAPI, and Testcontainers integration tests.
+- Added the payment orchestration case study with a fake provider, signed webhooks, a Kafka outbox and inbox, OpenAPI, and Testcontainers integration tests.
+- Added the financial ledger case study with immutable double-entry journals, PostgreSQL constraints, keyset account history, OpenAPI, and Testcontainers integration tests.
 
 ### Fixed
 
@@ -45,6 +47,8 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Product search: local unit PASS, 9 tests; local integration PASS, 7 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Video delivery: local unit PASS, 9 tests; local integration PASS, 5 tests. External CI NOT RUN. Java 25 module check NOT RUN. Actual FFmpeg NOT RUN.
 - E-commerce checkout: local unit PASS, 10 tests; local integration PASS, 8 tests. External CI NOT RUN. Java 25 module check NOT RUN.
+- Payment orchestration: local unit PASS, 10 tests; local integration PASS, 8 tests. External CI NOT RUN. Java 25 module check NOT RUN.
+- Financial ledger: local unit PASS, 6 tests; local integration PASS, 9 tests. External CI NOT RUN. Java 25 module check NOT RUN.
 - Other application modules: planned, NOT RUN.
 - Legacy local models: local PASS on 2026-12-28, 17 Java / 8 SQLite / 6 Python. External CI NOT RUN.
 - Spring recipe: NOT RUN.

@@ -16,6 +16,7 @@ unit_modules:
   - case-studies/video-delivery
   - case-studies/ecommerce-checkout
   - case-studies/payment-orchestration
+  - case-studies/financial-ledger
 
 java25_modules: []
 
@@ -31,3 +32,4 @@ integration_modules:
   - case-studies/video-delivery
   - case-studies/ecommerce-checkout
   - case-studies/payment-orchestration
+  - case-studies/financial-ledger

@@ -1,6 +1,6 @@
 # Diagramas
 
-Diagramas compartilhados do roteiro de estudo. Diagramas de arquitetura e sequência ficam junto do módulo que os possui. Os estudos de caso implementados incluem mensagens privadas em `case-studies/private-messaging/`, o feed de atividade social em `case-studies/social-activity-feed/`, a busca de produtos em `case-studies/product-search/` a entrega de vídeo em `case-studies/video-delivery/`, o checkout de e-commerce em `case-studies/ecommerce-checkout/` e a orquestração de pagamentos em `case-studies/payment-orchestration/`.
+Diagramas compartilhados do roteiro de estudo. Diagramas de arquitetura e sequência ficam junto do módulo que os possui. Os estudos de caso implementados incluem mensagens privadas em `case-studies/private-messaging/`, o feed de atividade social em `case-studies/social-activity-feed/`, a busca de produtos em `case-studies/product-search/`, a entrega de vídeo em `case-studies/video-delivery/`, o checkout de e-commerce em `case-studies/ecommerce-checkout/`, a orquestração de pagamentos em `case-studies/payment-orchestration/` e o livro-razão financeiro em `case-studies/financial-ledger/`.
 
 English: [README.md](README.md)
 

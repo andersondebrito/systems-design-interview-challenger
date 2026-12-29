@@ -1,0 +1,61 @@
+server:
+  address: ${APP_BIND_ADDRESS:127.0.0.1}
+  port: ${APP_PORT:8092}
+  tomcat:
+    threads:
+      max: 50
+      min-spare: 2
+    max-connections: 100
+    accept-count: 50
+    max-http-form-post-size: 8KB
+    max-swallow-size: 8KB
+
+spring:
+  application:
+    name: financial-ledger
+  mvc:
+    problemdetails:
+      enabled: true
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:127.0.0.1}:${POSTGRES_PORT:5432}/${POSTGRES_DB:financial_ledger}
+    username: ${POSTGRES_USER:ledger}
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 1
+      connection-timeout: 2000
+      validation-timeout: 1000
+  flyway:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+      group:
+        readiness:
+          include: readinessState,db
+        liveness:
+          include: livenessState
+
+app:
+  clients:
+    - username: ${LEDGER_OWNER_A:owner-a}
+      password: ${LEDGER_OWNER_A_PASSWORD:}
+      role: OWNER
+    - username: ${LEDGER_OWNER_B:owner-b}
+      password: ${LEDGER_OWNER_B_PASSWORD:}
+      role: OWNER
+    - username: ${LEDGER_AUDITOR:auditor}
+      password: ${LEDGER_AUDITOR_PASSWORD:}
+      role: AUDITOR
+
+logging:
+  pattern:
+    level: "%5p [correlation=%X{correlationId}]"

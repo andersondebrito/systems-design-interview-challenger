@@ -44,6 +44,7 @@
     <module>case-studies/video-delivery</module>
     <module>case-studies/ecommerce-checkout</module>
     <module>case-studies/payment-orchestration</module>
+    <module>case-studies/financial-ledger</module>
   </modules>
 
   <dependencyManagement>

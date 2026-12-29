@@ -1,6 +1,6 @@
 # Diagrams
 
-Shared diagrams for the study path. Module architecture and sequence diagrams stay next to the module that owns them. Implemented case studies include private messaging in `case-studies/private-messaging/`, the social activity feed in `case-studies/social-activity-feed/`, product search in `case-studies/product-search/`, video delivery in `case-studies/video-delivery/`, e-commerce checkout in `case-studies/ecommerce-checkout/`, and payment orchestration in `case-studies/payment-orchestration/`.
+Shared diagrams for the study path. Module architecture and sequence diagrams stay next to the module that owns them. Implemented case studies include private messaging in `case-studies/private-messaging/`, the social activity feed in `case-studies/social-activity-feed/`, product search in `case-studies/product-search/`, video delivery in `case-studies/video-delivery/`, e-commerce checkout in `case-studies/ecommerce-checkout/`, payment orchestration in `case-studies/payment-orchestration/`, and the financial ledger in `case-studies/financial-ledger/`.
 
 Portuguese: [README.pt-BR.md](README.pt-BR.md)
 
