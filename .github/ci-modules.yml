@@ -21,6 +21,7 @@ unit_modules:
   - case-studies/ride-dispatch
   - case-studies/event-ingestion-analytics
   - artificial-intelligence/vector-databases
+  - artificial-intelligence/rag
 
 java25_modules: []
 
@@ -41,3 +42,4 @@ integration_modules:
   - case-studies/ride-dispatch
   - case-studies/event-ingestion-analytics
   - artificial-intelligence/vector-databases
+  - artificial-intelligence/rag

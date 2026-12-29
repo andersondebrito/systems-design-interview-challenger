@@ -1,0 +1,95 @@
+server:
+  address: ${APP_BIND_ADDRESS:127.0.0.1}
+  port: ${APP_PORT:8097}
+  tomcat:
+    threads:
+      max: 50
+      min-spare: 2
+    max-connections: 100
+    accept-count: 50
+    max-http-form-post-size: 16KB
+    max-swallow-size: 16KB
+
+spring:
+  application:
+    name: rag
+  mvc:
+    problemdetails:
+      enabled: true
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:127.0.0.1}:${POSTGRES_PORT:5432}/${POSTGRES_DB:rag}
+    username: ${POSTGRES_USER:rag}
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 1
+      connection-timeout: 2000
+      validation-timeout: 1000
+  flyway:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+      group:
+        readiness:
+          include: readinessState,db
+        liveness:
+          include: livenessState
+
+app:
+  embedding:
+    model: local-fixture
+    version: "1"
+    dimension: 8
+  retrieval:
+    max-top-k: 8
+    max-query-chars: 500
+  chunking:
+    max-chars: 240
+    max-chunks: 8
+    chars-per-token: 4
+  provider:
+    mode: extractive-stub
+    timeout-ms: 500
+    max-answer-chars: 400
+    max-context-chars: 1200
+    real:
+      enabled: ${RAG_REAL_PROVIDER_ENABLED:false}
+      consent: ${RAG_REAL_PROVIDER_CONSENT:false}
+  clients:
+    - username: admin-north
+      password: ${RAG_ADMIN_NORTH_PASSWORD:}
+      role: ADMIN
+      tenant: tenant-north
+    - username: owner-north
+      password: ${RAG_OWNER_NORTH_PASSWORD:}
+      role: OWNER
+      tenant: tenant-north
+    - username: reader-north
+      password: ${RAG_READER_NORTH_PASSWORD:}
+      role: READER
+      tenant: tenant-north
+    - username: admin-south
+      password: ${RAG_ADMIN_SOUTH_PASSWORD:}
+      role: ADMIN
+      tenant: tenant-south
+    - username: reader-south
+      password: ${RAG_READER_SOUTH_PASSWORD:}
+      role: READER
+      tenant: tenant-south
+    - username: operator
+      password: ${RAG_OPERATOR_PASSWORD:}
+      role: OPERATOR
+      tenant: operator
+
+logging:
+  pattern:
+    level: "%5p [correlation=%X{correlationId}]"

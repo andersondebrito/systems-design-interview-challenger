@@ -1,0 +1,49 @@
+app:
+  embedding:
+    model: local-fixture
+    version: "1"
+    dimension: 8
+  retrieval:
+    max-top-k: 8
+    max-query-chars: 500
+  chunking:
+    max-chars: 240
+    max-chunks: 8
+    chars-per-token: 4
+  provider:
+    mode: extractive-stub
+    timeout-ms: 500
+    max-answer-chars: 400
+    max-context-chars: 1200
+    real:
+      enabled: false
+      consent: false
+  clients:
+    - username: admin-north
+      password: test-admin-north-password
+      role: ADMIN
+      tenant: tenant-north
+    - username: owner-north
+      password: test-owner-north-password
+      role: OWNER
+      tenant: tenant-north
+    - username: reader-north
+      password: test-reader-north-password
+      role: READER
+      tenant: tenant-north
+    - username: admin-south
+      password: test-admin-south-password
+      role: ADMIN
+      tenant: tenant-south
+    - username: reader-south
+      password: test-reader-south-password
+      role: READER
+      tenant: tenant-south
+    - username: operator
+      password: test-operator-password
+      role: OPERATOR
+      tenant: operator
+
+spring:
+  datasource:
+    password: unused-until-testcontainers

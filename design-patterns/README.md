@@ -21,7 +21,7 @@ Java, chapters 26–30, and the data and event weeks.
 ## Labs and projects
 
 - Labs: L06 fake payment provider and L14 approval gate show boundary fakes. Sources: [labs/legacy/Labs.java](../labs/legacy/Labs.java), [labs/legacy/ai_labs.py](../labs/legacy/ai_labs.py).
-- Projects: Canonical case studies stay under [case-studies/](../case-studies/README.md). Multi-tenant recruitment uses a transactional outbox and server-side tenant authorization: [case-studies/multi-tenant-recruitment](../case-studies/multi-tenant-recruitment/README.md). Vector databases keep embedding behind a provider interface and filter ACL in SQL before ranking: [artificial-intelligence/vector-databases](../artificial-intelligence/vector-databases/README.md).
+- Projects: Canonical case studies stay under [case-studies/](../case-studies/README.md). Multi-tenant recruitment uses a transactional outbox and server-side tenant authorization: [case-studies/multi-tenant-recruitment](../case-studies/multi-tenant-recruitment/README.md). Vector databases keep embedding behind a provider interface and filter ACL in SQL before ranking: [artificial-intelligence/vector-databases](../artificial-intelligence/vector-databases/README.md). RAG keeps answering behind a provider interface, treats retrieved text as untrusted data, and returns citations or abstention: [artificial-intelligence/rag](../artificial-intelligence/rag/README.md).
 
 ## Independent exercise
 

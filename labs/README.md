@@ -44,7 +44,7 @@ These tests check in-process or local-SQLite behavior. They do not measure produ
 | L10 | Consumer dedup and crash-before-commit | `legacy/sql_labs.py` | 20–25 | [case-studies/event-ingestion-analytics](../case-studies/event-ingestion-analytics/README.md) | Analytics module deduplicates the Kafka inbox. SQLite model remains educational |
 | L11 | Keyset pagination with equal timestamps | `legacy/sql_labs.py` | 14–19 | [case-studies/financial-ledger](../case-studies/financial-ledger/README.md) | Ledger and recruitment modules use PostgreSQL keyset reads. SQLite model remains educational |
 | L12 | Event-time windows, duplicates, and lateness | `legacy/Labs.java` | 20–25 | [case-studies/event-ingestion-analytics](../case-studies/event-ingestion-analytics/README.md) | Analytics module applies UTC tumbling windows and allowed lateness. Legacy model remains educational |
-| L13 | Exact cosine order plus tenant and deletion filters | `legacy/ai_labs.py` | 56–62 | [artificial-intelligence/vector-databases](../artificial-intelligence/vector-databases/README.md) and `artificial-intelligence/rag/` | Vector databases module implemented. L13 remains an educational in-process model |
+| L13 | Exact cosine order plus tenant and deletion filters | `legacy/ai_labs.py` | 56–62 | [artificial-intelligence/vector-databases](../artificial-intelligence/vector-databases/README.md) and [artificial-intelligence/rag](../artificial-intelligence/rag/README.md) | Vector databases and RAG modules implemented. L13 remains an educational in-process model |
 | L14 | Approval gate for amount, expiry, tenant, and replay | `legacy/ai_labs.py` | 31–36, 56–62 | `artificial-intelligence/mcp/` | Planned. No MCP server |
 
 ## Quarantine

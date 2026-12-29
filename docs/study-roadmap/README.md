@@ -101,7 +101,7 @@ A folder or test file is not a pass. Benchmark numbers stay blank until a real r
 ### Week 12 — Chapters 60–62
 
 - Themes: [artificial intelligence](../../artificial-intelligence/README.md), capstone
-- Practice: L13 and L14. Run [vector databases](../../artificial-intelligence/vector-databases/README.md). Write a capstone outline that reuses one existing lab and one planned module. Do not invent benchmark numbers.
+- Practice: L13 and L14. Run [vector databases](../../artificial-intelligence/vector-databases/README.md) and [RAG](../../artificial-intelligence/rag/README.md). Write a capstone outline that reuses one existing lab and one planned module. Do not invent benchmark numbers.
 - Review: AI code stays in `vector-databases/`, `rag/`, or `mcp/`. Local models are not claimed as production retrieval.
 
 ## Existing labs

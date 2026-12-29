@@ -1,0 +1,20 @@
+# Local dependencies only. Host ports bind to loopback.
+services:
+  postgres:
+    image: pgvector/pgvector:1.0.0-pg18
+    ports:
+      - "127.0.0.1:${POSTGRES_HOST_PORT:-5432}:5432"
+    environment:
+      POSTGRES_DB: rag
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag-local-only
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag -d rag"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - rag_pg:/var/lib/postgresql
+
+volumes:
+  rag_pg:

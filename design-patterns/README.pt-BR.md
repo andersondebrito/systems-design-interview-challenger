@@ -21,7 +21,7 @@ Java, capítulos 26–30, e as semanas de dados e eventos.
 ## Laboratórios e projetos
 
 - Laboratórios: L06 provedor falso de pagamento e L14 gate de aprovação mostram fakes de fronteira. Fontes: [labs/legacy/Labs.java](../labs/legacy/Labs.java), [labs/legacy/ai_labs.py](../labs/legacy/ai_labs.py).
-- Projetos: Estudos de caso canônicos ficam em [case-studies/](../case-studies/README.pt-BR.md). O recrutamento multi-inquilino usa outbox transacional e autorização de inquilino no servidor: [case-studies/multi-tenant-recruitment](../case-studies/multi-tenant-recruitment/README.pt-BR.md). Os bancos vetoriais mantêm o embedding atrás de uma interface de provedor e filtram ACL em SQL antes do ranking: [artificial-intelligence/vector-databases](../artificial-intelligence/vector-databases/README.pt-BR.md).
+- Projetos: Estudos de caso canônicos ficam em [case-studies/](../case-studies/README.pt-BR.md). O recrutamento multi-inquilino usa outbox transacional e autorização de inquilino no servidor: [case-studies/multi-tenant-recruitment](../case-studies/multi-tenant-recruitment/README.pt-BR.md). Os bancos vetoriais mantêm o embedding atrás de uma interface de provedor e filtram ACL em SQL antes do ranking: [artificial-intelligence/vector-databases](../artificial-intelligence/vector-databases/README.pt-BR.md). O RAG mantém a resposta atrás de uma interface de provedor, trata o texto recuperado como dado não confiável e devolve citações ou abstenção: [artificial-intelligence/rag](../artificial-intelligence/rag/README.pt-BR.md).
 
 ## Exercício independente
 
