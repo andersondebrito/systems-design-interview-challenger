@@ -39,6 +39,7 @@ The format follows Keep a Changelog. Status values are planned, not run, or test
 - Added a local Docker guide, URL shortener Kubernetes example manifests, conservative benchmark scripts, and `docs/evidence/verification-matrix.md` from the 2026-12-29 repository audit. Image builds, cluster deploy, measured benchmarks, scanners, and external CI remain NOT RUN or FAIL as recorded.
 - Prepared a public portfolio release candidate without publishing: bilingual root README status tables, `docs/portfolio/`, license decision notes, sanitized content-scan summary, clean-clone verification, and a manual owner checklist. Suggested version `v0.1.0` remains blocked.
 - Confirmed the Apache License 2.0 for original source code only. Added `LICENSE`. The book, cover, and manuscript stay outside that license.
+- Removed `LICENSE-PENDING.md` after the Apache License 2.0 decision.
 
 ### Fixed
 

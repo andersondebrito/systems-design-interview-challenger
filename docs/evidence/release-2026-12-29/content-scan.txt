@@ -3,7 +3,7 @@ date=2026-12-29
 files_scanned_working_tree=1174
 raw_heuristic_hits=234
 sanitized_findings:
-- kindle-or-manuscript: 3 hits, all policy wording in README.md, LICENSE-PENDING.md, docs/THIRD-PARTY.md
+- kindle-or-manuscript: 3 hits, all policy wording in README.md, LICENSE-PENDING.md, docs/THIRD-PARTY.md. LICENSE-PENDING.md was later removed.
 - email: synthetic example.test addresses in notification fixtures and evidence
 - card-like: 184 false positives from UUIDs, timestamps, and Maven metadata numbers
 - generic-password-assignment: 1 raw hit; follow-up grep for non-placeholder assignments returned none
