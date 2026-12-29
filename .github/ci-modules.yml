@@ -13,6 +13,7 @@ unit_modules:
   - case-studies/private-messaging
   - case-studies/social-activity-feed
   - case-studies/product-search
+  - case-studies/video-delivery
 
 java25_modules: []
 
@@ -25,3 +26,4 @@ integration_modules:
   - case-studies/private-messaging
   - case-studies/social-activity-feed
   - case-studies/product-search
+  - case-studies/video-delivery

@@ -77,13 +77,13 @@ A folder or test file is not a pass. Benchmark numbers stay blank until a real r
 ### Week 8 — Chapters 37–43
 
 - Theme: case studies
-- Practice: run the [URL shortener](../../case-studies/url-shortener/README.md), the [distributed rate limiter](../../case-studies/distributed-rate-limiter/README.md), the [notification platform](../../case-studies/notification-platform/README.md), the [distributed job scheduler](../../case-studies/distributed-job-scheduler/README.md), [private messaging](../../case-studies/private-messaging/README.md), the [social activity feed](../../case-studies/social-activity-feed/README.md), and [product search](../../case-studies/product-search/README.md). Write each data owner, consistency need, and failure drill. Other case directories do not exist yet.
+- Practice: run the [URL shortener](../../case-studies/url-shortener/README.md), the [distributed rate limiter](../../case-studies/distributed-rate-limiter/README.md), the [notification platform](../../case-studies/notification-platform/README.md), the [distributed job scheduler](../../case-studies/distributed-job-scheduler/README.md), [private messaging](../../case-studies/private-messaging/README.md), the [social activity feed](../../case-studies/social-activity-feed/README.md), and [product search](../../case-studies/product-search/README.md). Write each data owner, consistency need, and failure drill. Remaining unimplemented cases stay planned.
 - Review: the case is not started from the quarantined Spring recipe.
 
 ### Week 9 — Chapters 44–51
 
 - Theme: case studies
-- Practice: run [appointment reservations](../../case-studies/appointment-reservations/README.md) and add a threat model using the four questions in the [OWASP threat modeling page](https://owasp.org/www-community/Threat_Modeling) (verified 2026-12-28).
+- Practice: run [appointment reservations](../../case-studies/appointment-reservations/README.md) and [video delivery](../../case-studies/video-delivery/README.md). Add a threat model using the four questions in the [OWASP threat modeling page](https://owasp.org/www-community/Threat_Modeling) (verified 2026-12-28).
 - Review: threats name a mitigation or an explicit acceptance. No secrets are stored in the notes.
 
 ### Week 10 — Chapters 52–55

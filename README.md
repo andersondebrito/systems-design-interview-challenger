@@ -29,10 +29,11 @@ The book explains interview reasoning. This repository holds runnable examples t
 | Private messaging | Local unit and integration PASS on 2026-12-28 | [case-studies/private-messaging](case-studies/private-messaging/README.md), [docs/evidence/2026-12-28-private-messaging.md](docs/evidence/2026-12-28-private-messaging.md) |
 | Social activity feed | Local unit and integration PASS on 2026-12-28 | [case-studies/social-activity-feed](case-studies/social-activity-feed/README.md), [docs/evidence/2026-12-28-social-activity-feed.md](docs/evidence/2026-12-28-social-activity-feed.md) |
 | Product search | Local unit and integration PASS on 2026-12-28 | [case-studies/product-search](case-studies/product-search/README.md), [docs/evidence/2026-12-28-product-search.md](docs/evidence/2026-12-28-product-search.md) |
+| Video delivery | Local unit and integration PASS on 2026-12-29 | [case-studies/video-delivery](case-studies/video-delivery/README.md), [docs/evidence/2026-12-29-video-delivery.md](docs/evidence/2026-12-29-video-delivery.md) |
 | Legacy labs L01–L14 | Local script passed on 2026-12-28 | [docs/evidence/2026-12-28-legacy-labs.md](docs/evidence/2026-12-28-legacy-labs.md). Historical log is separate. External CI NOT RUN |
 | Quarantined Spring recipe | NOT RUN | [labs/legacy/examples/spring-recipe/QUARANTINE.md](labs/legacy/examples/spring-recipe/QUARANTINE.md) |
-| Unit tests for application modules | URL shortener PASS; rate limiter PASS; reservations PASS; notifications PASS; job scheduler PASS; private messaging PASS; social activity feed PASS; product search PASS | Other application modules are not implemented |
-| Integration tests (`-Pintegration`, Testcontainers) | URL shortener PASS, 7 tests; rate limiter PASS, 6 tests; reservations PASS, 7 tests; notifications PASS, 7 tests; job scheduler PASS, 7 tests; private messaging PASS, 8 tests; social activity feed PASS, 10 tests; product search PASS, 7 tests | Other modules NOT RUN |
+| Unit tests for application modules | URL shortener PASS; rate limiter PASS; reservations PASS; notifications PASS; job scheduler PASS; private messaging PASS; social activity feed PASS; product search PASS; video delivery PASS | Other application modules are not implemented |
+| Integration tests (`-Pintegration`, Testcontainers) | URL shortener PASS, 7 tests; rate limiter PASS, 6 tests; reservations PASS, 7 tests; notifications PASS, 7 tests; job scheduler PASS, 7 tests; private messaging PASS, 8 tests; social activity feed PASS, 10 tests; product search PASS, 7 tests; video delivery PASS, 5 tests | Other modules NOT RUN |
 | Java 25 compatibility for modules | NOT RUN | Root aggregator accepts the `java25-compat` profile locally |
 | External GitHub Actions | NOT RUN | Workflows are present; this bootstrap did not publish or trigger remote CI |
 
@@ -47,9 +48,9 @@ The ranges below are the study correlation used by this companion. They are not 
 | [fundamentals/](fundamentals/) | 1–7 | Index only. Legacy L01 exists. Reservations and private messaging case studies are linked |
 | [distributed-systems/](distributed-systems/) | 8–13 | Index only. Legacy L04, L05, L08 exist. Rate limiter, job scheduler, and social feed case studies are linked |
 | [design-patterns/](design-patterns/) | 56–62 | Index only |
-| [java/](java/) | 26–30 | Index only. Legacy L07, L08 exist. Job scheduler, private messaging, social feed, and product search concurrency tests are linked |
-| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Index only. Reservations, notification, job scheduler, private messaging, social feed, and product search case studies are linked |
-| [databases/](databases/) | 14–19 | Index only. Legacy L09–L11 exist as SQLite. Private messaging and social feed keyset reads are linked. Product search catalog constraints are linked |
+| [java/](java/) | 26–30 | Index only. Legacy L07, L08 exist. Job scheduler, private messaging, social feed, product search, and video delivery concurrency tests are linked |
+| [spring-boot/](spring-boot/) | 1–7, 31–36, 56–62 | Index only. Reservations, notification, job scheduler, private messaging, social feed, product search, and video delivery case studies are linked |
+| [databases/](databases/) | 14–19 | Index only. Legacy L09–L11 exist as SQLite. Private messaging and social feed keyset reads are linked. Product search catalog constraints and video delivery metadata are linked |
 | [microservices/](microservices/) | 8–13, 31–36 | Index only |
 | [kafka/](kafka/) | 20–25 | Index only. Legacy L09, L10, L12 exist as local models. Reservations, notifications, private messaging, the social feed, and product search use a Kafka outbox |
 | [redis/](redis/) | 14–19 | Index only. Legacy L02, L03 exist in memory. Rate limiter uses Redis as the bucket store. Social feed uses Redis for the first page |
@@ -59,7 +60,7 @@ The ranges below are the study correlation used by this companion. They are not 
 | [artificial-intelligence/vector-databases/](artificial-intelligence/vector-databases/) | 56–62 | Planned |
 | [artificial-intelligence/rag/](artificial-intelligence/rag/) | 56–62 | Planned |
 | [artificial-intelligence/mcp/](artificial-intelligence/mcp/) | 56–62 | Planned |
-| [case-studies/](case-studies/) | 37–51 | URL shortener, rate limiter, appointment reservations, notification platform, job scheduler, private messaging, social activity feed, and product search implemented; other cases planned |
+| [case-studies/](case-studies/) | 37–51 | URL shortener, rate limiter, appointment reservations, notification platform, job scheduler, private messaging, social activity feed, product search, and video delivery implemented; other cases planned |
 | [labs/](labs/) | 1–62, by lab | Legacy L01–L14 implemented |
 | [benchmarks/](benchmarks/) | — | Planned; scripts only, no throughput claims |
 
@@ -108,7 +109,7 @@ cp .env.example .env
 ./mvnw -B verify
 ```
 
-The root project is a POM aggregator with dependency management. Registered child modules are the URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, private messaging, the social activity feed, and product search. Each application builds independently:
+The root project is a POM aggregator with dependency management. Registered child modules are the URL shortener, the distributed rate limiter, appointment reservations, the notification platform, the distributed job scheduler, private messaging, the social activity feed, product search, and video delivery. Each application builds independently:
 
 ```bash
 ./mvnw -f <module>/pom.xml -B verify

@@ -41,6 +41,7 @@
     <module>case-studies/private-messaging</module>
     <module>case-studies/social-activity-feed</module>
     <module>case-studies/product-search</module>
+    <module>case-studies/video-delivery</module>
   </modules>
 
   <dependencyManagement>

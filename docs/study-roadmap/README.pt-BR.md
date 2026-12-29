@@ -77,13 +77,13 @@ Uma pasta ou um arquivo de teste não é um passe. Números de benchmark ficam e
 ### Semana 8 — Capítulos 37–43
 
 - Tema: estudos de caso
-- Prática: execute o [encurtador de URL](../../case-studies/url-shortener/README.pt-BR.md), o [limitador de taxa distribuído](../../case-studies/distributed-rate-limiter/README.pt-BR.md), a [plataforma de notificações](../../case-studies/notification-platform/README.pt-BR.md), o [agendador distribuído de jobs](../../case-studies/distributed-job-scheduler/README.pt-BR.md), as [mensagens privadas](../../case-studies/private-messaging/README.pt-BR.md) o [feed de atividade social](../../case-studies/social-activity-feed/README.pt-BR.md) e a [busca de produtos](../../case-studies/product-search/README.pt-BR.md). Escreva o dono do dado, a necessidade de consistência e o drill de falha de cada um. Os demais diretórios de caso ainda não existem.
+- Prática: execute o [encurtador de URL](../../case-studies/url-shortener/README.pt-BR.md), o [limitador de taxa distribuído](../../case-studies/distributed-rate-limiter/README.pt-BR.md), a [plataforma de notificações](../../case-studies/notification-platform/README.pt-BR.md), o [agendador distribuído de jobs](../../case-studies/distributed-job-scheduler/README.pt-BR.md), as [mensagens privadas](../../case-studies/private-messaging/README.pt-BR.md) o [feed de atividade social](../../case-studies/social-activity-feed/README.pt-BR.md) e a [busca de produtos](../../case-studies/product-search/README.pt-BR.md). Escreva o dono do dado, a necessidade de consistência e o drill de falha de cada um. Os casos ainda não implementados continuam planejados.
 - Revisão: o caso não começa pela receita Spring em quarentena.
 
 ### Semana 9 — Capítulos 44–51
 
 - Tema: estudos de caso
-- Prática: execute as [reservas de horário](../../case-studies/appointment-reservations/README.pt-BR.md) e acrescente um modelo de ameaça com as quatro perguntas da [página de threat modeling da OWASP](https://owasp.org/www-community/Threat_Modeling) (verificado em 2026-12-28).
+- Prática: execute as [reservas de horário](../../case-studies/appointment-reservations/README.pt-BR.md) e a [entrega de vídeo](../../case-studies/video-delivery/README.pt-BR.md). Acrescente um modelo de ameaça com as quatro perguntas da [página de threat modeling da OWASP](https://owasp.org/www-community/Threat_Modeling) (verificado em 2026-12-28).
 - Revisão: as ameaças nomeiam uma mitigação ou uma aceitação explícita. Nenhum segredo fica nas notas.
 
 ### Semana 10 — Capítulos 52–55

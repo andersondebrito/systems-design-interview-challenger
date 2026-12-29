@@ -1,0 +1,81 @@
+server:
+  address: ${APP_BIND_ADDRESS:127.0.0.1}
+  port: ${APP_PORT:8089}
+  tomcat:
+    threads:
+      max: 50
+      min-spare: 2
+    max-connections: 100
+    accept-count: 50
+    max-http-form-post-size: 8KB
+    max-swallow-size: 8KB
+
+spring:
+  application:
+    name: video-delivery
+  mvc:
+    problemdetails:
+      enabled: true
+  servlet:
+    multipart:
+      enabled: false
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:127.0.0.1}:${POSTGRES_PORT:5432}/${POSTGRES_DB:video_delivery}
+    username: ${POSTGRES_USER:video}
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 1
+      connection-timeout: 2000
+      validation-timeout: 1000
+  flyway:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+      group:
+        readiness:
+          include: readinessState,db,objectStoreHealth
+        liveness:
+          include: livenessState
+
+app:
+  workers:
+    enabled: true
+    batch-size: 20
+  retry:
+    max-attempts: 3
+  upload:
+    max-bytes: 1048576
+    session-ttl: 10m
+    put-ttl: 5m
+  playback:
+    ttl: 60s
+  s3:
+    endpoint: ${S3_ENDPOINT:http://127.0.0.1:9000}
+    access-key: ${S3_ACCESS_KEY:}
+    secret-key: ${S3_SECRET_KEY:}
+    bucket: ${S3_BUCKET:video-assets}
+    region: ${S3_REGION:us-east-1}
+  clients:
+    - username: owner-a
+      password: ${VIDEO_OWNER_A_PASSWORD:}
+      role: OWNER
+    - username: owner-b
+      password: ${VIDEO_OWNER_B_PASSWORD:}
+      role: OWNER
+    - username: operator
+      password: ${VIDEO_OPERATOR_PASSWORD:}
+      role: OPERATOR
+
+logging:
+  pattern:
+    level: "%5p [correlation=%X{correlationId}]"

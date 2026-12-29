@@ -1,0 +1,39 @@
+# Local dependencies only. Host ports bind to loopback.
+# Official MinIO community images are no longer anonymously pullable.
+# This Compose file pins Silo, a maintained S3-compatible MinIO fork.
+services:
+  postgres:
+    image: postgres:18.7
+    ports:
+      - "127.0.0.1:${POSTGRES_HOST_PORT:-5432}:5432"
+    environment:
+      POSTGRES_DB: video_delivery
+      POSTGRES_USER: video
+      POSTGRES_PASSWORD: video-local-only
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U video -d video_delivery"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - video_delivery_pg:/var/lib/postgresql
+
+  silo:
+    image: pgsty/silo:RELEASE.2026-12-16T00-00-00Z
+    command: ["server", "/data"]
+    ports:
+      - "127.0.0.1:${S3_HOST_PORT:-9000}:9000"
+    environment:
+      MINIO_ROOT_USER: video
+      MINIO_ROOT_PASSWORD: video-local-only-secret
+    healthcheck:
+      test: ["CMD", "silo", "healthcheck"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    volumes:
+      - video_delivery_silo:/data
+
+volumes:
+  video_delivery_pg:
+  video_delivery_silo:

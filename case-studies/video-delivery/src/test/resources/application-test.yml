@@ -1,0 +1,32 @@
+app:
+  workers:
+    enabled: false
+    batch-size: 20
+  retry:
+    max-attempts: 3
+  upload:
+    max-bytes: 1048576
+    session-ttl: 10m
+    put-ttl: 5m
+  playback:
+    ttl: 2s
+  s3:
+    endpoint: http://127.0.0.1:9000
+    access-key: video
+    secret-key: video-local-only-secret
+    bucket: video-assets
+    region: us-east-1
+  clients:
+    - username: owner-a
+      password: test-owner-a-password
+      role: OWNER
+    - username: owner-b
+      password: test-owner-b-password
+      role: OWNER
+    - username: operator
+      password: test-operator-password
+      role: OPERATOR
+
+spring:
+  datasource:
+    password: unused-until-testcontainers
