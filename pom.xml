@@ -45,6 +45,7 @@
     <module>case-studies/ecommerce-checkout</module>
     <module>case-studies/payment-orchestration</module>
     <module>case-studies/financial-ledger</module>
+    <module>case-studies/multi-tenant-recruitment</module>
   </modules>
 
   <dependencyManagement>

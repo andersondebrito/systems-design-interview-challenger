@@ -21,7 +21,7 @@ Java, capítulos 26–30, e as semanas de dados e eventos.
 ## Laboratórios e projetos
 
 - Laboratórios: L06 provedor falso de pagamento e L14 gate de aprovação mostram fakes de fronteira. Fontes: [labs/legacy/Labs.java](../labs/legacy/Labs.java), [labs/legacy/ai_labs.py](../labs/legacy/ai_labs.py).
-- Projetos: Estudos de caso canônicos ficam em [case-studies/](../case-studies/README.md). Nenhum diretório de módulo de estudo de caso existe ainda.
+- Projetos: Estudos de caso canônicos ficam em [case-studies/](../case-studies/README.pt-BR.md). O recrutamento multi-inquilino usa outbox transacional e autorização de inquilino no servidor: [case-studies/multi-tenant-recruitment](../case-studies/multi-tenant-recruitment/README.pt-BR.md).
 
 ## Exercício independente
 

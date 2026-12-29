@@ -1,0 +1,94 @@
+server:
+  address: ${APP_BIND_ADDRESS:127.0.0.1}
+  port: ${APP_PORT:8093}
+  tomcat:
+    threads:
+      max: 50
+      min-spare: 2
+    max-connections: 100
+    accept-count: 50
+    max-http-form-post-size: 8KB
+    max-swallow-size: 8KB
+
+spring:
+  application:
+    name: multi-tenant-recruitment
+  mvc:
+    problemdetails:
+      enabled: true
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:127.0.0.1}:${POSTGRES_PORT:5432}/${POSTGRES_DB:multi_tenant_recruitment}
+    username: ${POSTGRES_USER:recruitment}
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 1
+      connection-timeout: 2000
+      validation-timeout: 1000
+  flyway:
+    enabled: true
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:127.0.0.1:9092}
+    producer:
+      acks: all
+      retries: 3
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+    consumer:
+      group-id: ${app.kafka.group}
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+    listener:
+      ack-mode: record
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+      group:
+        readiness:
+          include: readinessState,db
+        liveness:
+          include: livenessState
+
+app:
+  kafka:
+    topic: recruitment.events
+    group: recruitment-notify
+  workers:
+    enabled: true
+    batch-size: 20
+  quota:
+    max-applications-per-tenant: 20
+  retention:
+    rejected-after: 30d
+  clients:
+    - username: recruiter-north
+      password: ${RECRUIT_RECRUITER_NORTH_PASSWORD:}
+      role: RECRUITER
+    - username: manager-north
+      password: ${RECRUIT_MANAGER_NORTH_PASSWORD:}
+      role: HIRING_MANAGER
+    - username: admin-north
+      password: ${RECRUIT_ADMIN_NORTH_PASSWORD:}
+      role: TENANT_ADMIN
+    - username: recruiter-south
+      password: ${RECRUIT_RECRUITER_SOUTH_PASSWORD:}
+      role: RECRUITER
+    - username: manager-south
+      password: ${RECRUIT_MANAGER_SOUTH_PASSWORD:}
+      role: HIRING_MANAGER
+    - username: admin-south
+      password: ${RECRUIT_ADMIN_SOUTH_PASSWORD:}
+      role: TENANT_ADMIN
+
+logging:
+  pattern:
+    level: "%5p [correlation=%X{correlationId}]"

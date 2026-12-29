@@ -1,0 +1,36 @@
+app:
+  kafka:
+    topic: recruitment.events
+    group: recruitment-notify-test
+  workers:
+    enabled: false
+    batch-size: 20
+  quota:
+    max-applications-per-tenant: 20
+  retention:
+    rejected-after: 30d
+  clients:
+    - username: recruiter-north
+      password: test-recruiter-north-password
+      role: RECRUITER
+    - username: manager-north
+      password: test-manager-north-password
+      role: HIRING_MANAGER
+    - username: admin-north
+      password: test-admin-north-password
+      role: TENANT_ADMIN
+    - username: recruiter-south
+      password: test-recruiter-south-password
+      role: RECRUITER
+    - username: manager-south
+      password: test-manager-south-password
+      role: HIRING_MANAGER
+    - username: admin-south
+      password: test-admin-south-password
+      role: TENANT_ADMIN
+
+spring:
+  datasource:
+    password: unused-until-testcontainers
+  kafka:
+    bootstrap-servers: unused-until-testcontainers:9092

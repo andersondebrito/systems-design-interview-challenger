@@ -17,6 +17,7 @@ unit_modules:
   - case-studies/ecommerce-checkout
   - case-studies/payment-orchestration
   - case-studies/financial-ledger
+  - case-studies/multi-tenant-recruitment
 
 java25_modules: []
 
@@ -33,3 +34,4 @@ integration_modules:
   - case-studies/ecommerce-checkout
   - case-studies/payment-orchestration
   - case-studies/financial-ledger
+  - case-studies/multi-tenant-recruitment

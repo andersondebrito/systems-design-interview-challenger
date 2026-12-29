@@ -16,6 +16,7 @@ Cada estudo de caso vive somente em sua pasta canônica sob `case-studies/`.
 | [ecommerce-checkout](ecommerce-checkout/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-29-ecommerce-checkout.md](../docs/evidence/2026-12-29-ecommerce-checkout.md) |
 | [payment-orchestration](payment-orchestration/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-29-payment-orchestration.md](../docs/evidence/2026-12-29-payment-orchestration.md) |
 | [financial-ledger](financial-ledger/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-29-financial-ledger.md](../docs/evidence/2026-12-29-financial-ledger.md) |
+| [multi-tenant-recruitment](multi-tenant-recruitment/README.pt-BR.md) | Implementado. A verificação local de unidade e integração está em [docs/evidence/2026-12-29-multi-tenant-recruitment.md](../docs/evidence/2026-12-29-multi-tenant-recruitment.md) |
 
 Os demais módulos de estudo de caso continuam planejados. Os diretórios ainda não existem.
 
