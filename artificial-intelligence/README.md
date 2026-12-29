@@ -1,8 +1,12 @@
 # Artificial intelligence
 
-Status: **planned**. No runnable module is registered here yet.
+Status: **vector databases implemented**. RAG and MCP remain planned.
 
 AI projects live only in vector-databases/, rag/, and mcp/.
+
+- [vector-databases/](vector-databases/README.md): synthetic document store with PostgreSQL pgvector, ACL-filtered retrieval, and hybrid ranking. Local unit and integration PASS on 2026-12-29.
+- [rag/](rag/README.md): planned
+- [mcp/](mcp/README.md): planned
 
 See the root [README.md](../README.md) for setup, status, and the book-versus-code split.
 

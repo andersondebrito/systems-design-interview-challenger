@@ -48,6 +48,7 @@
     <module>case-studies/multi-tenant-recruitment</module>
     <module>case-studies/ride-dispatch</module>
     <module>case-studies/event-ingestion-analytics</module>
+    <module>artificial-intelligence/vector-databases</module>
   </modules>
 
   <dependencyManagement>

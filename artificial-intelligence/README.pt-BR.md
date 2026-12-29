@@ -1,8 +1,12 @@
 # Inteligência artificial
 
-Status: **planejado**. Nenhum módulo executável está registrado aqui ainda.
+Status: **bancos vetoriais implementados**. RAG e MCP continuam planejados.
 
 Projetos de IA ficam somente em vector-databases/, rag/ e mcp/.
+
+- [vector-databases/](vector-databases/README.pt-BR.md): repositório sintético de documentos com PostgreSQL pgvector, recuperação filtrada por ACL e ranking híbrido. Unidade e integração locais PASS em 2026-12-29.
+- [rag/](rag/README.pt-BR.md): planejado
+- [mcp/](mcp/README.pt-BR.md): planejado
 
 Veja o [README.pt-BR.md](../README.pt-BR.md) da raiz para setup, status e a separação entre livro e código.
 

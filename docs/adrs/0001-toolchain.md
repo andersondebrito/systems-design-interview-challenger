@@ -27,6 +27,7 @@ The companion needs a supported Java 21 baseline, a reproducible Maven build, an
 | springdoc-openapi | 3.3.1 | Current 3.x line for Spring Boot 4.2. Not managed by the Boot BOM. |
 | Runtime image | `eclipse-temurin:21.0.13.1_2-jre-noble` | Current Temurin 21 JRE tag observed on Docker Hub. |
 | PostgreSQL image | `postgres:18.7` | Current 18.x patch tag observed on Docker Hub. |
+| pgvector image | `pgvector/pgvector:1.0.0-pg18` | Official pgvector image with PostgreSQL 18.7 and extension `vector` 1.0.0, verified locally on 2026-12-29. |
 | Redis image | `redis:8.10.5` | Current 8.x patch tag observed on Docker Hub. |
 | Kafka image | `apache/kafka:4.4.0` | Matches the Kafka client version managed by Spring Boot 4.2.1. |
 | OpenSearch image | `opensearchproject/opensearch:3.10.1` | Current 3.10 patch tag observed on Docker Hub. |

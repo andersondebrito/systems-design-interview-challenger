@@ -1,0 +1,85 @@
+server:
+  address: ${APP_BIND_ADDRESS:127.0.0.1}
+  port: ${APP_PORT:8096}
+  tomcat:
+    threads:
+      max: 50
+      min-spare: 2
+    max-connections: 100
+    accept-count: 50
+    max-http-form-post-size: 16KB
+    max-swallow-size: 16KB
+
+spring:
+  application:
+    name: vector-databases
+  mvc:
+    problemdetails:
+      enabled: true
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:127.0.0.1}:${POSTGRES_PORT:5432}/${POSTGRES_DB:vector_databases}
+    username: ${POSTGRES_USER:vectors}
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 1
+      connection-timeout: 2000
+      validation-timeout: 1000
+  flyway:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+      group:
+        readiness:
+          include: readinessState,db
+        liveness:
+          include: livenessState
+
+app:
+  embedding:
+    model: local-fixture
+    version: "1"
+    dimension: 8
+  retrieval:
+    max-top-k: 20
+    candidate-k: 50
+    rrf-k: 60
+    hnsw-ef-search: 40
+  clients:
+    - username: admin-north
+      password: ${VECTORS_ADMIN_NORTH_PASSWORD:}
+      role: ADMIN
+      tenant: tenant-north
+    - username: owner-north
+      password: ${VECTORS_OWNER_NORTH_PASSWORD:}
+      role: OWNER
+      tenant: tenant-north
+    - username: reader-north
+      password: ${VECTORS_READER_NORTH_PASSWORD:}
+      role: READER
+      tenant: tenant-north
+    - username: admin-south
+      password: ${VECTORS_ADMIN_SOUTH_PASSWORD:}
+      role: ADMIN
+      tenant: tenant-south
+    - username: reader-south
+      password: ${VECTORS_READER_SOUTH_PASSWORD:}
+      role: READER
+      tenant: tenant-south
+    - username: operator
+      password: ${VECTORS_OPERATOR_PASSWORD:}
+      role: OPERATOR
+      tenant: operator
+
+logging:
+  pattern:
+    level: "%5p [correlation=%X{correlationId}]"
